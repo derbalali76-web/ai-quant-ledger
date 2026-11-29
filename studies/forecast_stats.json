@@ -1,26 +1,26 @@
 {
  "version": "forecast-0.1",
- "forecasts": 207,
- "settled": 123,
+ "forecasts": 216,
+ "settled": 129,
  "horizons": {
   "1h": {
    "all": {
-    "n": 66,
-    "brier_learner": 0.24902,
-    "brier_baseline": 0.24829,
-    "skill": -0.0029,
-    "accuracy": 0.5152,
-    "rose_share": 0.4545
+    "n": 69,
+    "brier_learner": 0.24792,
+    "brier_baseline": 0.24625,
+    "skill": -0.0068,
+    "accuracy": 0.5362,
+    "rose_share": 0.4348
    },
    "non_overlapping": {
-    "n": 66,
-    "brier_learner": 0.24902,
-    "brier_baseline": 0.24829,
-    "skill": -0.0029,
-    "accuracy": 0.5152,
-    "rose_share": 0.4545
+    "n": 69,
+    "brier_learner": 0.24792,
+    "brier_baseline": 0.24625,
+    "skill": -0.0068,
+    "accuracy": 0.5362,
+    "rose_share": 0.4348
    },
-   "t_stat": -0.21,
+   "t_stat": -0.5,
    "verdict": "INSUFFICIENT",
    "calibration": [
     {
@@ -32,14 +32,14 @@
     {
      "p_from": 0.4,
      "p_to": 0.47,
-     "n": 25,
-     "rose": 0.48
+     "n": 26,
+     "rose": 0.462
     },
     {
      "p_from": 0.47,
      "p_to": 0.53,
-     "n": 41,
-     "rose": 0.439
+     "n": 43,
+     "rose": 0.419
     },
     {
      "p_from": 0.53,
@@ -59,39 +59,39 @@
      "n": 0
     },
     "BTC": {
-     "n": 22,
-     "brier_learner": 0.24822,
-     "brier_baseline": 0.249,
-     "skill": 0.0031,
-     "accuracy": 0.5455,
-     "rose_share": 0.4545
+     "n": 23,
+     "brier_learner": 0.24699,
+     "brier_baseline": 0.24634,
+     "skill": -0.0026,
+     "accuracy": 0.5652,
+     "rose_share": 0.4348
     },
     "ETH": {
-     "n": 22,
-     "brier_learner": 0.24718,
-     "brier_baseline": 0.24393,
-     "skill": -0.0134,
-     "accuracy": 0.5,
-     "rose_share": 0.4091
+     "n": 23,
+     "brier_learner": 0.24604,
+     "brier_baseline": 0.24204,
+     "skill": -0.0165,
+     "accuracy": 0.5217,
+     "rose_share": 0.3913
     },
     "SOL": {
-     "n": 22,
-     "brier_learner": 0.25165,
-     "brier_baseline": 0.25195,
-     "skill": 0.0012,
-     "accuracy": 0.5,
-     "rose_share": 0.5
+     "n": 23,
+     "brier_learner": 0.25074,
+     "brier_baseline": 0.25037,
+     "skill": -0.0015,
+     "accuracy": 0.5217,
+     "rose_share": 0.4783
     }
    }
   },
   "4h": {
    "all": {
-    "n": 57,
-    "brier_learner": 0.24412,
-    "brier_baseline": 0.24779,
-    "skill": 0.0148,
-    "accuracy": 0.614,
-    "rose_share": 0.4386
+    "n": 60,
+    "brier_learner": 0.24685,
+    "brier_baseline": 0.25239,
+    "skill": 0.022,
+    "accuracy": 0.5833,
+    "rose_share": 0.4667
    },
    "non_overlapping": {
     "n": 15,
@@ -113,14 +113,14 @@
     {
      "p_from": 0.4,
      "p_to": 0.47,
-     "n": 28,
-     "rose": 0.429
+     "n": 30,
+     "rose": 0.467
     },
     {
      "p_from": 0.47,
      "p_to": 0.53,
-     "n": 29,
-     "rose": 0.448
+     "n": 30,
+     "rose": 0.467
     },
     {
      "p_from": 0.53,
@@ -140,28 +140,28 @@
      "n": 0
     },
     "BTC": {
-     "n": 19,
-     "brier_learner": 0.2464,
-     "brier_baseline": 0.25614,
-     "skill": 0.038,
-     "accuracy": 0.6316,
-     "rose_share": 0.4737
+     "n": 20,
+     "brier_learner": 0.24931,
+     "brier_baseline": 0.26165,
+     "skill": 0.0472,
+     "accuracy": 0.6,
+     "rose_share": 0.5
     },
     "ETH": {
-     "n": 19,
-     "brier_learner": 0.24917,
-     "brier_baseline": 0.25113,
-     "skill": 0.0078,
-     "accuracy": 0.5789,
-     "rose_share": 0.4737
+     "n": 20,
+     "brier_learner": 0.25069,
+     "brier_baseline": 0.25421,
+     "skill": 0.0138,
+     "accuracy": 0.55,
+     "rose_share": 0.5
     },
     "SOL": {
-     "n": 19,
-     "brier_learner": 0.2368,
-     "brier_baseline": 0.2361,
-     "skill": -0.003,
-     "accuracy": 0.6316,
-     "rose_share": 0.3684
+     "n": 20,
+     "brier_learner": 0.24054,
+     "brier_baseline": 0.24132,
+     "skill": 0.0032,
+     "accuracy": 0.6,
+     "rose_share": 0.4
     }
    }
   },
@@ -223,7 +223,7 @@
   }
  },
  "last_run": {
-  "at": "2026-11-29T07:00:45Z",
+  "at": "2026-11-29T08:00:42Z",
   "added": 9,
   "settled": 6
  }
