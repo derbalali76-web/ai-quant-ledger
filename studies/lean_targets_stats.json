@@ -1,10 +1,10 @@
 {
  "version": "lean-targets-0.1",
  "statements": 38,
- "settled": 8,
+ "settled": 14,
  "by_horizon_direction": {
   "HOURS|DOWN": {
-   "n": 2,
+   "n": 3,
    "verdict": "INSUFFICIENT"
   },
   "HOURS|UP": {
@@ -16,7 +16,7 @@
    "verdict": "INSUFFICIENT"
   },
   "WEEK|DOWN": {
-   "n": 1,
+   "n": 6,
    "verdict": "INSUFFICIENT"
   }
  },
@@ -25,8 +25,16 @@
    "n": 1,
    "verdict": "INSUFFICIENT"
   },
+  "BTC|HOURS|DOWN": {
+   "n": 1,
+   "verdict": "INSUFFICIENT"
+  },
   "BTC|MONTH|DOWN": {
    "n": 2,
+   "verdict": "INSUFFICIENT"
+  },
+  "BTC|WEEK|DOWN": {
+   "n": 3,
    "verdict": "INSUFFICIENT"
   },
   "ETH|HOURS|DOWN": {
@@ -35,6 +43,10 @@
   },
   "ETH|HOURS|UP": {
    "n": 1,
+   "verdict": "INSUFFICIENT"
+  },
+  "ETH|WEEK|DOWN": {
+   "n": 2,
    "verdict": "INSUFFICIENT"
   },
   "SOL|MONTH|DOWN": {
@@ -47,8 +59,8 @@
   }
  },
  "last_run": {
-  "at": "2026-11-29T10:32:01Z",
+  "at": "2026-11-29T11:00:37Z",
   "added": 0,
-  "settled": 0
+  "settled": 6
  }
 }
