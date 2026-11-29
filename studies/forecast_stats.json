@@ -1,26 +1,26 @@
 {
  "version": "forecast-0.1",
- "forecasts": 153,
- "settled": 87,
+ "forecasts": 162,
+ "settled": 93,
  "horizons": {
   "1h": {
    "all": {
-    "n": 48,
-    "brier_learner": 0.24817,
-    "brier_baseline": 0.24565,
-    "skill": -0.0103,
-    "accuracy": 0.5208,
-    "rose_share": 0.4375
+    "n": 51,
+    "brier_learner": 0.24902,
+    "brier_baseline": 0.24717,
+    "skill": -0.0075,
+    "accuracy": 0.5098,
+    "rose_share": 0.451
    },
    "non_overlapping": {
-    "n": 48,
-    "brier_learner": 0.24817,
-    "brier_baseline": 0.24565,
-    "skill": -0.0103,
-    "accuracy": 0.5208,
-    "rose_share": 0.4375
+    "n": 51,
+    "brier_learner": 0.24902,
+    "brier_baseline": 0.24717,
+    "skill": -0.0075,
+    "accuracy": 0.5098,
+    "rose_share": 0.451
    },
-   "t_stat": -0.6,
+   "t_stat": -0.45,
    "verdict": "INSUFFICIENT",
    "calibration": [
     {
@@ -32,14 +32,14 @@
     {
      "p_from": 0.4,
      "p_to": 0.47,
-     "n": 19,
-     "rose": 0.421
+     "n": 20,
+     "rose": 0.45
     },
     {
      "p_from": 0.47,
      "p_to": 0.53,
-     "n": 29,
-     "rose": 0.448
+     "n": 31,
+     "rose": 0.452
     },
     {
      "p_from": 0.53,
@@ -59,39 +59,39 @@
      "n": 0
     },
     "BTC": {
-     "n": 16,
-     "brier_learner": 0.2431,
-     "brier_baseline": 0.23814,
-     "skill": -0.0209,
-     "accuracy": 0.625,
-     "rose_share": 0.375
+     "n": 17,
+     "brier_learner": 0.2456,
+     "brier_baseline": 0.24322,
+     "skill": -0.0098,
+     "accuracy": 0.5882,
+     "rose_share": 0.4118
     },
     "ETH": {
-     "n": 16,
-     "brier_learner": 0.24901,
-     "brier_baseline": 0.24686,
-     "skill": -0.0087,
-     "accuracy": 0.4375,
-     "rose_share": 0.4375
+     "n": 17,
+     "brier_learner": 0.24783,
+     "brier_baseline": 0.24422,
+     "skill": -0.0148,
+     "accuracy": 0.4706,
+     "rose_share": 0.4118
     },
     "SOL": {
-     "n": 16,
-     "brier_learner": 0.25241,
-     "brier_baseline": 0.25197,
-     "skill": -0.0018,
-     "accuracy": 0.5,
-     "rose_share": 0.5
+     "n": 17,
+     "brier_learner": 0.25362,
+     "brier_baseline": 0.25405,
+     "skill": 0.0017,
+     "accuracy": 0.4706,
+     "rose_share": 0.5294
     }
    }
   },
   "4h": {
    "all": {
-    "n": 39,
-    "brier_learner": 0.23669,
-    "brier_baseline": 0.23913,
-    "skill": 0.0102,
-    "accuracy": 0.6923,
-    "rose_share": 0.3846
+    "n": 42,
+    "brier_learner": 0.23812,
+    "brier_baseline": 0.2386,
+    "skill": 0.002,
+    "accuracy": 0.6905,
+    "rose_share": 0.381
    },
    "non_overlapping": {
     "n": 12,
@@ -113,14 +113,14 @@
     {
      "p_from": 0.4,
      "p_to": 0.47,
-     "n": 16,
-     "rose": 0.25
+     "n": 17,
+     "rose": 0.294
     },
     {
      "p_from": 0.47,
      "p_to": 0.53,
-     "n": 23,
-     "rose": 0.478
+     "n": 25,
+     "rose": 0.44
     },
     {
      "p_from": 0.53,
@@ -140,28 +140,28 @@
      "n": 0
     },
     "BTC": {
-     "n": 13,
-     "brier_learner": 0.24093,
-     "brier_baseline": 0.2538,
-     "skill": 0.0507,
-     "accuracy": 0.6923,
-     "rose_share": 0.4615
+     "n": 14,
+     "brier_learner": 0.24022,
+     "brier_baseline": 0.24699,
+     "skill": 0.0274,
+     "accuracy": 0.7143,
+     "rose_share": 0.4286
     },
     "ETH": {
-     "n": 13,
-     "brier_learner": 0.24799,
-     "brier_baseline": 0.2498,
-     "skill": 0.0072,
-     "accuracy": 0.6154,
-     "rose_share": 0.4615
+     "n": 14,
+     "brier_learner": 0.24742,
+     "brier_baseline": 0.24608,
+     "skill": -0.0054,
+     "accuracy": 0.6429,
+     "rose_share": 0.4286
     },
     "SOL": {
-     "n": 13,
-     "brier_learner": 0.22116,
-     "brier_baseline": 0.21378,
-     "skill": -0.0345,
-     "accuracy": 0.7692,
-     "rose_share": 0.2308
+     "n": 14,
+     "brier_learner": 0.2267,
+     "brier_baseline": 0.22273,
+     "skill": -0.0178,
+     "accuracy": 0.7143,
+     "rose_share": 0.2857
     }
    }
   },
@@ -223,8 +223,8 @@
   }
  },
  "last_run": {
-  "at": "2026-11-29T01:36:46Z",
-  "added": 0,
-  "settled": 0
+  "at": "2026-11-29T02:01:09Z",
+  "added": 9,
+  "settled": 6
  }
 }
