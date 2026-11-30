@@ -1,13 +1,13 @@
 {
  "version": "beginner-ideas-0.5",
  "ideas": 76,
- "scored": 46,
+ "scored": 52,
  "scored_current_version": 0,
  "by_kind": {},
  "by_kind_horizon": {},
  "by_version": {
   "beginner-ideas-0.1": {
-   "scored": 8,
+   "scored": 14,
    "by_kind": {
     "BUY_NOW": {
      "n": 3,
@@ -22,15 +22,15 @@
      "verdict": "INSUFFICIENT"
     },
     "SELL_REBUY": {
-     "n": 1,
-     "mean_edge_pct": -0.211,
-     "success_rate": 0.0,
+     "n": 4,
+     "mean_edge_pct": 3.904,
+     "success_rate": 0.75,
      "verdict": "INSUFFICIENT"
     },
     "WAIT": {
-     "n": 1,
-     "mean_edge_pct": -0.011,
-     "success_rate": 0.0,
+     "n": 4,
+     "mean_edge_pct": 2.565,
+     "success_rate": 0.75,
      "verdict": "INSUFFICIENT"
     }
    },
@@ -53,10 +53,22 @@
      "success_rate": 0.0,
      "verdict": "INSUFFICIENT"
     },
+    "SELL_REBUY|WEEK": {
+     "n": 3,
+     "mean_edge_pct": 5.275,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    },
     "WAIT|HOURS": {
      "n": 1,
      "mean_edge_pct": -0.011,
      "success_rate": 0.0,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT|WEEK": {
+     "n": 3,
+     "mean_edge_pct": 3.424,
+     "success_rate": 1.0,
      "verdict": "INSUFFICIENT"
     }
    }
@@ -223,9 +235,9 @@
   "verdict": "INSUFFICIENT"
  },
  "last_run": {
-  "at": "2026-11-30T11:44:18Z",
+  "at": "2026-11-30T12:00:46Z",
   "added": 0,
-  "scored": 0,
+  "scored": 6,
   "trend_in_snapshot": true
  }
 }
