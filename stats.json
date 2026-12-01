@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated_at": "2026-12-01T00:01:05Z",
- "chain_head": "74d404eb93264d05b90c2f20b36f15b4803b63178328a599d85e94a2a8f5d08a",
- "lines": 1975,
+ "updated_at": "2026-12-01T01:00:43Z",
+ "chain_head": "745abca0c4a689154c01a90aff2eae11a24fc372326cdc0f1aa3dab8440a4935",
+ "lines": 1980,
  "tracking_since": "2026-11-16T02:48:38Z",
  "days_tracked": 14,
  "recommendations": {
@@ -24,7 +24,7 @@
  "by_horizon": {},
  "by_model": {},
  "analysis": {
-  "days": 13,
+  "days": 14,
   "scored": 6,
   "correct": 5,
   "accuracy": 0.8333,
@@ -791,6 +791,17 @@
  },
  "briefs": [
   {
+   "seq": 1976,
+   "asset": "XAU",
+   "date": "2026-12-01",
+   "bias": "DOWN",
+   "price": 3612.31,
+   "recorded_at": "2026-12-01T01:00:43Z",
+   "outcome": "PENDING",
+   "close": null,
+   "baseline_up_correct": null
+  },
+  {
    "seq": 1971,
    "asset": "SOL",
    "date": "2026-12-01",
@@ -830,9 +841,9 @@
    "bias": "UNKNOWN",
    "price": 3677.1,
    "recorded_at": "2026-11-30T00:44:56Z",
-   "outcome": "PENDING",
-   "close": null,
-   "baseline_up_correct": null
+   "outcome": "NOT_SCORED",
+   "close": 3630.811,
+   "baseline_up_correct": false
   },
   {
    "seq": 1824,
@@ -7118,7 +7129,7 @@
    "by_horizon": {},
    "by_model": {},
    "analysis": {
-    "days": 13,
+    "days": 14,
     "scored": 6,
     "correct": 5,
     "accuracy": 0.8333,
