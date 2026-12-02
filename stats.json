@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated_at": "2026-12-02T15:00:47Z",
- "chain_head": "62b21e75c42d032271fccb82cb27bdbe591ffbee8a4215d7a54ff5cbe321206f",
- "lines": 2188,
+ "updated_at": "2026-12-02T16:00:45Z",
+ "chain_head": "49ed3d188a9a7397e79db9815c9bfbb845094ba4729ecc045a3166b9c1a6c827",
+ "lines": 2204,
  "tracking_since": "2026-11-16T02:48:38Z",
  "days_tracked": 16,
  "recommendations": {
@@ -1575,13 +1575,13 @@
  "ranges": {
   "BTC": {
    "4h": {
-    "recorded": 95,
-    "settled": 94,
-    "inside": 77,
+    "recorded": 96,
+    "settled": 95,
+    "inside": 78,
     "last": {
-     "issued_at": "2026-12-02T12:00:00Z",
-     "low": 59178.44090535654,
-     "high": 60787.25803892692,
+     "issued_at": "2026-12-02T16:00:00Z",
+     "low": 58947.467472059616,
+     "high": 60388.7108542447,
      "outcome": "PENDING"
     }
    },
@@ -1610,13 +1610,13 @@
   },
   "ETH": {
    "4h": {
-    "recorded": 95,
-    "settled": 94,
-    "inside": 79,
+    "recorded": 96,
+    "settled": 95,
+    "inside": 80,
     "last": {
-     "issued_at": "2026-12-02T12:00:00Z",
-     "low": 1657.6718176412799,
-     "high": 1704.5709705635768,
+     "issued_at": "2026-12-02T16:00:00Z",
+     "low": 1645.351026994859,
+     "high": 1689.209344139821,
      "outcome": "PENDING"
     }
    },
@@ -1645,13 +1645,13 @@
   },
   "SOL": {
    "4h": {
-    "recorded": 95,
-    "settled": 94,
-    "inside": 81,
+    "recorded": 96,
+    "settled": 95,
+    "inside": 82,
     "last": {
-     "issued_at": "2026-12-02T12:00:00Z",
-     "low": 71.47183053865727,
-     "high": 73.5612023769802,
+     "issued_at": "2026-12-02T16:00:00Z",
+     "low": 71.30397191894818,
+     "high": 73.11882100778374,
      "outcome": "PENDING"
     }
    },
@@ -1680,13 +1680,13 @@
   },
   "XAU": {
    "4h": {
-    "recorded": 71,
-    "settled": 70,
-    "inside": 53,
+    "recorded": 72,
+    "settled": 71,
+    "inside": 54,
     "last": {
-     "issued_at": "2026-12-02T12:00:00Z",
-     "low": 3594.6797998448187,
-     "high": 3672.078644454979,
+     "issued_at": "2026-12-02T16:00:00Z",
+     "low": 3614.9662252217972,
+     "high": 3676.1887554556392,
      "outcome": "PENDING"
     }
    },
@@ -1716,6 +1716,58 @@
  },
  "range_rows": [
   {
+   "seq": 2203,
+   "asset": "XAU",
+   "horizon": "4h",
+   "issued_at": "2026-12-02T16:00:00Z",
+   "low": 3614.9662252217972,
+   "high": 3676.1887554556392,
+   "price_at_issue": 3646.84545,
+   "bars": 4,
+   "outcome": "PENDING",
+   "close": null,
+   "target_bar": null
+  },
+  {
+   "seq": 2201,
+   "asset": "SOL",
+   "horizon": "4h",
+   "issued_at": "2026-12-02T16:00:00Z",
+   "low": 71.30397191894818,
+   "high": 73.11882100778374,
+   "price_at_issue": 72.25,
+   "bars": 4,
+   "outcome": "PENDING",
+   "close": null,
+   "target_bar": null
+  },
+  {
+   "seq": 2195,
+   "asset": "ETH",
+   "horizon": "4h",
+   "issued_at": "2026-12-02T16:00:00Z",
+   "low": 1645.351026994859,
+   "high": 1689.209344139821,
+   "price_at_issue": 1667.83,
+   "bars": 4,
+   "outcome": "PENDING",
+   "close": null,
+   "target_bar": null
+  },
+  {
+   "seq": 2189,
+   "asset": "BTC",
+   "horizon": "4h",
+   "issued_at": "2026-12-02T16:00:00Z",
+   "low": 58947.467472059616,
+   "high": 60388.7108542447,
+   "price_at_issue": 59707.26,
+   "bars": 4,
+   "outcome": "PENDING",
+   "close": null,
+   "target_bar": null
+  },
+  {
    "seq": 2187,
    "asset": "XAU",
    "horizon": "4h",
@@ -1724,9 +1776,9 @@
    "high": 3672.078644454979,
    "price_at_issue": 3634.93866,
    "bars": 4,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 3646.8454,
+   "target_bar": "2026-12-02T15:00:00Z"
   },
   {
    "seq": 2185,
@@ -1737,9 +1789,9 @@
    "high": 73.5612023769802,
    "price_at_issue": 72.56,
    "bars": 4,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 72.25,
+   "target_bar": "2026-12-02T15:00:00Z"
   },
   {
    "seq": 2179,
@@ -1750,9 +1802,9 @@
    "high": 1704.5709705635768,
    "price_at_issue": 1681.7,
    "bars": 4,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 1667.83,
+   "target_bar": "2026-12-02T15:00:00Z"
   },
   {
    "seq": 2173,
@@ -1763,9 +1815,9 @@
    "high": 60787.25803892692,
    "price_at_issue": 60026.04,
    "bars": 4,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 59707.26,
+   "target_bar": "2026-12-02T15:00:00Z"
   },
   {
    "seq": 2171,
@@ -6862,174 +6914,122 @@
    "outcome": "ABOVE",
    "close": 64947.35,
    "target_bar": "2026-11-17T23:00:00Z"
-  },
-  {
-   "seq": 151,
-   "asset": "XAU",
-   "horizon": "4h",
-   "issued_at": "2026-11-17T16:00:00Z",
-   "low": 3850.353831504141,
-   "high": 3903.7017102943314,
-   "price_at_issue": 3876.54461,
-   "bars": 4,
-   "outcome": "BELOW",
-   "close": 3846.8026,
-   "target_bar": "2026-11-17T19:00:00Z"
-  },
-  {
-   "seq": 149,
-   "asset": "SOL",
-   "horizon": "4h",
-   "issued_at": "2026-11-17T16:00:00Z",
-   "low": 70.85208326211155,
-   "high": 73.96314355443864,
-   "price_at_issue": 72.47,
-   "bars": 4,
-   "outcome": "INSIDE",
-   "close": 72.83,
-   "target_bar": "2026-11-17T19:00:00Z"
-  },
-  {
-   "seq": 144,
-   "asset": "ETH",
-   "horizon": "4h",
-   "issued_at": "2026-11-17T16:00:00Z",
-   "low": 1750.7162258818817,
-   "high": 1818.7009535178206,
-   "price_at_issue": 1785.45,
-   "bars": 4,
-   "outcome": "INSIDE",
-   "close": 1791.14,
-   "target_bar": "2026-11-17T19:00:00Z"
-  },
-  {
-   "seq": 139,
-   "asset": "BTC",
-   "horizon": "4h",
-   "issued_at": "2026-11-17T16:00:00Z",
-   "low": 63039.40537337207,
-   "high": 65083.340123656824,
-   "price_at_issue": 64115.09,
-   "bars": 4,
-   "outcome": "INSIDE",
-   "close": 63753.75,
-   "target_bar": "2026-11-17T19:00:00Z"
   }
  ],
  "hilo": {
   "BTC": {
    "4h": {
-    "recorded": 95,
-    "settled": 94,
+    "recorded": 96,
+    "settled": 95,
     "m": {
-     "upper_exceeded": 0.0957,
-     "lower_exceeded": 0.0851,
-     "inside": 0.8298,
-     "path_score": 6.5623,
-     "pinball_up": 0.23998,
-     "pinball_down": 0.22447
+     "upper_exceeded": 0.0947,
+     "lower_exceeded": 0.0842,
+     "inside": 0.8316,
+     "path_score": 6.5353,
+     "pinball_up": 0.23923,
+     "pinball_down": 0.22291
     },
     "b1": {
-     "upper_exceeded": 0.1383,
-     "lower_exceeded": 0.2128,
-     "inside": 0.6596,
-     "path_score": 7.016,
-     "pinball_up": 0.24545,
-     "pinball_down": 0.26437
+     "upper_exceeded": 0.1368,
+     "lower_exceeded": 0.2105,
+     "inside": 0.6632,
+     "path_score": 6.9727,
+     "pinball_up": 0.2441,
+     "pinball_down": 0.26177
     },
     "b2": {
-     "upper_exceeded": 0.0851,
-     "lower_exceeded": 0.117,
-     "inside": 0.7979,
-     "path_score": 6.4243,
-     "pinball_up": 0.22349,
-     "pinball_down": 0.22717
+     "upper_exceeded": 0.0842,
+     "lower_exceeded": 0.1158,
+     "inside": 0.8,
+     "path_score": 6.3877,
+     "pinball_up": 0.22246,
+     "pinball_down": 0.22491
     }
    },
    "24h": {
-    "recorded": 95,
-    "settled": 89,
+    "recorded": 96,
+    "settled": 90,
     "m": {
-     "upper_exceeded": 0.0787,
-     "lower_exceeded": 0.1011,
-     "inside": 0.8202,
-     "path_score": 13.8842,
-     "pinball_up": 0.36372,
-     "pinball_down": 0.50988
+     "upper_exceeded": 0.0778,
+     "lower_exceeded": 0.1,
+     "inside": 0.8222,
+     "path_score": 13.8449,
+     "pinball_up": 0.36484,
+     "pinball_down": 0.507
     },
     "b1": {
-     "upper_exceeded": 0.2247,
-     "lower_exceeded": 0.2472,
-     "inside": 0.5506,
-     "path_score": 16.0522,
-     "pinball_up": 0.47765,
-     "pinball_down": 0.61274
+     "upper_exceeded": 0.2222,
+     "lower_exceeded": 0.2444,
+     "inside": 0.5556,
+     "path_score": 15.9544,
+     "pinball_up": 0.47596,
+     "pinball_down": 0.60684
     },
     "b2": {
-     "upper_exceeded": 0.0449,
-     "lower_exceeded": 0.1348,
-     "inside": 0.8202,
-     "path_score": 14.6663,
-     "pinball_up": 0.35688,
-     "pinball_down": 0.59492
+     "upper_exceeded": 0.0444,
+     "lower_exceeded": 0.1333,
+     "inside": 0.8222,
+     "path_score": 14.5988,
+     "pinball_up": 0.3575,
+     "pinball_down": 0.58974
     }
    }
   },
   "ETH": {
    "4h": {
-    "recorded": 95,
-    "settled": 94,
+    "recorded": 96,
+    "settled": 95,
     "m": {
-     "upper_exceeded": 0.0957,
-     "lower_exceeded": 0.0851,
-     "inside": 0.8191,
-     "path_score": 7.3725,
-     "pinball_up": 0.2654,
-     "pinball_down": 0.24992
+     "upper_exceeded": 0.0947,
+     "lower_exceeded": 0.0842,
+     "inside": 0.8211,
+     "path_score": 7.3421,
+     "pinball_up": 0.26449,
+     "pinball_down": 0.24816
     },
     "b1": {
-     "upper_exceeded": 0.1277,
-     "lower_exceeded": 0.1702,
-     "inside": 0.7128,
-     "path_score": 7.7749,
-     "pinball_up": 0.2751,
-     "pinball_down": 0.28046
+     "upper_exceeded": 0.1263,
+     "lower_exceeded": 0.1684,
+     "inside": 0.7158,
+     "path_score": 7.7344,
+     "pinball_up": 0.27383,
+     "pinball_down": 0.27806
     },
     "b2": {
-     "upper_exceeded": 0.0745,
-     "lower_exceeded": 0.1489,
-     "inside": 0.7766,
-     "path_score": 7.5466,
-     "pinball_up": 0.2564,
-     "pinball_down": 0.27632
+     "upper_exceeded": 0.0737,
+     "lower_exceeded": 0.1474,
+     "inside": 0.7789,
+     "path_score": 7.5027,
+     "pinball_up": 0.25513,
+     "pinball_down": 0.27359
     }
    },
    "24h": {
-    "recorded": 95,
-    "settled": 89,
+    "recorded": 96,
+    "settled": 90,
     "m": {
-     "upper_exceeded": 0.0787,
-     "lower_exceeded": 0.0674,
-     "inside": 0.8539,
-     "path_score": 16.9795,
-     "pinball_up": 0.46517,
-     "pinball_down": 0.63704
+     "upper_exceeded": 0.0778,
+     "lower_exceeded": 0.0667,
+     "inside": 0.8556,
+     "path_score": 16.9224,
+     "pinball_up": 0.46578,
+     "pinball_down": 0.63377
     },
     "b1": {
-     "upper_exceeded": 0.191,
-     "lower_exceeded": 0.1124,
-     "inside": 0.6966,
-     "path_score": 17.1169,
-     "pinball_up": 0.49602,
-     "pinball_down": 0.61993
+     "upper_exceeded": 0.1889,
+     "lower_exceeded": 0.1111,
+     "inside": 0.7,
+     "path_score": 17.0409,
+     "pinball_up": 0.49554,
+     "pinball_down": 0.61585
     },
     "b2": {
-     "upper_exceeded": 0.1124,
-     "lower_exceeded": 0.1236,
-     "inside": 0.764,
-     "path_score": 18.1433,
-     "pinball_up": 0.46057,
-     "pinball_down": 0.75801
+     "upper_exceeded": 0.1111,
+     "lower_exceeded": 0.1222,
+     "inside": 0.7667,
+     "path_score": 18.0477,
+     "pinball_up": 0.46046,
+     "pinball_down": 0.75162
     }
    }
   }
@@ -7043,7 +7043,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 94,
+     "ledger-action": 95,
      "server": 1
     },
     "missed_last": []
@@ -7054,7 +7054,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 94,
+     "ledger-action": 95,
      "server": 1
     },
     "missed_last": []
@@ -7065,7 +7065,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 94,
+     "ledger-action": 95,
      "server": 1
     },
     "missed_last": []
@@ -7076,7 +7076,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 94,
+     "ledger-action": 95,
      "server": 1
     },
     "missed_last": []
@@ -7087,7 +7087,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 67,
+     "ledger-action": 68,
      "server": 4
     },
     "missed_last": []
@@ -7119,7 +7119,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 94,
+     "ledger-action": 95,
      "server": 1
     },
     "missed_last": []
@@ -7150,7 +7150,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 94,
+     "ledger-action": 95,
      "server": 1
     },
     "missed_last": []
@@ -7181,7 +7181,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 94,
+     "ledger-action": 95,
      "server": 1
     },
     "missed_last": []
