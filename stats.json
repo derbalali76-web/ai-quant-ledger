@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated_at": "2026-12-03T00:01:10Z",
- "chain_head": "3dc9eb606365c8480654e75b4b489092089ebed0bbba00b725f0654be640f18d",
- "lines": 2263,
+ "updated_at": "2026-12-03T01:01:10Z",
+ "chain_head": "12a829535640c74122f94f063721e911eb930c1cfdcc7fc7aecb565ab50aa02d",
+ "lines": 2277,
  "tracking_since": "2026-11-16T02:48:38Z",
  "days_tracked": 16,
  "recommendations": {
@@ -24,11 +24,11 @@
  "by_horizon": {},
  "by_model": {},
  "analysis": {
-  "days": 15,
-  "scored": 7,
+  "days": 16,
+  "scored": 8,
   "correct": 5,
-  "accuracy": 0.7143,
-  "baseline_accuracy": 0.2857
+  "accuracy": 0.625,
+  "baseline_accuracy": 0.375
  },
  "recent": [],
  "scenarios": {
@@ -38,40 +38,40 @@
    "BTC": {
     "CASH_BUY_DIP": {
      "all": {
-      "scenarios": 16,
+      "scenarios": 17,
       "triggered": 6,
-      "not_triggered": 10,
+      "not_triggered": 11,
       "wins": 4,
       "losses": 2,
       "avg_r": 1.389,
-      "avg_return_pct": 0.3057,
+      "avg_return_pct": 0.2877,
       "total_return_pct": 4.8907,
       "max_drawdown_pct": 2.2614,
-      "beat_reference_share": 0.8125
+      "beat_reference_share": 0.8235
      },
      "model:crypto-analysis-1.0.0": {
-      "scenarios": 16,
+      "scenarios": 17,
       "triggered": 6,
-      "not_triggered": 10,
+      "not_triggered": 11,
       "wins": 4,
       "losses": 2,
       "avg_r": 1.389,
-      "avg_return_pct": 0.3057,
+      "avg_return_pct": 0.2877,
       "total_return_pct": 4.8907,
       "max_drawdown_pct": 2.2614,
-      "beat_reference_share": 0.8125
+      "beat_reference_share": 0.8235
      },
      "bias:DOWN": {
-      "scenarios": 8,
+      "scenarios": 9,
       "triggered": 4,
-      "not_triggered": 4,
+      "not_triggered": 5,
       "wins": 2,
       "losses": 2,
       "avg_r": 1.384,
-      "avg_return_pct": -0.0109,
+      "avg_return_pct": -0.0097,
       "total_return_pct": -0.0871,
       "max_drawdown_pct": 3.489,
-      "beat_reference_share": 0.875
+      "beat_reference_share": 0.8889
      },
      "bias:SIDEWAYS": {
       "scenarios": 7,
@@ -100,40 +100,40 @@
     },
     "CASH_WAIT_LOWER": {
      "all": {
-      "scenarios": 16,
+      "scenarios": 17,
       "triggered": 2,
-      "not_triggered": 14,
+      "not_triggered": 15,
       "wins": 2,
       "losses": 0,
       "avg_r": null,
-      "avg_return_pct": 0.7574,
-      "total_return_pct": 12.1187,
+      "avg_return_pct": 0.7558,
+      "total_return_pct": 12.8478,
       "max_drawdown_pct": 1.9881,
-      "beat_reference_share": 0.625
+      "beat_reference_share": 0.6471
      },
      "model:crypto-analysis-1.0.0": {
-      "scenarios": 16,
+      "scenarios": 17,
       "triggered": 2,
-      "not_triggered": 14,
+      "not_triggered": 15,
       "wins": 2,
       "losses": 0,
       "avg_r": null,
-      "avg_return_pct": 0.7574,
-      "total_return_pct": 12.1187,
+      "avg_return_pct": 0.7558,
+      "total_return_pct": 12.8478,
       "max_drawdown_pct": 1.9881,
-      "beat_reference_share": 0.625
+      "beat_reference_share": 0.6471
      },
      "bias:DOWN": {
-      "scenarios": 8,
+      "scenarios": 9,
       "triggered": 2,
-      "not_triggered": 6,
+      "not_triggered": 7,
       "wins": 2,
       "losses": 0,
       "avg_r": null,
-      "avg_return_pct": 0.9575,
-      "total_return_pct": 7.6602,
+      "avg_return_pct": 0.9321,
+      "total_return_pct": 8.3893,
       "max_drawdown_pct": 1.3742,
-      "beat_reference_share": 0.75
+      "beat_reference_share": 0.7778
      },
      "bias:SIDEWAYS": {
       "scenarios": 7,
@@ -162,40 +162,40 @@
     },
     "HOLD_SELL_REBUY": {
      "all": {
-      "scenarios": 16,
+      "scenarios": 17,
       "triggered": 3,
-      "not_triggered": 13,
+      "not_triggered": 14,
       "wins": 1,
       "losses": 2,
       "avg_r": null,
-      "avg_return_pct": -0.0033,
+      "avg_return_pct": -0.0031,
       "total_return_pct": -0.0533,
       "max_drawdown_pct": 1.404,
-      "beat_reference_share": 0.0625
+      "beat_reference_share": 0.0588
      },
      "model:crypto-analysis-1.0.0": {
-      "scenarios": 16,
+      "scenarios": 17,
       "triggered": 3,
-      "not_triggered": 13,
+      "not_triggered": 14,
       "wins": 1,
       "losses": 2,
       "avg_r": null,
-      "avg_return_pct": -0.0033,
+      "avg_return_pct": -0.0031,
       "total_return_pct": -0.0533,
       "max_drawdown_pct": 1.404,
-      "beat_reference_share": 0.0625
+      "beat_reference_share": 0.0588
      },
      "bias:DOWN": {
-      "scenarios": 8,
+      "scenarios": 9,
       "triggered": 3,
-      "not_triggered": 5,
+      "not_triggered": 6,
       "wins": 1,
       "losses": 2,
       "avg_r": null,
-      "avg_return_pct": -0.0067,
+      "avg_return_pct": -0.0059,
       "total_return_pct": -0.0533,
       "max_drawdown_pct": 1.404,
-      "beat_reference_share": 0.125
+      "beat_reference_share": 0.1111
      },
      "bias:SIDEWAYS": {
       "scenarios": 7,
@@ -226,28 +226,28 @@
    "SOL": {
     "CASH_BUY_DIP": {
      "all": {
-      "scenarios": 17,
+      "scenarios": 18,
       "triggered": 4,
-      "not_triggered": 13,
+      "not_triggered": 14,
       "wins": 1,
       "losses": 3,
       "avg_r": -0.706,
-      "avg_return_pct": -0.2154,
+      "avg_return_pct": -0.2034,
       "total_return_pct": -3.6611,
       "max_drawdown_pct": 5.4321,
-      "beat_reference_share": 0.4118
+      "beat_reference_share": 0.4444
      },
      "model:crypto-analysis-1.0.0": {
-      "scenarios": 17,
+      "scenarios": 18,
       "triggered": 4,
-      "not_triggered": 13,
+      "not_triggered": 14,
       "wins": 1,
       "losses": 3,
       "avg_r": -0.706,
-      "avg_return_pct": -0.2154,
+      "avg_return_pct": -0.2034,
       "total_return_pct": -3.6611,
       "max_drawdown_pct": 5.4321,
-      "beat_reference_share": 0.4118
+      "beat_reference_share": 0.4444
      },
      "bias:DOWN": {
       "scenarios": 6,
@@ -274,42 +274,42 @@
       "beat_reference_share": 0.6667
      },
      "bias:SIDEWAYS": {
-      "scenarios": 8,
+      "scenarios": 9,
       "triggered": 0,
-      "not_triggered": 8,
+      "not_triggered": 9,
       "wins": 0,
       "losses": 0,
       "avg_r": null,
       "avg_return_pct": 0.0,
       "total_return_pct": 0.0,
       "max_drawdown_pct": 0.0,
-      "beat_reference_share": 0.375
+      "beat_reference_share": 0.4444
      }
     },
     "CASH_WAIT_LOWER": {
      "all": {
-      "scenarios": 17,
+      "scenarios": 18,
       "triggered": 3,
-      "not_triggered": 14,
+      "not_triggered": 15,
       "wins": 3,
       "losses": 0,
       "avg_r": null,
-      "avg_return_pct": 0.5953,
-      "total_return_pct": 10.1202,
+      "avg_return_pct": 0.7109,
+      "total_return_pct": 12.7964,
       "max_drawdown_pct": 5.0763,
-      "beat_reference_share": 0.5294
+      "beat_reference_share": 0.5556
      },
      "model:crypto-analysis-1.0.0": {
-      "scenarios": 17,
+      "scenarios": 18,
       "triggered": 3,
-      "not_triggered": 14,
+      "not_triggered": 15,
       "wins": 3,
       "losses": 0,
       "avg_r": null,
-      "avg_return_pct": 0.5953,
-      "total_return_pct": 10.1202,
+      "avg_return_pct": 0.7109,
+      "total_return_pct": 12.7964,
       "max_drawdown_pct": 5.0763,
-      "beat_reference_share": 0.5294
+      "beat_reference_share": 0.5556
      },
      "bias:DOWN": {
       "scenarios": 6,
@@ -336,42 +336,42 @@
       "beat_reference_share": 0.6667
      },
      "bias:SIDEWAYS": {
-      "scenarios": 8,
+      "scenarios": 9,
       "triggered": 0,
-      "not_triggered": 8,
+      "not_triggered": 9,
       "wins": 0,
       "losses": 0,
       "avg_r": null,
-      "avg_return_pct": 0.1502,
-      "total_return_pct": 1.2017,
+      "avg_return_pct": 0.4309,
+      "total_return_pct": 3.8779,
       "max_drawdown_pct": 2.8177,
-      "beat_reference_share": 0.375
+      "beat_reference_share": 0.4444
      }
     },
     "HOLD_SELL_REBUY": {
      "all": {
-      "scenarios": 17,
+      "scenarios": 18,
       "triggered": 3,
-      "not_triggered": 14,
+      "not_triggered": 15,
       "wins": 3,
       "losses": 0,
       "avg_r": null,
-      "avg_return_pct": 0.0598,
+      "avg_return_pct": 0.0565,
       "total_return_pct": 1.0174,
       "max_drawdown_pct": 0.0,
-      "beat_reference_share": 0.1765
+      "beat_reference_share": 0.1667
      },
      "model:crypto-analysis-1.0.0": {
-      "scenarios": 17,
+      "scenarios": 18,
       "triggered": 3,
-      "not_triggered": 14,
+      "not_triggered": 15,
       "wins": 3,
       "losses": 0,
       "avg_r": null,
-      "avg_return_pct": 0.0598,
+      "avg_return_pct": 0.0565,
       "total_return_pct": 1.0174,
       "max_drawdown_pct": 0.0,
-      "beat_reference_share": 0.1765
+      "beat_reference_share": 0.1667
      },
      "bias:DOWN": {
       "scenarios": 6,
@@ -398,9 +398,9 @@
       "beat_reference_share": 0.0
      },
      "bias:SIDEWAYS": {
-      "scenarios": 8,
+      "scenarios": 9,
       "triggered": 0,
-      "not_triggered": 8,
+      "not_triggered": 9,
       "wins": 0,
       "losses": 0,
       "avg_r": null,
@@ -414,40 +414,40 @@
    "ETH": {
     "CASH_BUY_DIP": {
      "all": {
-      "scenarios": 17,
+      "scenarios": 18,
       "triggered": 9,
-      "not_triggered": 8,
+      "not_triggered": 9,
       "wins": 6,
       "losses": 3,
       "avg_r": 1.278,
-      "avg_return_pct": 0.8599,
+      "avg_return_pct": 0.8122,
       "total_return_pct": 14.6189,
       "max_drawdown_pct": 1.8065,
-      "beat_reference_share": 0.7647
+      "beat_reference_share": 0.7778
      },
      "model:crypto-analysis-1.0.0": {
-      "scenarios": 17,
+      "scenarios": 18,
       "triggered": 9,
-      "not_triggered": 8,
+      "not_triggered": 9,
       "wins": 6,
       "losses": 3,
       "avg_r": 1.278,
-      "avg_return_pct": 0.8599,
+      "avg_return_pct": 0.8122,
       "total_return_pct": 14.6189,
       "max_drawdown_pct": 1.8065,
-      "beat_reference_share": 0.7647
+      "beat_reference_share": 0.7778
      },
      "bias:DOWN": {
-      "scenarios": 8,
+      "scenarios": 9,
       "triggered": 4,
-      "not_triggered": 4,
+      "not_triggered": 5,
       "wins": 2,
       "losses": 2,
       "avg_r": 0.709,
-      "avg_return_pct": 0.6665,
+      "avg_return_pct": 0.5924,
       "total_return_pct": 5.3318,
       "max_drawdown_pct": 1.8065,
-      "beat_reference_share": 0.875
+      "beat_reference_share": 0.8889
      },
      "bias:SIDEWAYS": {
       "scenarios": 8,
@@ -476,40 +476,40 @@
     },
     "CASH_WAIT_LOWER": {
      "all": {
-      "scenarios": 17,
+      "scenarios": 18,
       "triggered": 2,
-      "not_triggered": 15,
+      "not_triggered": 16,
       "wins": 2,
       "losses": 0,
       "avg_r": null,
-      "avg_return_pct": 0.5082,
-      "total_return_pct": 8.6393,
+      "avg_return_pct": 0.5346,
+      "total_return_pct": 9.6228,
       "max_drawdown_pct": 5.9156,
-      "beat_reference_share": 0.7059
+      "beat_reference_share": 0.7222
      },
      "model:crypto-analysis-1.0.0": {
-      "scenarios": 17,
+      "scenarios": 18,
       "triggered": 2,
-      "not_triggered": 15,
+      "not_triggered": 16,
       "wins": 2,
       "losses": 0,
       "avg_r": null,
-      "avg_return_pct": 0.5082,
-      "total_return_pct": 8.6393,
+      "avg_return_pct": 0.5346,
+      "total_return_pct": 9.6228,
       "max_drawdown_pct": 5.9156,
-      "beat_reference_share": 0.7059
+      "beat_reference_share": 0.7222
      },
      "bias:DOWN": {
-      "scenarios": 8,
+      "scenarios": 9,
       "triggered": 2,
-      "not_triggered": 6,
+      "not_triggered": 7,
       "wins": 2,
       "losses": 0,
       "avg_r": null,
-      "avg_return_pct": 0.9958,
-      "total_return_pct": 7.9663,
+      "avg_return_pct": 0.9944,
+      "total_return_pct": 8.9498,
       "max_drawdown_pct": 3.7835,
-      "beat_reference_share": 0.875
+      "beat_reference_share": 0.8889
      },
      "bias:SIDEWAYS": {
       "scenarios": 8,
@@ -538,40 +538,40 @@
     },
     "HOLD_SELL_REBUY": {
      "all": {
-      "scenarios": 17,
+      "scenarios": 18,
       "triggered": 6,
-      "not_triggered": 11,
+      "not_triggered": 12,
       "wins": 1,
       "losses": 5,
       "avg_r": null,
-      "avg_return_pct": -0.4268,
+      "avg_return_pct": -0.4031,
       "total_return_pct": -7.2556,
       "max_drawdown_pct": 7.2705,
-      "beat_reference_share": 0.0588
+      "beat_reference_share": 0.0556
      },
      "model:crypto-analysis-1.0.0": {
-      "scenarios": 17,
+      "scenarios": 18,
       "triggered": 6,
-      "not_triggered": 11,
+      "not_triggered": 12,
       "wins": 1,
       "losses": 5,
       "avg_r": null,
-      "avg_return_pct": -0.4268,
+      "avg_return_pct": -0.4031,
       "total_return_pct": -7.2556,
       "max_drawdown_pct": 7.2705,
-      "beat_reference_share": 0.0588
+      "beat_reference_share": 0.0556
      },
      "bias:DOWN": {
-      "scenarios": 8,
+      "scenarios": 9,
       "triggered": 3,
-      "not_triggered": 5,
+      "not_triggered": 6,
       "wins": 1,
       "losses": 2,
       "avg_r": null,
-      "avg_return_pct": -0.1647,
+      "avg_return_pct": -0.1464,
       "total_return_pct": -1.3175,
       "max_drawdown_pct": 1.3324,
-      "beat_reference_share": 0.125
+      "beat_reference_share": 0.1111
      },
      "bias:SIDEWAYS": {
       "scenarios": 8,
@@ -791,6 +791,17 @@
  },
  "briefs": [
   {
+   "seq": 2273,
+   "asset": "XAU",
+   "date": "2026-12-03",
+   "bias": "SIDEWAYS",
+   "price": 3640.95,
+   "recorded_at": "2026-12-03T01:01:10Z",
+   "outcome": "PENDING",
+   "close": null,
+   "baseline_up_correct": null
+  },
+  {
    "seq": 2259,
    "asset": "SOL",
    "date": "2026-12-03",
@@ -830,9 +841,9 @@
    "bias": "DOWN",
    "price": 3588.34,
    "recorded_at": "2026-12-02T01:03:26Z",
-   "outcome": "PENDING",
-   "close": null,
-   "baseline_up_correct": null
+   "outcome": "WRONG",
+   "close": 3663.291,
+   "baseline_up_correct": true
   },
   {
    "seq": 2115,
@@ -7414,11 +7425,11 @@
    "by_horizon": {},
    "by_model": {},
    "analysis": {
-    "days": 15,
-    "scored": 7,
+    "days": 16,
+    "scored": 8,
     "correct": 5,
-    "accuracy": 0.7143,
-    "baseline_accuracy": 0.2857
+    "accuracy": 0.625,
+    "baseline_accuracy": 0.375
    },
    "recent": []
   },
