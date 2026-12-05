@@ -1,16 +1,26 @@
 {
  "since": "2026-11-23T10:44:33Z",
  "total": {
-  "n": 24,
-  "wins": 12,
-  "win_rate": 0.5,
-  "sum_pct": 7.798,
-  "avg_pct": 0.325,
-  "avg_minutes": 892,
-  "targets": 6,
-  "stops": 4
+  "n": 29,
+  "wins": 16,
+  "win_rate": 0.552,
+  "sum_pct": 12.793,
+  "avg_pct": 0.441,
+  "avg_minutes": 772,
+  "targets": 10,
+  "stops": 5
  },
  "by_asset": {
+  "BNB": {
+   "n": 1,
+   "wins": 1,
+   "win_rate": 1.0,
+   "sum_pct": 1.584,
+   "avg_pct": 1.584,
+   "avg_minutes": 116,
+   "targets": 1,
+   "stops": 0
+  },
   "BTC": {
    "n": 6,
    "wins": 2,
@@ -21,24 +31,34 @@
    "targets": 1,
    "stops": 1
   },
-  "ETH": {
-   "n": 4,
+  "DOGE": {
+   "n": 2,
    "wins": 2,
-   "win_rate": 0.5,
-   "sum_pct": -0.662,
-   "avg_pct": -0.166,
-   "avg_minutes": 813,
+   "win_rate": 1.0,
+   "sum_pct": 2.613,
+   "avg_pct": 1.306,
+   "avg_minutes": 178,
+   "targets": 2,
+   "stops": 0
+  },
+  "ETH": {
+   "n": 5,
+   "wins": 2,
+   "win_rate": 0.4,
+   "sum_pct": -3.45,
+   "avg_pct": -0.69,
+   "avg_minutes": 710,
    "targets": 1,
-   "stops": 1
+   "stops": 2
   },
   "SOL": {
-   "n": 6,
-   "wins": 4,
-   "win_rate": 0.667,
-   "sum_pct": 9.822,
-   "avg_pct": 1.637,
-   "avg_minutes": 1012,
-   "targets": 1,
+   "n": 7,
+   "wins": 5,
+   "win_rate": 0.714,
+   "sum_pct": 13.406,
+   "avg_pct": 1.915,
+   "avg_minutes": 901,
+   "targets": 2,
    "stops": 1
   },
   "XAU": {
@@ -54,27 +74,102 @@
  },
  "by_side": {
   "BUY_FIRST": {
-   "n": 16,
-   "wins": 6,
-   "win_rate": 0.375,
-   "sum_pct": 1.05,
-   "avg_pct": 0.066,
-   "avg_minutes": 771,
-   "targets": 3,
-   "stops": 4
+   "n": 18,
+   "wins": 7,
+   "win_rate": 0.389,
+   "sum_pct": -1.529,
+   "avg_pct": -0.085,
+   "avg_minutes": 708,
+   "targets": 4,
+   "stops": 5
   },
   "SELL_FIRST": {
-   "n": 8,
-   "wins": 6,
-   "win_rate": 0.75,
-   "sum_pct": 6.748,
-   "avg_pct": 0.843,
-   "avg_minutes": 1133,
-   "targets": 3,
+   "n": 11,
+   "wins": 9,
+   "win_rate": 0.818,
+   "sum_pct": 14.322,
+   "avg_pct": 1.302,
+   "avg_minutes": 877,
+   "targets": 6,
    "stops": 0
   }
  },
  "trades": [
+  {
+   "asset": "DOGE",
+   "kind": "WAIT_DIP",
+   "side": "BUY_FIRST",
+   "entry": 0.05441,
+   "entry_at": "2026-12-04T17:00:00Z",
+   "exit": 0.054764,
+   "exit_at": "2026-12-04T19:00:00Z",
+   "exit_why": "TARGET",
+   "result_pct": 0.2081,
+   "minutes": 120,
+   "version": "beginner-ideas-0.5.1",
+   "seq": 211,
+   "mode": "cash"
+  },
+  {
+   "asset": "ETH",
+   "kind": "WAIT_DIP",
+   "side": "BUY_FIRST",
+   "entry": 1557.17,
+   "entry_at": "2026-12-04T16:00:00Z",
+   "exit": 1518.621,
+   "exit_at": "2026-12-04T21:00:00Z",
+   "exit_why": "STOP",
+   "result_pct": -2.7872,
+   "minutes": 300,
+   "version": "beginner-ideas-0.5.1",
+   "seq": 199,
+   "mode": "cash"
+  },
+  {
+   "asset": "DOGE",
+   "kind": "SELL_REBUY",
+   "side": "SELL_FIRST",
+   "entry": 0.05567,
+   "entry_at": "2026-12-04T15:03:59Z",
+   "exit": 0.054124,
+   "exit_at": "2026-12-04T19:00:00Z",
+   "exit_why": "TARGET",
+   "result_pct": 2.4048,
+   "minutes": 236,
+   "version": "beginner-ideas-0.5.1",
+   "seq": 212,
+   "mode": "holder"
+  },
+  {
+   "asset": "BNB",
+   "kind": "SELL_REBUY",
+   "side": "SELL_FIRST",
+   "entry": 503.76,
+   "entry_at": "2026-12-04T15:03:59Z",
+   "exit": 494.32,
+   "exit_at": "2026-12-04T17:00:00Z",
+   "exit_why": "TARGET",
+   "result_pct": 1.5841,
+   "minutes": 116,
+   "version": "beginner-ideas-0.5.1",
+   "seq": 206,
+   "mode": "holder"
+  },
+  {
+   "asset": "SOL",
+   "kind": "SELL_REBUY",
+   "side": "SELL_FIRST",
+   "entry": 64.87,
+   "entry_at": "2026-12-04T15:03:59Z",
+   "exit": 62.35,
+   "exit_at": "2026-12-04T19:00:00Z",
+   "exit_why": "TARGET",
+   "result_pct": 3.5849,
+   "minutes": 236,
+   "version": "beginner-ideas-0.5.1",
+   "seq": 202,
+   "mode": "holder"
+  },
   {
    "asset": "XAU",
    "kind": "WAIT_DIP",
@@ -436,5 +531,5 @@
    "mode": "holder"
   }
  ],
- "built_at": "2026-12-05T16:00:55Z"
+ "built_at": "2026-12-05T17:01:09Z"
 }
