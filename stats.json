@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated_at": "2026-12-06T00:01:27Z",
- "chain_head": "ff553028f54c90f13dfce8682929888daa2002d198c0a2fb1fb1358dd6df8d18",
- "lines": 2743,
+ "updated_at": "2026-12-06T01:01:07Z",
+ "chain_head": "fb90a7a5404b6f5dd9ea1d71025499a8f24f72e7a73dc974b53cb0d44904adc1",
+ "lines": 2750,
  "tracking_since": "2026-11-16T02:48:38Z",
  "days_tracked": 19,
  "recommendations": {
@@ -906,6 +906,17 @@
   }
  },
  "briefs": [
+  {
+   "seq": 2747,
+   "asset": "SOL",
+   "date": "2026-12-06",
+   "bias": "DOWN",
+   "price": 57.33,
+   "recorded_at": "2026-12-06T01:01:07Z",
+   "outcome": "PENDING",
+   "close": null,
+   "baseline_up_correct": null
+  },
   {
    "seq": 2739,
    "asset": "DOGE",
@@ -9591,7 +9602,7 @@
    "BTC": {
     "hold": {
      "NOTHING": {
-      "n": 9,
+      "n": 10,
       "wins": 0,
       "weeks": 2,
       "mean": 0.0,
@@ -9617,12 +9628,12 @@
     },
     "cash": {
      "NOTHING": {
-      "n": 9,
+      "n": 10,
       "wins": 0,
       "weeks": 2,
       "mean": 0.0,
       "win_rate": 0.0,
-      "ref_buy_hold_mean": -7.5336,
+      "ref_buy_hold_mean": -9.5466,
       "verdict": null
      },
      "BUY_NOW": {
@@ -9648,7 +9659,7 @@
    "ETH": {
     "hold": {
      "NOTHING": {
-      "n": 11,
+      "n": 12,
       "wins": 0,
       "weeks": 2,
       "mean": 0.0,
@@ -9666,12 +9677,12 @@
     },
     "cash": {
      "NOTHING": {
-      "n": 11,
+      "n": 12,
       "wins": 0,
       "weeks": 2,
       "mean": 0.0,
       "win_rate": 0.0,
-      "ref_buy_hold_mean": -4.5138,
+      "ref_buy_hold_mean": -5.7627,
       "verdict": null
      },
      "WAIT_BUY_LOWER": {
@@ -9688,7 +9699,7 @@
    "SOL": {
     "hold": {
      "NOTHING": {
-      "n": 11,
+      "n": 12,
       "wins": 0,
       "weeks": 2,
       "mean": 0.0,
@@ -9706,12 +9717,12 @@
     },
     "cash": {
      "NOTHING": {
-      "n": 11,
+      "n": 12,
       "wins": 0,
       "weeks": 2,
       "mean": 0.0,
       "win_rate": 0.0,
-      "ref_buy_hold_mean": -3.4856,
+      "ref_buy_hold_mean": -4.8583,
       "verdict": null
      },
      "WAIT_BUY_LOWER": {
@@ -9841,7 +9852,7 @@
    "by_horizon": {},
    "by_model": {},
    "analysis": {
-    "days": 22,
+    "days": 23,
     "scored": 12,
     "correct": 6,
     "accuracy": 0.5,
@@ -9941,23 +9952,12 @@
   }
  },
  "outcome3": {
-  "recorded": 17,
+  "recorded": 18,
   "settled": 15,
   "with_likely": 13,
   "likely_correct": 9,
   "expected_correct": 8.4,
   "recent": [
-   {
-    "asset": "BTC",
-    "date": "2026-11-25",
-    "likely": "DOWN",
-    "p": [
-     0.627,
-     0.082,
-     0.29
-    ],
-    "outcome": "DOWN"
-   },
    {
     "asset": "ETH",
     "date": "2026-11-27",
@@ -10054,6 +10054,17 @@
      0.214,
      0.777,
      0.009
+    ],
+    "outcome": null
+   },
+   {
+    "asset": "SOL",
+    "date": "2026-12-06",
+    "likely": null,
+    "p": [
+     0.506,
+     0.493,
+     0.0
     ],
     "outcome": null
    }
