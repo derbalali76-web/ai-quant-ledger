@@ -1,33 +1,33 @@
 {
  "since": "2026-11-23T10:44:33Z",
  "total": {
-  "n": 29,
-  "wins": 16,
-  "win_rate": 0.552,
-  "sum_pct": 12.793,
-  "avg_pct": 0.441,
-  "avg_minutes": 772,
-  "targets": 10,
-  "stops": 5
+  "n": 35,
+  "wins": 20,
+  "win_rate": 0.571,
+  "sum_pct": 12.616,
+  "avg_pct": 0.36,
+  "avg_minutes": 774,
+  "targets": 13,
+  "stops": 6
  },
  "by_asset": {
   "BNB": {
-   "n": 1,
-   "wins": 1,
+   "n": 3,
+   "wins": 3,
    "win_rate": 1.0,
-   "sum_pct": 1.584,
-   "avg_pct": 1.584,
-   "avg_minutes": 116,
-   "targets": 1,
+   "sum_pct": 4.282,
+   "avg_pct": 1.427,
+   "avg_minutes": 558,
+   "targets": 3,
    "stops": 0
   },
   "BTC": {
-   "n": 6,
+   "n": 7,
    "wins": 2,
-   "win_rate": 0.333,
-   "sum_pct": -2.282,
-   "avg_pct": -0.38,
-   "avg_minutes": 1122,
+   "win_rate": 0.286,
+   "sum_pct": -4.337,
+   "avg_pct": -0.62,
+   "avg_minutes": 1167,
    "targets": 1,
    "stops": 1
   },
@@ -52,13 +52,13 @@
    "stops": 2
   },
   "SOL": {
-   "n": 7,
-   "wins": 5,
-   "win_rate": 0.714,
-   "sum_pct": 13.406,
-   "avg_pct": 1.915,
-   "avg_minutes": 901,
-   "targets": 2,
+   "n": 9,
+   "wins": 7,
+   "win_rate": 0.778,
+   "sum_pct": 14.003,
+   "avg_pct": 1.556,
+   "avg_minutes": 874,
+   "targets": 3,
    "stops": 1
   },
   "XAU": {
@@ -70,31 +70,131 @@
    "avg_minutes": 668,
    "targets": 3,
    "stops": 1
+  },
+  "XRP": {
+   "n": 1,
+   "wins": 0,
+   "win_rate": 0.0,
+   "sum_pct": -1.417,
+   "avg_pct": -1.417,
+   "avg_minutes": 120,
+   "targets": 0,
+   "stops": 1
   }
  },
  "by_side": {
   "BUY_FIRST": {
-   "n": 18,
-   "wins": 7,
-   "win_rate": 0.389,
-   "sum_pct": -1.529,
-   "avg_pct": -0.085,
-   "avg_minutes": 708,
-   "targets": 4,
-   "stops": 5
+   "n": 21,
+   "wins": 9,
+   "win_rate": 0.429,
+   "sum_pct": -2.409,
+   "avg_pct": -0.115,
+   "avg_minutes": 627,
+   "targets": 6,
+   "stops": 6
   },
   "SELL_FIRST": {
-   "n": 11,
-   "wins": 9,
-   "win_rate": 0.818,
-   "sum_pct": 14.322,
-   "avg_pct": 1.302,
-   "avg_minutes": 877,
-   "targets": 6,
+   "n": 14,
+   "wins": 11,
+   "win_rate": 0.786,
+   "sum_pct": 15.025,
+   "avg_pct": 1.073,
+   "avg_minutes": 993,
+   "targets": 7,
    "stops": 0
   }
  },
  "trades": [
+  {
+   "asset": "BNB",
+   "kind": "WAIT_DIP",
+   "side": "BUY_FIRST",
+   "entry": 447.72,
+   "entry_at": "2026-12-07T13:00:00Z",
+   "exit": 450.63018,
+   "exit_at": "2026-12-07T16:00:00Z",
+   "exit_why": "TARGET",
+   "result_pct": 0.3284,
+   "minutes": 180,
+   "version": "beginner-ideas-0.6",
+   "seq": 257,
+   "mode": "cash"
+  },
+  {
+   "asset": "SOL",
+   "kind": "WAIT_DIP",
+   "side": "BUY_FIRST",
+   "entry": 60.41,
+   "entry_at": "2026-12-06T22:00:00Z",
+   "exit": 60.802665,
+   "exit_at": "2026-12-07T00:00:00Z",
+   "exit_why": "TARGET",
+   "result_pct": 0.2081,
+   "minutes": 120,
+   "version": "beginner-ideas-0.6",
+   "seq": 253,
+   "mode": "cash"
+  },
+  {
+   "asset": "XRP",
+   "kind": "WAIT_DIP",
+   "side": "BUY_FIRST",
+   "entry": 0.7756,
+   "entry_at": "2026-12-06T17:00:00Z",
+   "exit": 0.767981,
+   "exit_at": "2026-12-06T19:00:00Z",
+   "exit_why": "STOP",
+   "result_pct": -1.417,
+   "minutes": 120,
+   "version": "beginner-ideas-0.6",
+   "seq": 255,
+   "mode": "cash"
+  },
+  {
+   "asset": "BNB",
+   "kind": "SELL_REBUY",
+   "side": "SELL_FIRST",
+   "entry": 456.77,
+   "entry_at": "2026-12-06T16:01:29Z",
+   "exit": 444.77,
+   "exit_at": "2026-12-07T15:00:00Z",
+   "exit_why": "TARGET",
+   "result_pct": 2.3699,
+   "minutes": 1378,
+   "version": "beginner-ideas-0.6",
+   "seq": 258,
+   "mode": "holder"
+  },
+  {
+   "asset": "SOL",
+   "kind": "SELL_REBUY",
+   "side": "SELL_FIRST",
+   "entry": 61.85,
+   "entry_at": "2026-12-06T16:01:29Z",
+   "exit": 61.34,
+   "exit_at": "2026-12-07T16:00:00Z",
+   "exit_why": "END",
+   "result_pct": 0.3887,
+   "minutes": 1438,
+   "version": "beginner-ideas-0.6",
+   "seq": 254,
+   "mode": "holder"
+  },
+  {
+   "asset": "BTC",
+   "kind": "SELL_REBUY",
+   "side": "SELL_FIRST",
+   "entry": 46785.22,
+   "entry_at": "2026-12-06T16:01:29Z",
+   "exit": 47614.25,
+   "exit_at": "2026-12-07T16:00:00Z",
+   "exit_why": "END",
+   "result_pct": -2.0551,
+   "minutes": 1438,
+   "version": "beginner-ideas-0.6",
+   "seq": 250,
+   "mode": "holder"
+  },
   {
    "asset": "DOGE",
    "kind": "WAIT_DIP",
@@ -531,5 +631,5 @@
    "mode": "holder"
   }
  ],
- "built_at": "2026-12-07T17:01:01Z"
+ "built_at": "2026-12-07T18:01:09Z"
 }

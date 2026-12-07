@@ -1,6 +1,6 @@
 {
  "version": "weekly-check-0.1",
- "data_until": "2026-12-07T16:12:25Z",
+ "data_until": "2026-12-07T18:01:09Z",
  "btc_filter": {
   "n": 1,
   "shown_mean_edge_pct": 13.809,
@@ -10,83 +10,87 @@
  },
  "support_buy": {
   "all": {
-   "placed": 16,
-   "filled": 9,
-   "mean_p_reach": 0.419,
-   "trades": 9,
-   "target_share": 0.222,
-   "mean_p_bounce": 0.569,
-   "stop_share": 0.444,
-   "mean_p_break": 0.351,
+   "placed": 22,
+   "filled": 12,
+   "mean_p_reach": 0.509,
+   "trades": 12,
+   "target_share": 0.333,
+   "mean_p_bounce": 0.553,
+   "stop_share": 0.417,
+   "mean_p_break": 0.377,
    "net": {
-    "n": 9,
-    "mean_net_pct": -1.324,
+    "n": 12,
+    "mean_net_pct": -1.104,
     "ci95": [
-     -2.095,
-     -0.553
+     -1.76,
+     -0.448
     ],
-    "sum_net_pct": -11.915,
-    "wins": 2
+    "sum_net_pct": -13.245,
+    "wins": 4
    }
   },
   "strong": {
-   "placed": 13,
-   "filled": 7,
-   "mean_p_reach": 0.452,
-   "trades": 7,
-   "target_share": 0.143,
+   "placed": 16,
+   "filled": 8,
+   "mean_p_reach": 0.499,
+   "trades": 8,
+   "target_share": 0.25,
    "mean_p_bounce": 0.6,
-   "stop_share": 0.429,
+   "stop_share": 0.375,
    "mean_p_break": 0.3,
    "net": {
-    "n": 7,
-    "mean_net_pct": -1.348,
+    "n": 8,
+    "mean_net_pct": -1.172,
     "ci95": [
-     -2.124,
-     -0.571
+     -1.928,
+     -0.416
     ],
-    "sum_net_pct": -9.434,
-    "wins": 1
+    "sum_net_pct": -9.376,
+    "wins": 2
    }
   },
   "weak": {
-   "placed": 3,
-   "filled": 2,
-   "mean_p_reach": 0.275,
-   "trades": 2,
+   "placed": 6,
+   "filled": 4,
+   "mean_p_reach": 0.538,
+   "trades": 4,
    "target_share": 0.5,
    "mean_p_bounce": 0.46,
    "stop_share": 0.5,
    "mean_p_break": 0.53,
    "net": {
-    "n": 2,
-    "mean_net_pct": -1.241,
+    "n": 4,
+    "mean_net_pct": -0.967,
     "ci95": [
-     -4.188,
-     1.706
+     -2.392,
+     0.458
     ],
-    "sum_net_pct": -2.481,
-    "wins": 1
+    "sum_net_pct": -3.87,
+    "wins": 2
    }
   },
   "by_asset": {
    "BNB": {
-    "placed": 0,
-    "filled": 0,
-    "mean_p_reach": null,
-    "trades": 0,
-    "target_share": null,
-    "mean_p_bounce": null,
-    "stop_share": null,
-    "mean_p_break": null,
+    "placed": 1,
+    "filled": 1,
+    "mean_p_reach": 0.727,
+    "trades": 1,
+    "target_share": 1.0,
+    "mean_p_bounce": 0.46,
+    "stop_share": 0.0,
+    "mean_p_break": 0.53,
     "net": {
-     "n": 0
+     "n": 1,
+     "mean_net_pct": 0.178,
+     "ci95": null,
+     "sum_net_pct": 0.178,
+     "wins": 1
     }
    },
    "BTC": {
-    "placed": 3,
+    "placed": 4,
     "filled": 1,
-    "mean_p_reach": 0.206,
+    "mean_p_reach": 0.319,
     "trades": 1,
     "target_share": 0.0,
     "mean_p_bounce": 0.6,
@@ -101,9 +105,9 @@
     }
    },
    "DOGE": {
-    "placed": 1,
+    "placed": 2,
     "filled": 1,
-    "mean_p_reach": 0.677,
+    "mean_p_reach": 0.676,
     "trades": 1,
     "target_share": 1.0,
     "mean_p_bounce": 0.6,
@@ -118,9 +122,9 @@
     }
    },
    "ETH": {
-    "placed": 4,
+    "placed": 5,
     "filled": 2,
-    "mean_p_reach": 0.404,
+    "mean_p_reach": 0.473,
     "trades": 2,
     "target_share": 0.0,
     "mean_p_bounce": 0.53,
@@ -138,23 +142,23 @@
     }
    },
    "SOL": {
-    "placed": 4,
-    "filled": 2,
-    "mean_p_reach": 0.319,
-    "trades": 2,
-    "target_share": 0.0,
+    "placed": 5,
+    "filled": 3,
+    "mean_p_reach": 0.395,
+    "trades": 3,
+    "target_share": 0.333,
     "mean_p_bounce": 0.6,
-    "stop_share": 0.5,
+    "stop_share": 0.333,
     "mean_p_break": 0.3,
     "net": {
-     "n": 2,
-     "mean_net_pct": -1.554,
+     "n": 3,
+     "mean_net_pct": -1.017,
      "ci95": [
-      -1.874,
-      -1.234
+      -2.086,
+      0.053
      ],
-     "sum_net_pct": -3.108,
-     "wins": 0
+     "sum_net_pct": -3.05,
+     "wins": 1
     }
    },
    "XAU": {
@@ -178,22 +182,26 @@
     }
    },
    "XRP": {
-    "placed": 0,
-    "filled": 0,
-    "mean_p_reach": null,
-    "trades": 0,
-    "target_share": null,
-    "mean_p_bounce": null,
-    "stop_share": null,
-    "mean_p_break": null,
+    "placed": 1,
+    "filled": 1,
+    "mean_p_reach": 1.0,
+    "trades": 1,
+    "target_share": 0.0,
+    "mean_p_bounce": 0.46,
+    "stop_share": 1.0,
+    "mean_p_break": 0.53,
     "net": {
-     "n": 0
+     "n": 1,
+     "mean_net_pct": -1.567,
+     "ci95": null,
+     "sum_net_pct": -1.567,
+     "wins": 0
     }
    }
   },
   "ready_to_sell": false,
   "missing": [
-   "91 trades",
+   "88 trades",
    "mean net after fees above 0 with 95% confidence",
    "target share within 8 points of the shown bounce chance"
   ]

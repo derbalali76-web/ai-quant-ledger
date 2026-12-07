@@ -1,10 +1,48 @@
 {
  "version": "beginner-ideas-0.6",
  "ideas": 172,
- "scored": 124,
- "scored_current_version": 0,
- "by_kind": {},
- "by_kind_horizon": {},
+ "scored": 136,
+ "scored_current_version": 12,
+ "by_kind": {
+  "HOLD_SELL_ABOVE": {
+   "n": 3,
+   "mean_edge_pct": 1.75,
+   "success_rate": 1.0,
+   "verdict": "INSUFFICIENT"
+  },
+  "SELL_REBUY": {
+   "n": 3,
+   "mean_edge_pct": 0.235,
+   "success_rate": 0.667,
+   "verdict": "INSUFFICIENT"
+  },
+  "WAIT_DIP": {
+   "n": 6,
+   "mean_edge_pct": -0.823,
+   "success_rate": 0.333,
+   "verdict": "INSUFFICIENT"
+  }
+ },
+ "by_kind_horizon": {
+  "HOLD_SELL_ABOVE|HOURS": {
+   "n": 3,
+   "mean_edge_pct": 1.75,
+   "success_rate": 1.0,
+   "verdict": "INSUFFICIENT"
+  },
+  "SELL_REBUY|HOURS": {
+   "n": 3,
+   "mean_edge_pct": 0.235,
+   "success_rate": 0.667,
+   "verdict": "INSUFFICIENT"
+  },
+  "WAIT_DIP|HOURS": {
+   "n": 6,
+   "mean_edge_pct": -0.823,
+   "success_rate": 0.333,
+   "verdict": "INSUFFICIENT"
+  }
+ },
  "by_version": {
   "beginner-ideas-0.1": {
    "scored": 14,
@@ -359,9 +397,240 @@
      "verdict": "INSUFFICIENT"
     }
    }
+  },
+  "beginner-ideas-0.6": {
+   "scored": 12,
+   "by_kind": {
+    "HOLD_SELL_ABOVE": {
+     "n": 3,
+     "mean_edge_pct": 1.75,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    },
+    "SELL_REBUY": {
+     "n": 3,
+     "mean_edge_pct": 0.235,
+     "success_rate": 0.667,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT_DIP": {
+     "n": 6,
+     "mean_edge_pct": -0.823,
+     "success_rate": 0.333,
+     "verdict": "INSUFFICIENT"
+    }
+   },
+   "by_kind_horizon": {
+    "HOLD_SELL_ABOVE|HOURS": {
+     "n": 3,
+     "mean_edge_pct": 1.75,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    },
+    "SELL_REBUY|HOURS": {
+     "n": 3,
+     "mean_edge_pct": 0.235,
+     "success_rate": 0.667,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT_DIP|HOURS": {
+     "n": 6,
+     "mean_edge_pct": -0.823,
+     "success_rate": 0.333,
+     "verdict": "INSUFFICIENT"
+    }
+   }
   }
  },
- "by_asset": {},
+ "by_asset": {
+  "BTC": {
+   "scored": 2,
+   "by_kind": {
+    "SELL_REBUY": {
+     "n": 1,
+     "mean_edge_pct": -2.055,
+     "success_rate": 0.0,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT_DIP": {
+     "n": 1,
+     "mean_edge_pct": -1.447,
+     "success_rate": 0.0,
+     "verdict": "INSUFFICIENT"
+    }
+   },
+   "by_kind_horizon": {
+    "SELL_REBUY|HOURS": {
+     "n": 1,
+     "mean_edge_pct": -2.055,
+     "success_rate": 0.0,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT_DIP|HOURS": {
+     "n": 1,
+     "mean_edge_pct": -1.447,
+     "success_rate": 0.0,
+     "verdict": "INSUFFICIENT"
+    }
+   }
+  },
+  "ETH": {
+   "scored": 2,
+   "by_kind": {
+    "HOLD_SELL_ABOVE": {
+     "n": 1,
+     "mean_edge_pct": 1.208,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT_DIP": {
+     "n": 1,
+     "mean_edge_pct": -2.229,
+     "success_rate": 0.0,
+     "verdict": "INSUFFICIENT"
+    }
+   },
+   "by_kind_horizon": {
+    "HOLD_SELL_ABOVE|HOURS": {
+     "n": 1,
+     "mean_edge_pct": 1.208,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT_DIP|HOURS": {
+     "n": 1,
+     "mean_edge_pct": -2.229,
+     "success_rate": 0.0,
+     "verdict": "INSUFFICIENT"
+    }
+   }
+  },
+  "SOL": {
+   "scored": 2,
+   "by_kind": {
+    "SELL_REBUY": {
+     "n": 1,
+     "mean_edge_pct": 0.389,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT_DIP": {
+     "n": 1,
+     "mean_edge_pct": 1.468,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    }
+   },
+   "by_kind_horizon": {
+    "SELL_REBUY|HOURS": {
+     "n": 1,
+     "mean_edge_pct": 0.389,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT_DIP|HOURS": {
+     "n": 1,
+     "mean_edge_pct": 1.468,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    }
+   }
+  },
+  "XRP": {
+   "scored": 2,
+   "by_kind": {
+    "HOLD_SELL_ABOVE": {
+     "n": 1,
+     "mean_edge_pct": 0.638,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT_DIP": {
+     "n": 1,
+     "mean_edge_pct": -3.511,
+     "success_rate": 0.0,
+     "verdict": "INSUFFICIENT"
+    }
+   },
+   "by_kind_horizon": {
+    "HOLD_SELL_ABOVE|HOURS": {
+     "n": 1,
+     "mean_edge_pct": 0.638,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT_DIP|HOURS": {
+     "n": 1,
+     "mean_edge_pct": -3.511,
+     "success_rate": 0.0,
+     "verdict": "INSUFFICIENT"
+    }
+   }
+  },
+  "BNB": {
+   "scored": 2,
+   "by_kind": {
+    "SELL_REBUY": {
+     "n": 1,
+     "mean_edge_pct": 2.37,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT_DIP": {
+     "n": 1,
+     "mean_edge_pct": 1.296,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    }
+   },
+   "by_kind_horizon": {
+    "SELL_REBUY|HOURS": {
+     "n": 1,
+     "mean_edge_pct": 2.37,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT_DIP|HOURS": {
+     "n": 1,
+     "mean_edge_pct": 1.296,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    }
+   }
+  },
+  "DOGE": {
+   "scored": 2,
+   "by_kind": {
+    "HOLD_SELL_ABOVE": {
+     "n": 1,
+     "mean_edge_pct": 3.403,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT_DIP": {
+     "n": 1,
+     "mean_edge_pct": -0.514,
+     "success_rate": 0.0,
+     "verdict": "INSUFFICIENT"
+    }
+   },
+   "by_kind_horizon": {
+    "HOLD_SELL_ABOVE|HOURS": {
+     "n": 1,
+     "mean_edge_pct": 3.403,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT_DIP|HOURS": {
+     "n": 1,
+     "mean_edge_pct": -0.514,
+     "success_rate": 0.0,
+     "verdict": "INSUFFICIENT"
+    }
+   }
+  }
+ },
+ "sell_rebuy_rose_no_return": 0.667,
  "btc_filter": {
   "n": 1,
   "shown_mean_edge_pct": 13.809,
@@ -370,36 +639,36 @@
   "verdict": "INSUFFICIENT"
  },
  "buyers_filter": {
-  "n": 1,
-  "shown_mean_edge_pct": 4.047,
-  "shadow_mean_edge_pct": -4.224,
-  "filter_better_share": 1.0,
+  "n": 2,
+  "shown_mean_edge_pct": 0.268,
+  "shadow_mean_edge_pct": -2.008,
+  "filter_better_share": 0.5,
   "verdict": "INSUFFICIENT"
  },
  "support_buy": {
   "strong": {
-   "dips": 13,
-   "reach_shown": 0.452,
-   "reach_happened": 0.538,
-   "bought": 7,
+   "dips": 16,
+   "reach_shown": 0.499,
+   "reach_happened": 0.5,
+   "bought": 8,
    "bounce_shown": 0.6,
-   "bounce_happened": 0.143,
-   "broke": 0.429
+   "bounce_happened": 0.25,
+   "broke": 0.375
   },
   "weak": {
-   "dips": 3,
-   "reach_shown": 0.275,
+   "dips": 6,
+   "reach_shown": 0.538,
    "reach_happened": 0.667,
-   "bought": 2,
+   "bought": 4,
    "bounce_shown": 0.46,
    "bounce_happened": 0.5,
    "broke": 0.5
   }
  },
  "last_run": {
-  "at": "2026-12-07T17:01:01Z",
+  "at": "2026-12-07T18:01:09Z",
   "added": 0,
-  "scored": 0,
+  "scored": 12,
   "trend_in_snapshot": true
  }
 }
