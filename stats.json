@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated_at": "2026-12-07T00:03:06Z",
- "chain_head": "d67a6e2cef685bacf9f03f4c7edc5bdaa3a8ba76c8b0c2f723553d0e22ee4715",
- "lines": 2938,
+ "updated_at": "2026-12-07T01:01:01Z",
+ "chain_head": "7803bc3272dfc8d11d3ec3bf55bbf8254bfe59a5a9e9b5972cd49e083aecb4e8",
+ "lines": 2942,
  "tracking_since": "2026-11-16T02:48:38Z",
  "days_tracked": 20,
  "recommendations": {
@@ -24,7 +24,7 @@
  "by_horizon": {},
  "by_model": {},
  "analysis": {
-  "days": 18,
+  "days": 19,
   "scored": 9,
   "correct": 6,
   "accuracy": 0.6667,
@@ -906,6 +906,17 @@
   }
  },
  "briefs": [
+  {
+   "seq": 2939,
+   "asset": "XAU",
+   "date": "2026-12-07",
+   "bias": "UP",
+   "price": 3801.19,
+   "recorded_at": "2026-12-07T01:01:01Z",
+   "outcome": "PENDING",
+   "close": null,
+   "baseline_up_correct": null
+  },
   {
    "seq": 2934,
    "asset": "DOGE",
@@ -10565,7 +10576,7 @@
    "by_horizon": {},
    "by_model": {},
    "analysis": {
-    "days": 18,
+    "days": 19,
     "scored": 9,
     "correct": 6,
     "accuracy": 0.6667,
@@ -10755,23 +10766,12 @@
   }
  },
  "outcome3": {
-  "recorded": 21,
-  "settled": 17,
+  "recorded": 22,
+  "settled": 18,
   "with_likely": 15,
   "likely_correct": 10,
   "expected_correct": 9.83,
   "recent": [
-   {
-    "asset": "BTC",
-    "date": "2026-11-29",
-    "likely": "NONE",
-    "p": [
-     0.376,
-     0.11,
-     0.514
-    ],
-    "outcome": "DOWN"
-   },
    {
     "asset": "BTC",
     "date": "2026-12-04",
@@ -10836,7 +10836,7 @@
      0.493,
      0.0
     ],
-    "outcome": null
+    "outcome": "UP"
    },
    {
     "asset": "BTC",
@@ -10868,6 +10868,17 @@
      0.498,
      0.502,
      0.0
+    ],
+    "outcome": null
+   },
+   {
+    "asset": "XAU",
+    "date": "2026-12-07",
+    "likely": "DOWN",
+    "p": [
+     0.754,
+     0.243,
+     0.003
     ],
     "outcome": null
    }
