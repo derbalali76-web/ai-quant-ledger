@@ -1,7 +1,7 @@
 {
  "version": "beginner-ideas-0.8",
- "ideas": 197,
- "scored": 138,
+ "ideas": 206,
+ "scored": 150,
  "scored_current_version": 0,
  "by_kind": {},
  "by_kind_horizon": {},
@@ -361,12 +361,12 @@
    }
   },
   "beginner-ideas-0.6": {
-   "scored": 14,
+   "scored": 26,
    "by_kind": {
     "HOLD_SELL_ABOVE": {
-     "n": 4,
-     "mean_edge_pct": 1.108,
-     "success_rate": 0.75,
+     "n": 10,
+     "mean_edge_pct": -1.28,
+     "success_rate": 0.4,
      "verdict": "INSUFFICIENT"
     },
     "SELL_REBUY": {
@@ -375,18 +375,24 @@
      "success_rate": 0.667,
      "verdict": "INSUFFICIENT"
     },
+    "WAIT": {
+     "n": 1,
+     "mean_edge_pct": 3.933,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    },
     "WAIT_DIP": {
-     "n": 7,
-     "mean_edge_pct": -0.683,
-     "success_rate": 0.429,
+     "n": 12,
+     "mean_edge_pct": 1.294,
+     "success_rate": 0.667,
      "verdict": "INSUFFICIENT"
     }
    },
    "by_kind_horizon": {
     "HOLD_SELL_ABOVE|HOURS": {
-     "n": 4,
-     "mean_edge_pct": 1.108,
-     "success_rate": 0.75,
+     "n": 10,
+     "mean_edge_pct": -1.28,
+     "success_rate": 0.4,
      "verdict": "INSUFFICIENT"
     },
     "SELL_REBUY|HOURS": {
@@ -395,10 +401,16 @@
      "success_rate": 0.667,
      "verdict": "INSUFFICIENT"
     },
+    "WAIT|HOURS": {
+     "n": 1,
+     "mean_edge_pct": 3.933,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    },
     "WAIT_DIP|HOURS": {
-     "n": 7,
-     "mean_edge_pct": -0.683,
-     "success_rate": 0.429,
+     "n": 12,
+     "mean_edge_pct": 1.294,
+     "success_rate": 0.667,
      "verdict": "INSUFFICIENT"
     }
    }
@@ -421,28 +433,28 @@
  },
  "support_buy": {
   "strong": {
-   "dips": 16,
-   "reach_shown": 0.499,
-   "reach_happened": 0.5,
-   "bought": 8,
+   "dips": 19,
+   "reach_shown": 0.55,
+   "reach_happened": 0.579,
+   "bought": 11,
    "bounce_shown": 0.6,
-   "bounce_happened": 0.25,
-   "broke": 0.375
+   "bounce_happened": 0.364,
+   "broke": 0.364
   },
   "weak": {
-   "dips": 7,
-   "reach_shown": 0.565,
-   "reach_happened": 0.714,
-   "bought": 5,
+   "dips": 9,
+   "reach_shown": 0.623,
+   "reach_happened": 0.778,
+   "bought": 7,
    "bounce_shown": 0.46,
-   "bounce_happened": 0.4,
-   "broke": 0.6
+   "bounce_happened": 0.571,
+   "broke": 0.429
   }
  },
  "last_run": {
-  "at": "2026-12-08T17:08:44Z",
-  "added": 0,
-  "scored": 0,
+  "at": "2026-12-08T18:01:12Z",
+  "added": 9,
+  "scored": 12,
   "skipped": {},
   "trend_in_snapshot": true
  }

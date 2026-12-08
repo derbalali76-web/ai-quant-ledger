@@ -1,13 +1,13 @@
 {
  "since": "2026-12-08T11:00:00Z",
  "total": {
-  "n": 3,
-  "wins": 0,
-  "win_rate": 0.0,
-  "sum_pct": -3.947,
-  "avg_pct": -1.316,
-  "avg_minutes": 220,
-  "targets": 0,
+  "n": 4,
+  "wins": 1,
+  "win_rate": 0.25,
+  "sum_pct": -3.448,
+  "avg_pct": -0.862,
+  "avg_minutes": 225,
+  "targets": 1,
   "stops": 3
  },
  "by_asset": {
@@ -40,17 +40,27 @@
    "avg_minutes": 240,
    "targets": 0,
    "stops": 1
+  },
+  "XRP": {
+   "n": 1,
+   "wins": 1,
+   "win_rate": 1.0,
+   "sum_pct": 0.499,
+   "avg_pct": 0.499,
+   "avg_minutes": 240,
+   "targets": 1,
+   "stops": 0
   }
  },
  "by_side": {
   "BUY_FIRST": {
-   "n": 3,
-   "wins": 0,
-   "win_rate": 0.0,
-   "sum_pct": -3.947,
-   "avg_pct": -1.316,
-   "avg_minutes": 220,
-   "targets": 0,
+   "n": 4,
+   "wins": 1,
+   "win_rate": 0.25,
+   "sum_pct": -3.448,
+   "avg_pct": -0.862,
+   "avg_minutes": 225,
+   "targets": 1,
    "stops": 3
   },
   "SELL_FIRST": {
@@ -58,6 +68,21 @@
   }
  },
  "trades": [
+  {
+   "asset": "XRP",
+   "kind": "ACCOUNT",
+   "side": "BUY_FIRST",
+   "entry": 0.7889,
+   "entry_at": "2026-12-08T14:00:00Z",
+   "exit": 0.794028,
+   "exit_at": "2026-12-08T18:00:00Z",
+   "exit_why": "TARGET",
+   "result_pct": 0.4991,
+   "minutes": 240,
+   "version": "paper-portfolio-0.2",
+   "seq": 291,
+   "mode": "cash"
+  },
   {
    "asset": "BTC",
    "kind": "ACCOUNT",
@@ -104,5 +129,5 @@
    "mode": "cash"
   }
  ],
- "built_at": "2026-12-08T17:08:44Z"
+ "built_at": "2026-12-08T18:01:13Z"
 }
