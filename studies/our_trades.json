@@ -1,16 +1,26 @@
 {
  "since": "2026-12-08T11:00:00Z",
  "total": {
-  "n": 2,
+  "n": 3,
   "wins": 0,
   "win_rate": 0.0,
-  "sum_pct": -2.3,
-  "avg_pct": -1.15,
-  "avg_minutes": 240,
+  "sum_pct": -3.947,
+  "avg_pct": -1.316,
+  "avg_minutes": 220,
   "targets": 0,
-  "stops": 2
+  "stops": 3
  },
  "by_asset": {
+  "BTC": {
+   "n": 1,
+   "wins": 0,
+   "win_rate": 0.0,
+   "sum_pct": -1.648,
+   "avg_pct": -1.648,
+   "avg_minutes": 180,
+   "targets": 0,
+   "stops": 1
+  },
   "DOGE": {
    "n": 1,
    "wins": 0,
@@ -34,20 +44,35 @@
  },
  "by_side": {
   "BUY_FIRST": {
-   "n": 2,
+   "n": 3,
    "wins": 0,
    "win_rate": 0.0,
-   "sum_pct": -2.3,
-   "avg_pct": -1.15,
-   "avg_minutes": 240,
+   "sum_pct": -3.947,
+   "avg_pct": -1.316,
+   "avg_minutes": 220,
    "targets": 0,
-   "stops": 2
+   "stops": 3
   },
   "SELL_FIRST": {
    "n": 0
   }
  },
  "trades": [
+  {
+   "asset": "BTC",
+   "kind": "ACCOUNT",
+   "side": "BUY_FIRST",
+   "entry": 47014.53,
+   "entry_at": "2026-12-08T14:00:00Z",
+   "exit": 46309.31205,
+   "exit_at": "2026-12-08T17:00:00Z",
+   "exit_why": "STOP",
+   "result_pct": -1.6476,
+   "minutes": 180,
+   "version": "paper-portfolio-0.2",
+   "seq": 285,
+   "mode": "cash"
+  },
   {
    "asset": "DOGE",
    "kind": "ACCOUNT",
@@ -79,5 +104,5 @@
    "mode": "cash"
   }
  ],
- "built_at": "2026-12-08T16:03:11Z"
+ "built_at": "2026-12-08T17:03:51Z"
 }
