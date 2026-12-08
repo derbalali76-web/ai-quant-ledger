@@ -1,0 +1,630 @@
+{
+ "version": "paper-portfolio-0.2",
+ "virtual": true,
+ "start_cash_per_asset": 1000.0,
+ "assets": {
+  "XAU": {
+   "equity": 997.61,
+   "return_pct": -0.24,
+   "since": "2026-12-08",
+   "history": [],
+   "trades": 0,
+   "wins": 0,
+   "win_rate": null,
+   "open": {
+    "entry": 3769.794,
+    "units": 0.265196,
+    "target": 3785.04,
+    "cancel": 3744.794,
+    "half_sold": false,
+    "opened": "2026-12-08T18:00:00Z",
+    "price": 3762.772
+   },
+   "opps": {
+    "list": [
+     {
+      "at": "2026-12-08T19:00:00Z",
+      "side": "BUY",
+      "entry": 3766.05,
+      "target": 3781.05,
+      "stop": 3741.05,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false
+     },
+     {
+      "at": "2026-12-08T18:00:00Z",
+      "side": "BUY",
+      "entry": 3769.794,
+      "target": 3785.04,
+      "stop": 3744.794,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": true
+     },
+     {
+      "at": "2026-12-08T18:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 3791.5,
+      "target": 3791.5,
+      "stop": 3735.03,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false,
+      "holder": true
+     }
+    ],
+    "n": 3,
+    "target": 0,
+    "stop": 0,
+    "open": 3,
+    "rate": null
+   }
+  },
+  "BTC": {
+   "equity": 981.96,
+   "return_pct": -1.8,
+   "since": "2026-12-08",
+   "history": [
+    {
+     "opened": "2026-12-08T14:00:00Z",
+     "closed": "2026-12-08T16:00:00Z",
+     "entry": 47014.53,
+     "exit": 46309.31205,
+     "half_at": null,
+     "pnl_usd": -16.4764,
+     "pnl_pct": -1.6476,
+     "why": "STOP"
+    }
+   ],
+   "trades": 1,
+   "wins": 0,
+   "win_rate": 0.0,
+   "open": {
+    "entry": 47509.5,
+    "units": 0.020686,
+    "target": 47818.31175,
+    "cancel": 46796.8575,
+    "half_sold": false,
+    "opened": "2026-12-08T20:00:00Z",
+    "price": 47505.28
+   },
+   "opps": {
+    "list": [
+     {
+      "at": "2026-12-08T20:00:00Z",
+      "side": "BUY",
+      "entry": 47509.5,
+      "target": 47818.31175,
+      "stop": 46796.8575,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": true
+     },
+     {
+      "at": "2026-12-08T20:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 47747.07,
+      "target": 47747.07,
+      "stop": 46737.89,
+      "why": "TARGET",
+      "exit": 47747.07,
+      "exit_at": "2026-12-08T20:00:00Z",
+      "taken": false,
+      "holder": true
+     },
+     {
+      "at": "2026-12-08T19:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 47255.83,
+      "target": 47255.83,
+      "stop": 46262.25,
+      "why": "TARGET",
+      "exit": 47255.83,
+      "exit_at": "2026-12-08T19:00:00Z",
+      "taken": false,
+      "holder": true
+     },
+     {
+      "at": "2026-12-08T17:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 46606.34,
+      "target": 46606.34,
+      "stop": 45509.9,
+      "why": "TARGET",
+      "exit": 46606.34,
+      "exit_at": "2026-12-08T17:00:00Z",
+      "taken": false,
+      "holder": true
+     }
+    ],
+    "n": 4,
+    "target": 3,
+    "stop": 0,
+    "open": 1,
+    "rate": 1.0
+   }
+  },
+  "ETH": {
+   "equity": 998.03,
+   "return_pct": -0.2,
+   "since": "2026-12-08",
+   "history": [],
+   "trades": 0,
+   "wins": 0,
+   "win_rate": null,
+   "open": {
+    "entry": 1435.09,
+    "units": 0.696298,
+    "target": 1449.03792,
+    "cancel": 1413.5636499999998,
+    "half_sold": false,
+    "opened": "2026-12-08T20:00:00Z",
+    "price": 1434.42
+   },
+   "opps": {
+    "list": [
+     {
+      "at": "2026-12-08T20:00:00Z",
+      "side": "BUY",
+      "entry": 1435.09,
+      "target": 1449.03792,
+      "stop": 1413.56365,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": true
+     },
+     {
+      "at": "2026-12-08T20:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 1463.02,
+      "target": 1463.02,
+      "stop": 1410.66,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false,
+      "holder": true
+     },
+     {
+      "at": "2026-12-08T19:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 1448.77,
+      "target": 1448.77,
+      "stop": 1383.24,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false,
+      "holder": true
+     },
+     {
+      "at": "2026-12-08T17:00:00Z",
+      "side": "SELL_REBUY",
+      "entry": 1411.89,
+      "target": 1383.24,
+      "stop": 1433.06835,
+      "why": "STOP",
+      "exit": 1433.06835,
+      "exit_at": "2026-12-08T18:00:00Z",
+      "taken": false,
+      "holder": true
+     }
+    ],
+    "n": 4,
+    "target": 0,
+    "stop": 1,
+    "open": 3,
+    "rate": 0.0
+   }
+  },
+  "SOL": {
+   "equity": 981.16,
+   "return_pct": -1.88,
+   "since": "2026-12-08",
+   "history": [
+    {
+     "opened": "2026-12-08T11:00:00Z",
+     "closed": "2026-12-08T14:00:00Z",
+     "entry": 60.06,
+     "exit": 59.194,
+     "half_at": null,
+     "pnl_usd": -15.8962,
+     "pnl_pct": -1.5896,
+     "why": "STOP"
+    }
+   ],
+   "trades": 1,
+   "wins": 0,
+   "win_rate": 0.0,
+   "open": {
+    "entry": 60.02,
+    "units": 16.383977,
+    "target": 61.104614999999995,
+    "cancel": 59.720499999999994,
+    "half_sold": false,
+    "opened": "2026-12-08T20:00:00Z",
+    "price": 59.93
+   },
+   "opps": {
+    "list": [
+     {
+      "at": "2026-12-08T20:00:00Z",
+      "side": "BUY",
+      "entry": 60.02,
+      "target": 61.104615,
+      "stop": 59.7205,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": true
+     },
+     {
+      "at": "2026-12-08T20:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 61.3,
+      "target": 61.3,
+      "stop": 59.74,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false,
+      "holder": true
+     },
+     {
+      "at": "2026-12-08T19:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 60.34,
+      "target": 60.34,
+      "stop": 59.09,
+      "why": "TARGET",
+      "exit": 60.34,
+      "exit_at": "2026-12-08T19:00:00Z",
+      "taken": false,
+      "holder": true
+     },
+     {
+      "at": "2026-12-08T18:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 59.09,
+      "target": 59.09,
+      "stop": 57.56,
+      "why": "TARGET",
+      "exit": 59.09,
+      "exit_at": "2026-12-08T18:00:00Z",
+      "taken": false,
+      "holder": true
+     },
+     {
+      "at": "2026-12-08T17:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 59.09,
+      "target": 59.09,
+      "stop": 57.56,
+      "why": "TARGET",
+      "exit": 59.09,
+      "exit_at": "2026-12-08T17:00:00Z",
+      "taken": false,
+      "holder": true
+     }
+    ],
+    "n": 5,
+    "target": 3,
+    "stop": 0,
+    "open": 2,
+    "rate": 1.0
+   }
+  },
+  "XRP": {
+   "equity": 1004.63,
+   "return_pct": 0.46,
+   "since": "2026-12-08",
+   "history": [
+    {
+     "opened": "2026-12-08T14:00:00Z",
+     "closed": "2026-12-08T17:00:00Z",
+     "entry": 0.7889,
+     "exit": 0.794028,
+     "half_at": null,
+     "pnl_usd": 4.9914,
+     "pnl_pct": 0.4991,
+     "why": "TARGET"
+    }
+   ],
+   "trades": 1,
+   "wins": 1,
+   "win_rate": 1.0,
+   "open": {
+    "entry": 0.7902,
+    "units": 1270.86586,
+    "target": 0.7953363,
+    "cancel": 0.778347,
+    "half_sold": false,
+    "opened": "2026-12-08T20:00:00Z",
+    "price": 0.7911
+   },
+   "opps": {
+    "list": [
+     {
+      "at": "2026-12-08T20:00:00Z",
+      "side": "BUY",
+      "entry": 0.7902,
+      "target": 0.795336,
+      "stop": 0.778347,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": true
+     },
+     {
+      "at": "2026-12-08T20:00:00Z",
+      "side": "SELL_REBUY",
+      "entry": 0.7983,
+      "target": 0.785117,
+      "stop": 0.810274,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false,
+      "holder": true
+     },
+     {
+      "at": "2026-12-08T19:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 0.804983,
+      "target": 0.804983,
+      "stop": 0.773667,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false,
+      "holder": true
+     },
+     {
+      "at": "2026-12-08T18:00:00Z",
+      "side": "SELL_REBUY",
+      "entry": 0.784,
+      "target": 0.773667,
+      "stop": 0.79576,
+      "why": "STOP",
+      "exit": 0.79576,
+      "exit_at": "2026-12-08T18:00:00Z",
+      "taken": false,
+      "holder": true
+     },
+     {
+      "at": "2026-12-08T17:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 0.796775,
+      "target": 0.796775,
+      "stop": 0.7663,
+      "why": "TARGET",
+      "exit": 0.796775,
+      "exit_at": "2026-12-08T17:00:00Z",
+      "taken": false,
+      "holder": true
+     }
+    ],
+    "n": 5,
+    "target": 1,
+    "stop": 1,
+    "open": 3,
+    "rate": 0.5
+   }
+  },
+  "BNB": {
+   "equity": 1000.0,
+   "return_pct": 0.0,
+   "since": "2026-12-08",
+   "history": [],
+   "trades": 0,
+   "wins": 0,
+   "win_rate": null,
+   "open": null,
+   "opps": {
+    "list": [
+     {
+      "at": "2026-12-08T20:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 448.6,
+      "target": 448.6,
+      "stop": 439.3,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false,
+      "holder": true
+     },
+     {
+      "at": "2026-12-08T19:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 448.34,
+      "target": 448.34,
+      "stop": 435.54,
+      "why": "TARGET",
+      "exit": 448.34,
+      "exit_at": "2026-12-08T19:00:00Z",
+      "taken": false,
+      "holder": true
+     },
+     {
+      "at": "2026-12-08T18:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 439.3,
+      "target": 439.3,
+      "stop": 431.69,
+      "why": "TARGET",
+      "exit": 439.3,
+      "exit_at": "2026-12-08T18:00:00Z",
+      "taken": false,
+      "holder": true
+     },
+     {
+      "at": "2026-12-08T17:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 439.3,
+      "target": 439.3,
+      "stop": 431.69,
+      "why": "TARGET",
+      "exit": 439.3,
+      "exit_at": "2026-12-08T17:00:00Z",
+      "taken": false,
+      "holder": true
+     }
+    ],
+    "n": 4,
+    "target": 3,
+    "stop": 0,
+    "open": 1,
+    "rate": 1.0
+   }
+  },
+  "DOGE": {
+   "equity": 992.9,
+   "return_pct": -0.71,
+   "since": "2026-12-08",
+   "history": [
+    {
+     "opened": "2026-12-08T11:00:00Z",
+     "closed": "2026-12-08T14:00:00Z",
+     "entry": 0.04899,
+     "exit": 0.048715,
+     "half_at": null,
+     "pnl_usd": -7.0998,
+     "pnl_pct": -0.71,
+     "why": "STOP"
+    }
+   ],
+   "trades": 1,
+   "wins": 0,
+   "win_rate": 0.0,
+   "open": null,
+   "opps": {
+    "list": [
+     {
+      "at": "2026-12-08T20:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 0.049355,
+      "target": 0.049355,
+      "stop": 0.048196,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false,
+      "holder": true
+     },
+     {
+      "at": "2026-12-08T19:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 0.048693,
+      "target": 0.048693,
+      "stop": 0.048,
+      "why": "TARGET",
+      "exit": 0.048693,
+      "exit_at": "2026-12-08T19:00:00Z",
+      "taken": false,
+      "holder": true
+     },
+     {
+      "at": "2026-12-08T18:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 0.04836,
+      "target": 0.04836,
+      "stop": 0.04706,
+      "why": "TARGET",
+      "exit": 0.04836,
+      "exit_at": "2026-12-08T18:00:00Z",
+      "taken": false,
+      "holder": true
+     },
+     {
+      "at": "2026-12-08T17:00:00Z",
+      "side": "HOLD_SELL_ABOVE",
+      "entry": 0.048693,
+      "target": 0.048693,
+      "stop": 0.04706,
+      "why": "TARGET",
+      "exit": 0.048693,
+      "exit_at": "2026-12-08T18:00:00Z",
+      "taken": false,
+      "holder": true
+     }
+    ],
+    "n": 4,
+    "target": 3,
+    "stop": 0,
+    "open": 1,
+    "rate": 1.0
+   }
+  }
+ },
+ "trades": [
+  {
+   "asset": "XRP",
+   "closed": "2026-12-08T17:00:00Z",
+   "entry": 0.7889,
+   "idea": 291,
+   "opened": "2026-12-08T14:00:00Z",
+   "pnl_pct": 0.4991,
+   "pnl_usd": 4.9914,
+   "version": "paper-portfolio-0.2",
+   "why": "TARGET"
+  },
+  {
+   "asset": "BTC",
+   "closed": "2026-12-08T16:00:00Z",
+   "entry": 47014.53,
+   "idea": 285,
+   "opened": "2026-12-08T14:00:00Z",
+   "pnl_pct": -1.6476,
+   "pnl_usd": -16.4764,
+   "version": "paper-portfolio-0.2",
+   "why": "STOP"
+  },
+  {
+   "asset": "DOGE",
+   "closed": "2026-12-08T14:00:00Z",
+   "entry": 0.04899,
+   "idea": 295,
+   "opened": "2026-12-08T11:00:00Z",
+   "pnl_pct": -0.71,
+   "pnl_usd": -7.0998,
+   "version": "paper-portfolio-0.2",
+   "why": "STOP"
+  },
+  {
+   "asset": "SOL",
+   "closed": "2026-12-08T14:00:00Z",
+   "entry": 60.06,
+   "idea": 289,
+   "opened": "2026-12-08T11:00:00Z",
+   "pnl_pct": -1.5896,
+   "pnl_usd": -15.8962,
+   "version": "paper-portfolio-0.2",
+   "why": "STOP"
+  }
+ ],
+ "total": {
+  "equity": 6956.29,
+  "start": 7000.0,
+  "return_pct": -0.62,
+  "trades": 4,
+  "wins": 1,
+  "win_rate": 0.25,
+  "avg_win_usd": 4.99,
+  "avg_loss_usd": -13.16,
+  "max_drawdown_pct": 0.0
+ },
+ "curve": [
+  {
+   "day": "2026-12-08",
+   "equity": 6956.29
+  }
+ ],
+ "last_run": "2026-12-08T21:01:07Z"
+}
