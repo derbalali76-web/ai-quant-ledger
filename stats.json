@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated_at": "2026-12-08T00:01:55Z",
- "chain_head": "6e4041d36196cf079d0bf9020b269f030ad49fa5fdb38f85777e6b3da2bc0d63",
- "lines": 3154,
+ "updated_at": "2026-12-08T01:01:07Z",
+ "chain_head": "d0d3f334e1d0f19dab306ce4148c38e08fc456d0736b0019c412d4e29d3f7742",
+ "lines": 3163,
  "tracking_since": "2026-11-16T02:48:38Z",
  "days_tracked": 21,
  "recommendations": {
@@ -24,11 +24,11 @@
  "by_horizon": {},
  "by_model": {},
  "analysis": {
-  "days": 19,
-  "scored": 9,
+  "days": 20,
+  "scored": 10,
   "correct": 6,
-  "accuracy": 0.6667,
-  "baseline_accuracy": 0.4444
+  "accuracy": 0.6,
+  "baseline_accuracy": 0.4
  },
  "recent": [],
  "scenarios": {
@@ -1175,6 +1175,17 @@
  },
  "briefs": [
   {
+   "seq": 3159,
+   "asset": "XAU",
+   "date": "2026-12-08",
+   "bias": "UP",
+   "price": 3763.53,
+   "recorded_at": "2026-12-08T01:01:07Z",
+   "outcome": "PENDING",
+   "close": null,
+   "baseline_up_correct": null
+  },
+  {
    "seq": 3150,
    "asset": "DOGE",
    "date": "2026-12-08",
@@ -1247,9 +1258,9 @@
    "bias": "UP",
    "price": 3801.19,
    "recorded_at": "2026-12-07T01:01:01Z",
-   "outcome": "PENDING",
-   "close": null,
-   "baseline_up_correct": null
+   "outcome": "WRONG",
+   "close": 3767.99,
+   "baseline_up_correct": false
   },
   {
    "seq": 2934,
@@ -11347,9 +11358,9 @@
    "XAU": {
     "hold": {
      "NOTHING": {
-      "n": 11,
+      "n": 12,
       "wins": 0,
-      "weeks": 2,
+      "weeks": 3,
       "mean": 0.0,
       "win_rate": 0.0,
       "verdict": null
@@ -11365,12 +11376,12 @@
     },
     "cash": {
      "NOTHING": {
-      "n": 11,
+      "n": 12,
       "wins": 0,
-      "weeks": 2,
+      "weeks": 3,
       "mean": 0.0,
       "win_rate": 0.0,
-      "ref_buy_hold_mean": -0.4478,
+      "ref_buy_hold_mean": -0.0471,
       "verdict": null
      },
      "BUY_NOW": {
@@ -11387,9 +11398,9 @@
    "BTC": {
     "hold": {
      "NOTHING": {
-      "n": 11,
+      "n": 12,
       "wins": 0,
-      "weeks": 2,
+      "weeks": 3,
       "mean": 0.0,
       "win_rate": 0.0,
       "verdict": null
@@ -11413,12 +11424,12 @@
     },
     "cash": {
      "NOTHING": {
-      "n": 11,
+      "n": 12,
       "wins": 0,
-      "weeks": 2,
+      "weeks": 3,
       "mean": 0.0,
       "win_rate": 0.0,
-      "ref_buy_hold_mean": -10.7909,
+      "ref_buy_hold_mean": -11.6133,
       "verdict": null
      },
      "BUY_NOW": {
@@ -11444,9 +11455,9 @@
    "ETH": {
     "hold": {
      "NOTHING": {
-      "n": 13,
+      "n": 14,
       "wins": 0,
-      "weeks": 2,
+      "weeks": 3,
       "mean": 0.0,
       "win_rate": 0.0,
       "verdict": null
@@ -11462,12 +11473,12 @@
     },
     "cash": {
      "NOTHING": {
-      "n": 13,
+      "n": 14,
       "wins": 0,
-      "weeks": 2,
+      "weeks": 3,
       "mean": 0.0,
       "win_rate": 0.0,
-      "ref_buy_hold_mean": -6.3794,
+      "ref_buy_hold_mean": -6.8939,
       "verdict": null
      },
      "WAIT_BUY_LOWER": {
@@ -11484,9 +11495,9 @@
    "SOL": {
     "hold": {
      "NOTHING": {
-      "n": 13,
+      "n": 14,
       "wins": 0,
-      "weeks": 2,
+      "weeks": 3,
       "mean": 0.0,
       "win_rate": 0.0,
       "verdict": null
@@ -11502,12 +11513,12 @@
     },
     "cash": {
      "NOTHING": {
-      "n": 13,
+      "n": 14,
       "wins": 0,
-      "weeks": 2,
+      "weeks": 3,
       "mean": 0.0,
       "win_rate": 0.0,
-      "ref_buy_hold_mean": -5.6459,
+      "ref_buy_hold_mean": -6.5814,
       "verdict": null
      },
      "WAIT_BUY_LOWER": {
@@ -11547,11 +11558,11 @@
    "by_horizon": {},
    "by_model": {},
    "analysis": {
-    "days": 19,
-    "scored": 9,
+    "days": 20,
+    "scored": 10,
     "correct": 6,
-    "accuracy": 0.6667,
-    "baseline_accuracy": 0.4444
+    "accuracy": 0.6,
+    "baseline_accuracy": 0.4
    },
    "recent": []
   },
@@ -11737,23 +11748,12 @@
   }
  },
  "outcome3": {
-  "recorded": 26,
+  "recorded": 27,
   "settled": 22,
   "with_likely": 16,
   "likely_correct": 11,
   "expected_correct": 10.59,
   "recent": [
-   {
-    "asset": "XRP",
-    "date": "2026-12-06",
-    "likely": "UP",
-    "p": [
-     0.214,
-     0.777,
-     0.009
-    ],
-    "outcome": "UP"
-   },
    {
     "asset": "SOL",
     "date": "2026-12-06",
@@ -11849,6 +11849,17 @@
     "p": [
      0.507,
      0.493,
+     0.0
+    ],
+    "outcome": null
+   },
+   {
+    "asset": "XAU",
+    "date": "2026-12-08",
+    "likely": "UP",
+    "p": [
+     0.242,
+     0.758,
      0.0
     ],
     "outcome": null
