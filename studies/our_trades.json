@@ -1,14 +1,14 @@
 {
  "since": "2026-11-23T10:44:33Z",
  "total": {
-  "n": 35,
+  "n": 36,
   "wins": 20,
-  "win_rate": 0.571,
-  "sum_pct": 12.616,
-  "avg_pct": 0.36,
-  "avg_minutes": 774,
+  "win_rate": 0.556,
+  "sum_pct": 11.816,
+  "avg_pct": 0.328,
+  "avg_minutes": 755,
   "targets": 13,
-  "stops": 6
+  "stops": 7
  },
  "by_asset": {
   "BNB": {
@@ -62,14 +62,14 @@
    "stops": 1
   },
   "XAU": {
-   "n": 8,
+   "n": 9,
    "wins": 4,
-   "win_rate": 0.5,
-   "sum_pct": 0.921,
-   "avg_pct": 0.115,
-   "avg_minutes": 668,
+   "win_rate": 0.444,
+   "sum_pct": 0.121,
+   "avg_pct": 0.013,
+   "avg_minutes": 607,
    "targets": 3,
-   "stops": 1
+   "stops": 2
   },
   "XRP": {
    "n": 1,
@@ -84,14 +84,14 @@
  },
  "by_side": {
   "BUY_FIRST": {
-   "n": 21,
+   "n": 22,
    "wins": 9,
-   "win_rate": 0.429,
-   "sum_pct": -2.409,
-   "avg_pct": -0.115,
-   "avg_minutes": 627,
+   "win_rate": 0.409,
+   "sum_pct": -3.209,
+   "avg_pct": -0.146,
+   "avg_minutes": 604,
    "targets": 6,
-   "stops": 6
+   "stops": 7
   },
   "SELL_FIRST": {
    "n": 14,
@@ -118,6 +118,21 @@
    "minutes": 180,
    "version": "beginner-ideas-0.6",
    "seq": 257,
+   "mode": "cash"
+  },
+  {
+   "asset": "XAU",
+   "kind": "WAIT_DIP",
+   "side": "BUY_FIRST",
+   "entry": 3789.13,
+   "entry_at": "2026-12-07T01:00:00Z",
+   "exit": 3762.595,
+   "exit_at": "2026-12-07T03:00:00Z",
+   "exit_why": "STOP",
+   "result_pct": -0.7995,
+   "minutes": 120,
+   "version": "beginner-ideas-0.6",
+   "seq": 273,
    "mode": "cash"
   },
   {
@@ -631,5 +646,5 @@
    "mode": "holder"
   }
  ],
- "built_at": "2026-12-08T01:01:09Z"
+ "built_at": "2026-12-08T02:01:05Z"
 }
