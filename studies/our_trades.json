@@ -1,17 +1,83 @@
 {
- "since": null,
+ "since": "2026-12-08T11:00:00Z",
  "total": {
-  "n": 0
+  "n": 2,
+  "wins": 0,
+  "win_rate": 0.0,
+  "sum_pct": -2.3,
+  "avg_pct": -1.15,
+  "avg_minutes": 240,
+  "targets": 0,
+  "stops": 2
  },
- "by_asset": {},
+ "by_asset": {
+  "DOGE": {
+   "n": 1,
+   "wins": 0,
+   "win_rate": 0.0,
+   "sum_pct": -0.71,
+   "avg_pct": -0.71,
+   "avg_minutes": 240,
+   "targets": 0,
+   "stops": 1
+  },
+  "SOL": {
+   "n": 1,
+   "wins": 0,
+   "win_rate": 0.0,
+   "sum_pct": -1.59,
+   "avg_pct": -1.59,
+   "avg_minutes": 240,
+   "targets": 0,
+   "stops": 1
+  }
+ },
  "by_side": {
   "BUY_FIRST": {
-   "n": 0
+   "n": 2,
+   "wins": 0,
+   "win_rate": 0.0,
+   "sum_pct": -2.3,
+   "avg_pct": -1.15,
+   "avg_minutes": 240,
+   "targets": 0,
+   "stops": 2
   },
   "SELL_FIRST": {
    "n": 0
   }
  },
- "trades": [],
- "built_at": "2026-12-08T14:01:11Z"
+ "trades": [
+  {
+   "asset": "DOGE",
+   "kind": "ACCOUNT",
+   "side": "BUY_FIRST",
+   "entry": 0.04899,
+   "entry_at": "2026-12-08T11:00:00Z",
+   "exit": 0.048715,
+   "exit_at": "2026-12-08T15:00:00Z",
+   "exit_why": "STOP",
+   "result_pct": -0.71,
+   "minutes": 240,
+   "version": "paper-portfolio-0.2",
+   "seq": 295,
+   "mode": "cash"
+  },
+  {
+   "asset": "SOL",
+   "kind": "ACCOUNT",
+   "side": "BUY_FIRST",
+   "entry": 60.06,
+   "entry_at": "2026-12-08T11:00:00Z",
+   "exit": 59.194,
+   "exit_at": "2026-12-08T15:00:00Z",
+   "exit_why": "STOP",
+   "result_pct": -1.5896,
+   "minutes": 240,
+   "version": "paper-portfolio-0.2",
+   "seq": 289,
+   "mode": "cash"
+  }
+ ],
+ "built_at": "2026-12-08T15:03:33Z"
 }
