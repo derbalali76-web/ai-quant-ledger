@@ -1,25 +1,25 @@
 {
  "schema": "decision-state-2",
- "updated_at": "2026-12-09T00:02:06Z",
+ "updated_at": "2026-12-09T00:48:51Z",
  "assets": {
   "XAU": {
    "asset": "XAU",
    "price": {
-    "value": 3751.497,
+    "value": 3751.431,
     "at": "2026-12-09T00:00:00Z"
    },
    "scenario": {
     "source": "advice-0.1.0",
-    "recorded_at": "2026-12-08T00:01:55Z",
+    "recorded_at": "2026-12-09T00:48:50Z",
     "hours": {
      "down": [
-      3772.78,
-      3755.21
+      3754.96,
+      3742.26
      ],
      "likely": "NONE",
      "up": [
-      3786.15,
-      3798.95
+      3789.8,
+      3798.87
      ]
     },
     "week": {
@@ -36,7 +36,7 @@
     "stage": "FORECAST"
    },
    "signal": {
-    "id": "c8e12f6425de",
+    "id": "7ac8cadaf24f",
     "kind": "NO_EDGE"
    },
    "actions": {
@@ -55,7 +55,7 @@
      "advice": "NOTHING",
      "reason": "advice-0.1.0"
     },
-    "signal_id": "c8e12f6425de"
+    "signal_id": "7ac8cadaf24f"
    },
    "view": {
     "holder": {
@@ -81,7 +81,7 @@
     "ok": true,
     "reasons": []
    },
-   "signature": "060ba98b1a13a625"
+   "signature": "8b7b21afb301c43d"
   },
   "BTC": {
    "asset": "BTC",
@@ -180,23 +180,23 @@
     "engine": "te-live-h1-0.1",
     "stage": "PAPER_TEST",
     "active": {
-     "t": "2026-12-09T00:00:00Z",
-     "limit": 46931.71,
-     "stop": 43760.79,
-     "target": 51688.11,
-     "entry_until": "2026-12-09T12:00:00Z",
-     "hold_bars": 30,
-     "rule": "te-0.2.0/H1_q0.1_E5d",
      "costs": {
-      "maker": 0.001,
-      "taker": 0.001,
       "half_spread": 0.0001,
-      "slippage": 0.0005
+      "maker": 0.001,
+      "slippage": 0.0005,
+      "taker": 0.001
      },
      "data": {
-      "klines": "https://data-api.binance.vision/api/v3/klines",
-      "funding": "https://www.binance.com/fapi/v1/fundingRate"
+      "funding": "https://www.binance.com/fapi/v1/fundingRate",
+      "klines": "https://data-api.binance.vision/api/v3/klines"
      },
+     "entry_until": "2026-12-09T12:00:00Z",
+     "hold_bars": 30,
+     "limit": 46931.71,
+     "rule": "te-0.2.0/H1_q0.1_E5d",
+     "stop": 43760.79,
+     "t": "2026-12-09T00:00:00Z",
+     "target": 51688.11,
      "seq": 127,
      "recorded_at": "2026-12-09T00:00:25Z",
      "status": "PENDING"
