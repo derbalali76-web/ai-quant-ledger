@@ -14,11 +14,37 @@
    "market": false,
    "open": null,
    "opps": {
-    "list": [],
-    "n": 0,
+    "list": [
+     {
+      "at": "2026-12-09T11:00:00Z",
+      "side": "BUY",
+      "asset": "XAU",
+      "entry": 3776.15,
+      "target": 3791.15,
+      "stop": 3757.5585,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false
+     },
+     {
+      "at": "2026-12-09T10:00:00Z",
+      "side": "SELL_REBUY",
+      "entry": 3782.6,
+      "target": 3767.6,
+      "stop": 3807.329,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false,
+      "holder": true,
+      "asset": "XAU"
+     }
+    ],
+    "n": 2,
     "target": 0,
     "stop": 0,
-    "open": 0,
+    "open": 2,
     "rate": null
    }
   },
@@ -41,17 +67,17 @@
       "entry": 48168.0,
       "target": 48481.092,
       "stop": 47391.762,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 48575.02,
+      "exit_at": "2026-12-09T11:00:00Z",
       "taken": false
      }
     ],
     "n": 1,
-    "target": 0,
+    "target": 1,
     "stop": 0,
-    "open": 1,
-    "rate": null
+    "open": 0,
+    "rate": 1.0
    }
   },
   "ETH": {
@@ -84,11 +110,25 @@
    "market": false,
    "open": null,
    "opps": {
-    "list": [],
-    "n": 0,
+    "list": [
+     {
+      "at": "2026-12-09T11:00:00Z",
+      "side": "SELL_REBUY",
+      "entry": 60.4,
+      "target": 60.0074,
+      "stop": 61.146,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false,
+      "holder": true,
+      "asset": "SOL"
+     }
+    ],
+    "n": 1,
     "target": 0,
     "stop": 0,
-    "open": 0,
+    "open": 1,
     "rate": null
    }
   },
@@ -103,11 +143,25 @@
    "market": false,
    "open": null,
    "opps": {
-    "list": [],
-    "n": 0,
+    "list": [
+     {
+      "at": "2026-12-09T11:00:00Z",
+      "side": "SELL_REBUY",
+      "entry": 0.7985,
+      "target": 0.79331,
+      "stop": 0.81025,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false,
+      "holder": true,
+      "asset": "XRP"
+     }
+    ],
+    "n": 1,
     "target": 0,
     "stop": 0,
-    "open": 0,
+    "open": 1,
     "rate": null
    }
   },
@@ -172,5 +226,5 @@
    "equity": 7000.0
   }
  ],
- "last_run": "2026-12-09T11:03:39Z"
+ "last_run": "2026-12-09T12:02:52Z"
 }
