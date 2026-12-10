@@ -1,7 +1,7 @@
 {
  "version": "beginner-ideas-1.2",
- "ideas": 710,
- "scored": 302,
+ "ideas": 722,
+ "scored": 314,
  "scored_current_version": 0,
  "by_kind": {},
  "by_kind_horizon": {},
@@ -594,56 +594,68 @@
    }
   },
   "beginner-ideas-1.1": {
-   "scored": 54,
+   "scored": 66,
    "by_kind": {
     "BUY_NOW": {
-     "n": 4,
-     "mean_edge_pct": 1.226,
-     "success_rate": 0.75,
+     "n": 5,
+     "mean_edge_pct": 0.427,
+     "success_rate": 0.6,
      "verdict": "INSUFFICIENT"
     },
     "HOLD_SELL_ABOVE": {
-     "n": 4,
-     "mean_edge_pct": 1.618,
-     "success_rate": 1.0,
+     "n": 6,
+     "mean_edge_pct": 0.433,
+     "success_rate": 0.667,
      "verdict": "INSUFFICIENT"
     },
     "SELL_REBUY": {
-     "n": 23,
-     "mean_edge_pct": 0.441,
-     "success_rate": 0.696,
+     "n": 27,
+     "mean_edge_pct": 0.56,
+     "success_rate": 0.741,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT": {
+     "n": 1,
+     "mean_edge_pct": 5.631,
+     "success_rate": 1.0,
      "verdict": "INSUFFICIENT"
     },
     "WAIT_DIP": {
-     "n": 23,
-     "mean_edge_pct": 1.74,
-     "success_rate": 0.87,
+     "n": 27,
+     "mean_edge_pct": 1.948,
+     "success_rate": 0.889,
      "verdict": "INSUFFICIENT"
     }
    },
    "by_kind_horizon": {
     "BUY_NOW|HOURS": {
-     "n": 4,
-     "mean_edge_pct": 1.226,
-     "success_rate": 0.75,
+     "n": 5,
+     "mean_edge_pct": 0.427,
+     "success_rate": 0.6,
      "verdict": "INSUFFICIENT"
     },
     "HOLD_SELL_ABOVE|HOURS": {
-     "n": 4,
-     "mean_edge_pct": 1.618,
-     "success_rate": 1.0,
+     "n": 6,
+     "mean_edge_pct": 0.433,
+     "success_rate": 0.667,
      "verdict": "INSUFFICIENT"
     },
     "SELL_REBUY|HOURS": {
-     "n": 23,
-     "mean_edge_pct": 0.441,
-     "success_rate": 0.696,
+     "n": 27,
+     "mean_edge_pct": 0.56,
+     "success_rate": 0.741,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT|HOURS": {
+     "n": 1,
+     "mean_edge_pct": 5.631,
+     "success_rate": 1.0,
      "verdict": "INSUFFICIENT"
     },
     "WAIT_DIP|HOURS": {
-     "n": 23,
-     "mean_edge_pct": 1.74,
-     "success_rate": 0.87,
+     "n": 27,
+     "mean_edge_pct": 1.948,
+     "success_rate": 0.889,
      "verdict": "INSUFFICIENT"
     }
    }
@@ -685,11 +697,11 @@
   }
  },
  "last_run": {
-  "at": "2026-12-10T15:02:54Z",
+  "at": "2026-12-10T16:02:01Z",
   "added": 12,
-  "scored": 10,
+  "scored": 12,
   "skipped": {
-   "XAU": "no price"
+   "XAU": "data paused: outliers/M15=1"
   },
   "trend_in_snapshot": true
  }
