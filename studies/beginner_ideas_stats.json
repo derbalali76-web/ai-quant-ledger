@@ -1,7 +1,7 @@
 {
  "version": "beginner-ideas-1.2",
- "ideas": 686,
- "scored": 260,
+ "ideas": 698,
+ "scored": 292,
  "scored_current_version": 0,
  "by_kind": {},
  "by_kind_horizon": {},
@@ -594,56 +594,56 @@
    }
   },
   "beginner-ideas-1.1": {
-   "scored": 12,
+   "scored": 44,
    "by_kind": {
     "BUY_NOW": {
-     "n": 1,
-     "mean_edge_pct": -0.032,
-     "success_rate": 0.0,
+     "n": 3,
+     "mean_edge_pct": 0.846,
+     "success_rate": 0.667,
      "verdict": "INSUFFICIENT"
     },
     "HOLD_SELL_ABOVE": {
-     "n": 1,
-     "mean_edge_pct": 0.284,
+     "n": 3,
+     "mean_edge_pct": 1.204,
      "success_rate": 1.0,
      "verdict": "INSUFFICIENT"
     },
     "SELL_REBUY": {
-     "n": 5,
-     "mean_edge_pct": 0.012,
-     "success_rate": 0.4,
+     "n": 19,
+     "mean_edge_pct": 0.301,
+     "success_rate": 0.632,
      "verdict": "INSUFFICIENT"
     },
     "WAIT_DIP": {
-     "n": 5,
-     "mean_edge_pct": 1.32,
-     "success_rate": 1.0,
+     "n": 19,
+     "mean_edge_pct": 1.624,
+     "success_rate": 0.895,
      "verdict": "INSUFFICIENT"
     }
    },
    "by_kind_horizon": {
     "BUY_NOW|HOURS": {
-     "n": 1,
-     "mean_edge_pct": -0.032,
-     "success_rate": 0.0,
+     "n": 3,
+     "mean_edge_pct": 0.846,
+     "success_rate": 0.667,
      "verdict": "INSUFFICIENT"
     },
     "HOLD_SELL_ABOVE|HOURS": {
-     "n": 1,
-     "mean_edge_pct": 0.284,
+     "n": 3,
+     "mean_edge_pct": 1.204,
      "success_rate": 1.0,
      "verdict": "INSUFFICIENT"
     },
     "SELL_REBUY|HOURS": {
-     "n": 5,
-     "mean_edge_pct": 0.012,
-     "success_rate": 0.4,
+     "n": 19,
+     "mean_edge_pct": 0.301,
+     "success_rate": 0.632,
      "verdict": "INSUFFICIENT"
     },
     "WAIT_DIP|HOURS": {
-     "n": 5,
-     "mean_edge_pct": 1.32,
-     "success_rate": 1.0,
+     "n": 19,
+     "mean_edge_pct": 1.624,
+     "success_rate": 0.895,
      "verdict": "INSUFFICIENT"
     }
    }
@@ -685,10 +685,12 @@
   }
  },
  "last_run": {
-  "at": "2026-12-10T13:01:14Z",
+  "at": "2026-12-10T14:03:06Z",
   "added": 12,
-  "scored": 0,
-  "skipped": {},
+  "scored": 32,
+  "skipped": {
+   "XAU": "no price"
+  },
   "trend_in_snapshot": true
  }
 }
