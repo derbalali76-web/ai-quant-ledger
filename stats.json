@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated_at": "2026-12-10T00:01:59Z",
- "chain_head": "36f5286cd6ad615db40f697b757398d7dffef8dd2707d1f8e57580ca09907490",
- "lines": 3579,
+ "updated_at": "2026-12-10T01:01:13Z",
+ "chain_head": "579740e6a2130f90c83790bf4347a0f358829637dd9e93b120080de00f6e9999",
+ "lines": 3589,
  "tracking_since": "2026-11-16T02:48:38Z",
  "days_tracked": 23,
  "recommendations": {
@@ -24,7 +24,7 @@
  "by_horizon": {},
  "by_model": {},
  "analysis": {
-  "days": 21,
+  "days": 22,
   "scored": 11,
   "correct": 6,
   "accuracy": 0.5455,
@@ -1283,6 +1283,17 @@
  },
  "briefs": [
   {
+   "seq": 3584,
+   "asset": "XAU",
+   "date": "2026-12-10",
+   "bias": "UP",
+   "price": 3817.03,
+   "recorded_at": "2026-12-10T01:01:13Z",
+   "outcome": "PENDING",
+   "close": null,
+   "baseline_up_correct": null
+  },
+  {
    "seq": 3575,
    "asset": "DOGE",
    "date": "2026-12-10",
@@ -1355,9 +1366,9 @@
    "bias": "SIDEWAYS",
    "price": 3769.95,
    "recorded_at": "2026-12-09T00:48:50Z",
-   "outcome": "PENDING",
-   "close": null,
-   "baseline_up_correct": null
+   "outcome": "NOT_SCORED",
+   "close": 3788.766,
+   "baseline_up_correct": true
   },
   {
    "seq": 3362,
@@ -12891,10 +12902,10 @@
       "verdict": null
      },
      "KEEP_SELL_HIGHER": {
-      "n": 1,
+      "n": 2,
       "wins": 0,
       "weeks": 1,
-      "mean": -3.915,
+      "mean": -3.9558,
       "win_rate": 0.0,
       "verdict": null
      }
@@ -12910,12 +12921,12 @@
       "verdict": null
      },
      "BUY_NOW": {
-      "n": 1,
-      "wins": 1,
+      "n": 2,
+      "wins": 2,
       "weeks": 1,
-      "mean": 4.508,
+      "mean": 4.7688,
       "win_rate": 1.0,
-      "ref_buy_hold_mean": 4.508,
+      "ref_buy_hold_mean": 4.7688,
       "verdict": null
      }
     }
@@ -12923,7 +12934,7 @@
    "BTC": {
     "hold": {
      "NOTHING": {
-      "n": 13,
+      "n": 14,
       "wins": 0,
       "weeks": 3,
       "mean": 0.0,
@@ -12949,12 +12960,12 @@
     },
     "cash": {
      "NOTHING": {
-      "n": 13,
+      "n": 14,
       "wins": 0,
       "weeks": 3,
       "mean": 0.0,
       "win_rate": 0.0,
-      "ref_buy_hold_mean": -12.3251,
+      "ref_buy_hold_mean": -12.4909,
       "verdict": null
      },
      "BUY_NOW": {
@@ -12980,7 +12991,7 @@
    "ETH": {
     "hold": {
      "NOTHING": {
-      "n": 15,
+      "n": 16,
       "wins": 0,
       "weeks": 3,
       "mean": 0.0,
@@ -12998,12 +13009,12 @@
     },
     "cash": {
      "NOTHING": {
-      "n": 15,
+      "n": 16,
       "wins": 0,
       "weeks": 3,
       "mean": 0.0,
       "win_rate": 0.0,
-      "ref_buy_hold_mean": -7.3918,
+      "ref_buy_hold_mean": -7.4635,
       "verdict": null
      },
      "WAIT_BUY_LOWER": {
@@ -13020,7 +13031,7 @@
    "SOL": {
     "hold": {
      "NOTHING": {
-      "n": 15,
+      "n": 16,
       "wins": 0,
       "weeks": 3,
       "mean": 0.0,
@@ -13038,12 +13049,12 @@
     },
     "cash": {
      "NOTHING": {
-      "n": 15,
+      "n": 16,
       "wins": 0,
       "weeks": 3,
       "mean": 0.0,
       "win_rate": 0.0,
-      "ref_buy_hold_mean": -7.3236,
+      "ref_buy_hold_mean": -7.6071,
       "verdict": null
      },
      "WAIT_BUY_LOWER": {
@@ -13058,7 +13069,7 @@
     }
    }
   },
-  "recorded": 113
+  "recorded": 114
  },
  "assets": {
   "XAU": {
@@ -13083,7 +13094,7 @@
    "by_horizon": {},
    "by_model": {},
    "analysis": {
-    "days": 21,
+    "days": 22,
     "scored": 11,
     "correct": 6,
     "accuracy": 0.5455,

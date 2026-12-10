@@ -2,13 +2,13 @@
  "version": "our-trades-0.1",
  "since": "2026-12-09T21:08:56Z",
  "total": {
-  "n": 1,
+  "n": 2,
   "wins": 1,
-  "open": 0,
-  "win_rate": 1.0,
+  "open": 1,
+  "win_rate": 0.5,
   "realized_pct": 1.778,
-  "open_now_pct": 0,
-  "net_pct": 1.778
+  "open_now_pct": -0.382,
+  "net_pct": 1.396
  },
  "by_asset": {
   "XAU": {
@@ -39,13 +39,13 @@
    "net_pct": 0
   },
   "SOL": {
-   "n": 0,
+   "n": 1,
    "wins": 0,
-   "open": 0,
-   "win_rate": null,
+   "open": 1,
+   "win_rate": 0.0,
    "realized_pct": 0,
-   "open_now_pct": 0,
-   "net_pct": 0
+   "open_now_pct": -0.382,
+   "net_pct": -0.382
   },
   "XRP": {
    "n": 0,
@@ -78,18 +78,30 @@
  "wins": [
   {
    "asset": "XAU",
+   "closed": "2026-12-09T22:00:00Z",
+   "entry": 3764.15,
+   "exit": 3833.004,
    "id": 1,
    "idea": 537,
-   "entry": 3764.15,
    "opened": "2026-12-09T20:00:00Z",
-   "exit": 3833.004,
-   "closed": "2026-12-09T22:00:00Z",
    "pnl_pct": 1.7783,
-   "waited": true,
    "strength": null,
-   "version": "our-trades-0.1"
+   "version": "our-trades-0.1",
+   "waited": true
   }
  ],
- "open": [],
- "built_at": "2026-12-10T00:02:04Z"
+ "open": [
+  {
+   "asset": "SOL",
+   "id": 2,
+   "entry": 61.51,
+   "opened": "2026-12-10T00:00:00Z",
+   "strength": "STRONG",
+   "target": 61.909815,
+   "now": 61.41,
+   "now_pct": -0.382,
+   "days": 0.0
+  }
+ ],
+ "built_at": "2026-12-10T01:01:21Z"
 }
