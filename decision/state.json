@@ -1,25 +1,25 @@
 {
  "schema": "decision-state-2",
- "updated_at": "2026-12-10T23:01:11Z",
+ "updated_at": "2026-12-11T00:03:05Z",
  "assets": {
   "XAU": {
    "asset": "XAU",
    "price": {
-    "value": 3684.065,
-    "at": "2026-12-10T22:00:00Z"
+    "value": 3664.938,
+    "at": "2026-12-11T00:00:00Z"
    },
    "scenario": {
     "source": "advice-0.1.0",
-    "recorded_at": "2026-12-10T01:01:13Z",
+    "recorded_at": "2026-12-11T00:03:04Z",
     "hours": {
      "down": [
-      3788.43,
-      3759.98
+      3646.37,
+      3622.6
      ],
      "likely": "NONE",
      "up": [
-      3843.88,
-      3869.55
+      3692.87,
+      3724.24
      ]
     },
     "week": {
@@ -36,7 +36,7 @@
     "stage": "FORECAST"
    },
    "signal": {
-    "id": "4a006f39f41e",
+    "id": "2e6505881614",
     "kind": "NO_EDGE"
    },
    "actions": {
@@ -55,7 +55,7 @@
      "advice": "NOTHING",
      "reason": "advice-0.1.0"
     },
-    "signal_id": "4a006f39f41e"
+    "signal_id": "2e6505881614"
    },
    "view": {
     "holder": {
@@ -81,26 +81,26 @@
     "ok": true,
     "reasons": []
    },
-   "signature": "94c1d6a2ea6d61bf"
+   "signature": "55fc38c8f420c1d4"
   },
   "BTC": {
    "asset": "BTC",
    "price": {
-    "value": 46972.14,
-    "at": "2026-12-10T23:00:00Z"
+    "value": 46920.25,
+    "at": "2026-12-11T00:00:00Z"
    },
    "scenario": {
     "source": "advice-0.1.0",
-    "recorded_at": "2026-12-10T00:01:59Z",
+    "recorded_at": "2026-12-11T00:03:04Z",
     "hours": {
      "down": [
-      50378.5,
-      50100.0
+      46656.19,
+      46037.69
      ],
      "likely": "NONE",
      "up": [
-      51019.81,
-      51771.52
+      47282.57,
+      47847.38
      ]
     },
     "week": {
@@ -117,7 +117,7 @@
     "stage": "FORECAST"
    },
    "signal": {
-    "id": "26af43e89ff2",
+    "id": "0d44fb34c49a",
     "kind": "NO_EDGE"
    },
    "actions": {
@@ -136,7 +136,7 @@
      "advice": "NOTHING",
      "reason": "advice-0.1.0"
     },
-    "signal_id": "26af43e89ff2"
+    "signal_id": "0d44fb34c49a"
    },
    "view": {
     "holder": {
@@ -209,26 +209,26 @@
     "ok": true,
     "reasons": []
    },
-   "signature": "7c8aa142aabd91a9"
+   "signature": "1c28486524468fd3"
   },
   "ETH": {
    "asset": "ETH",
    "price": {
-    "value": 1450.06,
-    "at": "2026-12-10T23:00:00Z"
+    "value": 1449.36,
+    "at": "2026-12-11T00:00:00Z"
    },
    "scenario": {
     "source": "advice-0.1.0",
-    "recorded_at": "2026-12-10T00:01:59Z",
+    "recorded_at": "2026-12-11T00:03:04Z",
     "hours": {
      "down": [
-      1498.5,
-      1481.06
+      1427.08,
+      1408.72
      ],
-     "likely": "NONE",
+     "likely": "UP",
      "up": [
-      1517.56,
-      1539.77
+      1463.7,
+      1481.39
      ]
     },
     "week": {
@@ -238,14 +238,104 @@
      ],
      "likely": "NONE",
      "up": [
-      1538.0,
-      1606.05
+      1518.56,
+      1538.0
      ]
     },
     "stage": "FORECAST"
    },
    "signal": {
-    "id": "67c4db744053",
+    "id": "fda168123654",
+    "kind": "UP_MOVE"
+   },
+   "actions": {
+    "holder": {
+     "action": "HOLD",
+     "stage": "SCENARIO",
+     "level": 1481.39,
+     "rebuy_at": null,
+     "advice": "KEEP_SELL_HIGHER",
+     "reason": "advice-0.1.0"
+    },
+    "cash": {
+     "action": "BUY",
+     "stage": "SCENARIO",
+     "level": null,
+     "advice": "BUY_NOW",
+     "reason": "advice-0.1.0"
+    },
+    "signal_id": "fda168123654"
+   },
+   "view": {
+    "holder": {
+     "verdict": "WAIT",
+     "signal_id": "fda168123654",
+     "plan": null,
+     "why": [
+      "not_yet_qualified"
+     ]
+    },
+    "cash": {
+     "verdict": "WAIT",
+     "signal_id": "fda168123654",
+     "plan": null,
+     "why": [
+      "not_yet_qualified"
+     ]
+    }
+   },
+   "radar": [
+    {
+     "id": "fda168123654",
+     "source": "advice-0.1.0",
+     "state": "FORMING",
+     "holder": "HOLD",
+     "cash": "BUY",
+     "level": null
+    }
+   ],
+   "opportunity": null,
+   "gates": {
+    "ok": true,
+    "reasons": []
+   },
+   "signature": "d7f8a33fc381cf67"
+  },
+  "SOL": {
+   "asset": "SOL",
+   "price": {
+    "value": 57.99,
+    "at": "2026-12-11T00:00:00Z"
+   },
+   "scenario": {
+    "source": "advice-0.1.0",
+    "recorded_at": "2026-12-11T00:03:04Z",
+    "hours": {
+     "down": [
+      57.56,
+      56.75
+     ],
+     "likely": "NONE",
+     "up": [
+      58.43,
+      59.17
+     ]
+    },
+    "week": {
+     "down": [
+      52.0,
+      null
+     ],
+     "likely": "NONE",
+     "up": [
+      60.13,
+      64.46
+     ]
+    },
+    "stage": "FORECAST"
+   },
+   "signal": {
+    "id": "2a95bab5380e",
     "kind": "NO_EDGE"
    },
    "actions": {
@@ -264,7 +354,7 @@
      "advice": "NOTHING",
      "reason": "advice-0.1.0"
     },
-    "signal_id": "67c4db744053"
+    "signal_id": "2a95bab5380e"
    },
    "view": {
     "holder": {
@@ -290,103 +380,13 @@
     "ok": true,
     "reasons": []
    },
-   "signature": "dbd9d24267620984"
-  },
-  "SOL": {
-   "asset": "SOL",
-   "price": {
-    "value": 58.2,
-    "at": "2026-12-10T23:00:00Z"
-   },
-   "scenario": {
-    "source": "advice-0.1.0",
-    "recorded_at": "2026-12-10T00:01:59Z",
-    "hours": {
-     "down": [
-      61.15,
-      60.08
-     ],
-     "likely": "UP",
-     "up": [
-      63.08,
-      64.14
-     ]
-    },
-    "week": {
-     "down": [
-      60.13,
-      52.0
-     ],
-     "likely": "NONE",
-     "up": [
-      64.46,
-      66.81
-     ]
-    },
-    "stage": "FORECAST"
-   },
-   "signal": {
-    "id": "311e5b279920",
-    "kind": "UP_MOVE"
-   },
-   "actions": {
-    "holder": {
-     "action": "HOLD",
-     "stage": "SCENARIO",
-     "level": 64.14,
-     "rebuy_at": null,
-     "advice": "KEEP_SELL_HIGHER",
-     "reason": "advice-0.1.0"
-    },
-    "cash": {
-     "action": "BUY",
-     "stage": "SCENARIO",
-     "level": null,
-     "advice": "BUY_NOW",
-     "reason": "advice-0.1.0"
-    },
-    "signal_id": "311e5b279920"
-   },
-   "view": {
-    "holder": {
-     "verdict": "WAIT",
-     "signal_id": "311e5b279920",
-     "plan": null,
-     "why": [
-      "not_yet_qualified"
-     ]
-    },
-    "cash": {
-     "verdict": "WAIT",
-     "signal_id": "311e5b279920",
-     "plan": null,
-     "why": [
-      "not_yet_qualified"
-     ]
-    }
-   },
-   "radar": [
-    {
-     "id": "311e5b279920",
-     "source": "advice-0.1.0",
-     "state": "FORMING",
-     "holder": "HOLD",
-     "cash": "BUY",
-     "level": null
-    }
-   ],
-   "opportunity": null,
-   "gates": {
-    "ok": true,
-    "reasons": []
-   },
-   "signature": "f128c85bb0179c87"
+   "signature": "776164bf6fcdd672"
   },
   "PAXG": {
    "asset": "PAXG",
    "price": {
-    "value": 3669.7,
-    "at": "2026-12-10T23:00:00Z"
+    "value": 3651.35,
+    "at": "2026-12-11T00:00:00Z"
    },
    "scenario": null,
    "signal": null,
