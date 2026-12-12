@@ -350,15 +350,27 @@
    "opps": {
     "list": [
      {
+      "at": "2026-12-12T15:00:00Z",
+      "side": "BUY",
+      "asset": "BTC",
+      "entry": 48018.18,
+      "target": 48168.0,
+      "stop": 47387.67,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false
+     },
+     {
       "at": "2026-12-12T12:00:00Z",
       "side": "BUY",
       "asset": "BTC",
       "entry": 47667.97,
       "target": 48266.67,
       "stop": 47066.84,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 48266.67,
+      "exit_at": "2026-12-12T15:00:00Z",
       "taken": false
      },
      {
@@ -950,11 +962,11 @@
       "taken": false
      }
     ],
-    "n": 50,
-    "target": 36,
+    "n": 51,
+    "target": 37,
     "stop": 13,
     "open": 1,
-    "rate": 0.735
+    "rate": 0.74
    }
   },
   "ETH": {
@@ -3975,5 +3987,5 @@
    "equity": 7000.0
   }
  ],
- "last_run": "2026-12-12T15:01:18Z"
+ "last_run": "2026-12-12T16:01:46Z"
 }
