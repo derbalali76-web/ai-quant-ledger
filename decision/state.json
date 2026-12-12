@@ -1,6 +1,6 @@
 {
  "schema": "decision-state-2",
- "updated_at": "2026-12-12T00:03:30Z",
+ "updated_at": "2026-12-12T01:01:06Z",
  "assets": {
   "XAU": {
    "asset": "XAU",
@@ -42,18 +42,16 @@
    "actions": {
     "holder": {
      "action": "HOLD",
-     "stage": "NONE",
+     "stage": "BLOCKED",
      "level": null,
      "rebuy_at": null,
-     "advice": "NOTHING",
-     "reason": "advice-0.1.0"
+     "reason": "stale_or_missing_price"
     },
     "cash": {
      "action": "WAIT",
-     "stage": "NONE",
+     "stage": "BLOCKED",
      "level": null,
-     "advice": "NOTHING",
-     "reason": "advice-0.1.0"
+     "reason": "stale_or_missing_price"
     },
     "signal_id": "2e6505881614"
    },
@@ -63,7 +61,7 @@
      "signal_id": null,
      "plan": null,
      "why": [
-      "no_edge"
+      "blocked:stale_or_missing_price"
      ]
     },
     "cash": {
@@ -71,23 +69,25 @@
      "signal_id": null,
      "plan": null,
      "why": [
-      "no_edge"
+      "blocked:stale_or_missing_price"
      ]
     }
    },
    "radar": [],
    "opportunity": null,
    "gates": {
-    "ok": true,
-    "reasons": []
+    "ok": false,
+    "reasons": [
+     "stale_or_missing_price"
+    ]
    },
-   "signature": "55fc38c8f420c1d4"
+   "signature": "893dcc78bd4f8739"
   },
   "BTC": {
    "asset": "BTC",
    "price": {
-    "value": 46962.88,
-    "at": "2026-12-12T00:00:00Z"
+    "value": 47184.01,
+    "at": "2026-12-12T01:00:00Z"
    },
    "scenario": {
     "source": "advice-0.1.0",
@@ -222,8 +222,8 @@
   "ETH": {
    "asset": "ETH",
    "price": {
-    "value": 1449.66,
-    "at": "2026-12-12T00:00:00Z"
+    "value": 1452.38,
+    "at": "2026-12-12T01:00:00Z"
    },
    "scenario": {
     "source": "advice-0.1.0",
@@ -312,8 +312,8 @@
   "SOL": {
    "asset": "SOL",
    "price": {
-    "value": 57.33,
-    "at": "2026-12-12T00:00:00Z"
+    "value": 57.54,
+    "at": "2026-12-12T01:00:00Z"
    },
    "scenario": {
     "source": "advice-0.1.0",
@@ -402,8 +402,8 @@
   "PAXG": {
    "asset": "PAXG",
    "price": {
-    "value": 3703.78,
-    "at": "2026-12-12T00:00:00Z"
+    "value": 3705.04,
+    "at": "2026-12-12T01:00:00Z"
    },
    "scenario": null,
    "signal": null,
