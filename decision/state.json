@@ -1,12 +1,12 @@
 {
  "schema": "decision-state-2",
- "updated_at": "2026-12-14T03:01:10Z",
+ "updated_at": "2026-12-14T04:01:09Z",
  "assets": {
   "XAU": {
    "asset": "XAU",
    "price": {
-    "value": 3712.812,
-    "at": "2026-12-14T02:00:00Z"
+    "value": 3703.0526,
+    "at": "2026-12-14T04:00:00Z"
    },
    "scenario": {
     "source": "advice-0.1.0",
@@ -86,8 +86,8 @@
   "BTC": {
    "asset": "BTC",
    "price": {
-    "value": 47688.38,
-    "at": "2026-12-14T03:00:00Z"
+    "value": 47364.02,
+    "at": "2026-12-14T04:00:00Z"
    },
    "scenario": {
     "source": "advice-0.1.0",
@@ -156,66 +156,32 @@
      ]
     }
    },
-   "radar": [
-    {
-     "id": "te-127",
-     "source": "te-live-h1-0.1",
-     "state": "FORMING",
-     "stage": "PAPER_TEST",
-     "entry": 46931.71,
-     "target": 51688.11,
-     "invalidate_below": 43760.79,
-     "status": "OPEN"
-    }
-   ],
+   "radar": [],
    "opportunity": {
     "engine": "te-live-h1-0.1",
     "stage": "PAPER_TEST",
-    "active": {
-     "costs": {
-      "half_spread": 0.0001,
-      "maker": 0.001,
-      "slippage": 0.0005,
-      "taker": 0.001
-     },
-     "data": {
-      "funding": "https://www.binance.com/fapi/v1/fundingRate",
-      "klines": "https://data-api.binance.vision/api/v3/klines"
-     },
-     "entry_until": "2026-12-09T12:00:00Z",
-     "hold_bars": 30,
-     "limit": 46931.71,
-     "rule": "te-0.2.0/H1_q0.1_E5d",
-     "stop": 43760.79,
-     "t": "2026-12-09T00:00:00Z",
-     "target": 51688.11,
-     "seq": 127,
-     "recorded_at": "2026-12-09T00:00:25Z",
-     "status": "OPEN",
-     "entry": 46931.71,
-     "fill_time": "2026-12-09T03:15:00Z"
-    },
+    "active": null,
     "record": {
      "orders": 2,
      "not_filled": 0,
-     "closed": 1,
-     "wins": 1,
+     "closed": 2,
+     "wins": 2,
      "losses": 0,
-     "mean_net_pct": 8.019,
-     "total_net_pct": 8.019
+     "mean_net_pct": 4.339,
+     "total_net_pct": 8.731
     }
    },
    "gates": {
     "ok": true,
     "reasons": []
    },
-   "signature": "7146f7e9b6d5d8dd"
+   "signature": "4146a31bb4421b2a"
   },
   "ETH": {
    "asset": "ETH",
    "price": {
-    "value": 1481.78,
-    "at": "2026-12-14T03:00:00Z"
+    "value": 1471.73,
+    "at": "2026-12-14T04:00:00Z"
    },
    "scenario": {
     "source": "advice-0.1.0",
@@ -295,8 +261,8 @@
   "SOL": {
    "asset": "SOL",
    "price": {
-    "value": 57.76,
-    "at": "2026-12-14T03:00:00Z"
+    "value": 57.69,
+    "at": "2026-12-14T04:00:00Z"
    },
    "scenario": {
     "source": "advice-0.1.0",
@@ -385,8 +351,8 @@
   "PAXG": {
    "asset": "PAXG",
    "price": {
-    "value": 3695.31,
-    "at": "2026-12-14T03:00:00Z"
+    "value": 3686.7,
+    "at": "2026-12-14T04:00:00Z"
    },
    "scenario": null,
    "signal": null,
