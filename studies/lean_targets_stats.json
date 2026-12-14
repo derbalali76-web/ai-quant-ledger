@@ -1,11 +1,17 @@
 {
  "version": "lean-targets-0.1",
  "statements": 147,
- "settled": 91,
+ "settled": 93,
  "by_horizon_direction": {
   "HOURS|DOWN": {
-   "n": 28,
-   "verdict": "INSUFFICIENT"
+   "n": 30,
+   "verdict": "DESCRIBED",
+   "reached_24h": 0.767,
+   "reached_72h": 0.9,
+   "reached_7d": 1.0,
+   "reached_30d": 1.0,
+   "median_hours_to_target": 8.0,
+   "opposite_first": 0.233
   },
   "HOURS|UP": {
    "n": 11,
@@ -50,7 +56,7 @@
    "verdict": "INSUFFICIENT"
   },
   "ETH|HOURS|DOWN": {
-   "n": 8,
+   "n": 9,
    "verdict": "INSUFFICIENT"
   },
   "ETH|HOURS|UP": {
@@ -66,7 +72,7 @@
    "verdict": "INSUFFICIENT"
   },
   "SOL|HOURS|DOWN": {
-   "n": 10,
+   "n": 11,
    "verdict": "INSUFFICIENT"
   },
   "SOL|MONTH|DOWN": {
@@ -79,8 +85,8 @@
   }
  },
  "last_run": {
-  "at": "2026-12-14T16:02:07Z",
+  "at": "2026-12-14T17:01:44Z",
   "added": 0,
-  "settled": 0
+  "settled": 2
  }
 }
