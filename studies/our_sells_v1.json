@@ -3,22 +3,22 @@
  "since": "2026-12-11T16:46:53Z",
  "total": {
   "n": 40,
-  "wins": 37,
-  "open": 3,
-  "win_rate": 0.925,
-  "realized_pct": 34.762,
-  "open_now_pct": 0.144,
-  "net_pct": 34.906
+  "wins": 38,
+  "open": 2,
+  "win_rate": 0.95,
+  "realized_pct": 35.116,
+  "open_now_pct": -1.384,
+  "net_pct": 33.732
  },
  "by_asset": {
   "XAU": {
    "n": 3,
-   "wins": 2,
-   "open": 1,
-   "win_rate": 0.667,
-   "realized_pct": 2.089,
-   "open_now_pct": 0.361,
-   "net_pct": 2.45
+   "wins": 3,
+   "open": 0,
+   "win_rate": 1.0,
+   "realized_pct": 2.443,
+   "open_now_pct": 0,
+   "net_pct": 2.443
   },
   "BTC": {
    "n": 7,
@@ -44,8 +44,8 @@
    "open": 1,
    "win_rate": 0.833,
    "realized_pct": 4.678,
-   "open_now_pct": -0.413,
-   "net_pct": 4.264
+   "open_now_pct": -1.215,
+   "net_pct": 3.463
   },
   "XRP": {
    "n": 5,
@@ -62,8 +62,8 @@
    "open": 1,
    "win_rate": 0.857,
    "realized_pct": 5.539,
-   "open_now_pct": 0.197,
-   "net_pct": 5.736
+   "open_now_pct": -0.169,
+   "net_pct": 5.37
   },
   "DOGE": {
    "n": 6,
@@ -76,6 +76,19 @@
   }
  },
  "wins": [
+  {
+   "asset": "XAU",
+   "id": 2,
+   "idea": 1308,
+   "entry": 3676.88,
+   "opened": "2026-12-11T07:00:00Z",
+   "exit": 3662.069,
+   "closed": "2026-12-14T17:00:00Z",
+   "pnl_pct": 0.3543,
+   "waited": false,
+   "strength": "STRONG",
+   "version": "our-sells-0.1"
+  },
   {
    "asset": "BNB",
    "closed": "2026-12-14T16:00:00Z",
@@ -560,28 +573,15 @@
  ],
  "open": [
   {
-   "asset": "XAU",
-   "id": 2,
-   "entry": 3676.88,
-   "opened": "2026-12-11T07:00:00Z",
-   "strength": "STRONG",
-   "target": 3661.88,
-   "now": 3661.824,
-   "now_pct": 0.361,
-   "days": 3.5,
-   "peak": 3661.528,
-   "sell_if": 3661.88
-  },
-  {
    "asset": "BNB",
    "id": 22,
    "entry": 444.29,
    "opened": "2026-12-11T17:00:00Z",
    "strength": "STRONG",
    "target": 441.402115,
-   "now": 442.71,
-   "now_pct": 0.1965,
-   "days": 3.0,
+   "now": 444.33,
+   "now_pct": -0.1689,
+   "days": 3.1,
    "peak": null,
    "sell_if": null
   },
@@ -592,12 +592,12 @@
    "opened": "2026-12-11T21:00:00Z",
    "strength": "STRONG",
    "target": 56.21223,
-   "now": 56.69,
-   "now_pct": -0.4134,
+   "now": 57.15,
+   "now_pct": -1.2149,
    "days": 2.9,
    "peak": null,
    "sell_if": null
   }
  ],
- "built_at": "2026-12-14T18:01:15Z"
+ "built_at": "2026-12-14T19:11:15Z"
 }
