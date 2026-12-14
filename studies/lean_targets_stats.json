@@ -1,17 +1,17 @@
 {
  "version": "lean-targets-0.1",
  "statements": 147,
- "settled": 95,
+ "settled": 100,
  "by_horizon_direction": {
   "HOURS|DOWN": {
-   "n": 31,
+   "n": 32,
    "verdict": "DESCRIBED",
-   "reached_24h": 0.742,
-   "reached_72h": 0.871,
+   "reached_24h": 0.719,
+   "reached_72h": 0.844,
    "reached_7d": 1.0,
    "reached_30d": 1.0,
    "median_hours_to_target": 8.0,
-   "opposite_first": 0.258
+   "opposite_first": 0.281
   },
   "HOURS|UP": {
    "n": 11,
@@ -22,8 +22,14 @@
    "verdict": "INSUFFICIENT"
   },
   "WEEK|DOWN": {
-   "n": 29,
-   "verdict": "INSUFFICIENT"
+   "n": 33,
+   "verdict": "DESCRIBED",
+   "reached_24h": 0.515,
+   "reached_72h": 0.758,
+   "reached_7d": 0.939,
+   "reached_30d": 1.0,
+   "median_hours_to_target": 24.0,
+   "opposite_first": 0.091
   }
  },
  "by_asset_horizon_direction": {
@@ -52,11 +58,11 @@
    "verdict": "INSUFFICIENT"
   },
   "BTC|WEEK|DOWN": {
-   "n": 8,
+   "n": 9,
    "verdict": "INSUFFICIENT"
   },
   "ETH|HOURS|DOWN": {
-   "n": 9,
+   "n": 10,
    "verdict": "INSUFFICIENT"
   },
   "ETH|HOURS|UP": {
@@ -68,7 +74,7 @@
    "verdict": "INSUFFICIENT"
   },
   "ETH|WEEK|DOWN": {
-   "n": 9,
+   "n": 12,
    "verdict": "INSUFFICIENT"
   },
   "SOL|HOURS|DOWN": {
@@ -85,8 +91,8 @@
   }
  },
  "last_run": {
-  "at": "2026-12-14T22:03:20Z",
+  "at": "2026-12-14T23:08:51Z",
   "added": 0,
-  "settled": 2
+  "settled": 5
  }
 }
