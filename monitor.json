@@ -1,34 +1,35 @@
 {
- "checked_at": "2026-12-14T23:22:57+00:00",
+ "checked_at": "2026-12-15T00:04:07+00:00",
  "assets": {
   "XAU": {
    "ok": false,
    "problems": [
-    "XAU: data-quality gate FAILED (decisions blocked) \u2014 freshness/M15=12"
+    "XAU: data-quality gate FAILED (decisions blocked) \u2014 freshness/M15=19"
    ],
-   "as_of": "2026-12-14T23:11:40.751732+00:00",
+   "as_of": "2026-12-14T23:58:08.449686+00:00",
    "health": "FAIL"
   },
   "BTC": {
    "ok": true,
    "problems": [],
-   "as_of": "2026-12-14T23:21:53.980077+00:00",
+   "as_of": "2026-12-15T00:00:33.039414+00:00",
    "health": "OK"
   },
   "ETH": {
    "ok": true,
    "problems": [],
-   "as_of": "2026-12-14T23:21:59.497795+00:00",
+   "as_of": "2026-12-15T00:01:10.239953+00:00",
    "health": "OK"
   },
   "SOL": {
    "ok": true,
    "problems": [],
-   "as_of": "2026-12-14T23:22:10.139957+00:00",
+   "as_of": "2026-12-15T00:00:17.277877+00:00",
    "health": "OK"
   }
  },
  "record": [
-  "record: RANGE XAU 4h missed 1 issue time(s) in the last 24 h (gold: a market holiday also counts); completeness 120/121"
+  "record: RANGE XAU 4h missed 1 issue time(s) in the last 24 h (gold: a market holiday also counts); completeness 120/121",
+  "independent issuer: XAU: HTTP Error 429: Too Many Requests"
  ]
 }
