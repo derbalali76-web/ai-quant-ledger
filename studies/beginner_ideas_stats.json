@@ -1,7 +1,7 @@
 {
  "version": "beginner-ideas-1.2",
- "ideas": 1938,
- "scored": 1394,
+ "ideas": 1948,
+ "scored": 1398,
  "scored_current_version": 1026,
  "by_kind": {
   "BUY_NOW": {
@@ -514,12 +514,18 @@
    }
   },
   "beginner-ideas-0.7": {
-   "scored": 2,
+   "scored": 6,
    "by_kind": {
     "SELL_REBUY": {
-     "n": 1,
-     "mean_edge_pct": -0.14,
-     "success_rate": 0.0,
+     "n": 3,
+     "mean_edge_pct": 2.367,
+     "success_rate": 0.667,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT": {
+     "n": 2,
+     "mean_edge_pct": 4.109,
+     "success_rate": 1.0,
      "verdict": "INSUFFICIENT"
     },
     "WAIT_DIP": {
@@ -534,6 +540,18 @@
      "n": 1,
      "mean_edge_pct": -0.14,
      "success_rate": 0.0,
+     "verdict": "INSUFFICIENT"
+    },
+    "SELL_REBUY|WEEK": {
+     "n": 2,
+     "mean_edge_pct": 3.62,
+     "success_rate": 1.0,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT|WEEK": {
+     "n": 2,
+     "mean_edge_pct": 4.109,
+     "success_rate": 1.0,
      "verdict": "INSUFFICIENT"
     },
     "WAIT_DIP|HOURS": {
@@ -1255,11 +1273,10 @@
   }
  },
  "last_run": {
-  "at": "2026-12-15T00:04:06Z",
-  "added": 24,
+  "at": "2026-12-15T01:02:55Z",
+  "added": 10,
   "scored": 4,
   "skipped": {
-   "XAU": "no price",
    "DOGE": "no snapshot"
   },
   "trend_in_snapshot": true
