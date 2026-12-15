@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated_at": "2026-12-15T10:02:52Z",
- "chain_head": "5504fcba366af01777647aa95e5537651550182f67413d3a9845556389da4dca",
- "lines": 4703,
+ "updated_at": "2026-12-15T11:01:28Z",
+ "chain_head": "16dce9d80a654d1f4f0c376bfca2caa7cfd659bb07a06dd3e395d8c12ce66744",
+ "lines": 4708,
  "tracking_since": "2026-11-16T02:48:38Z",
  "days_tracked": 29,
  "recommendations": {
@@ -1282,6 +1282,17 @@
   }
  },
  "briefs": [
+  {
+   "seq": 4704,
+   "asset": "DOGE",
+   "date": "2026-12-15",
+   "bias": "DOWN",
+   "price": 0.04498,
+   "recorded_at": "2026-12-15T11:01:28Z",
+   "outcome": "PENDING",
+   "close": null,
+   "baseline_up_correct": null
+  },
   {
    "seq": 4633,
    "asset": "XAU",
@@ -15136,7 +15147,7 @@
     }
    }
   },
-  "recorded": 147
+  "recorded": 148
  },
  "assets": {
   "XAU": {
@@ -15341,7 +15352,7 @@
    "by_horizon": {},
    "by_model": {},
    "analysis": {
-    "days": 11,
+    "days": 12,
     "scored": 5,
     "correct": 3,
     "accuracy": 0.6,
@@ -15351,23 +15362,12 @@
   }
  },
  "outcome3": {
-  "recorded": 63,
+  "recorded": 64,
   "settled": 57,
   "with_likely": 39,
   "likely_correct": 23,
   "expected_correct": 25.93,
   "recent": [
-   {
-    "asset": "ETH",
-    "date": "2026-12-14",
-    "likely": null,
-    "p": [
-     0.489,
-     0.502,
-     0.009
-    ],
-    "outcome": "UP"
-   },
    {
     "asset": "SOL",
     "date": "2026-12-14",
@@ -15464,6 +15464,17 @@
      0.516,
      0.478,
      0.006
+    ],
+    "outcome": null
+   },
+   {
+    "asset": "DOGE",
+    "date": "2026-12-15",
+    "likely": "DOWN",
+    "p": [
+     0.529,
+     0.467,
+     0.004
     ],
     "outcome": null
    }
