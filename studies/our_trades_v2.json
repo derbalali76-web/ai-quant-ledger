@@ -3,14 +3,14 @@
  "since": "2026-12-09T21:08:56Z",
  "recalculated": "our-trades-0.4",
  "total": {
-  "n": 71,
-  "wins": 36,
+  "n": 72,
+  "wins": 37,
   "open": 1,
   "stopped": 34,
-  "win_rate": 0.507,
-  "realized_pct": -0.909,
+  "win_rate": 0.514,
+  "realized_pct": 0.397,
   "open_now_pct": 0.326,
-  "net_pct": -0.583
+  "net_pct": 0.723
  },
  "live": [
   "XAU",
@@ -38,14 +38,14 @@
    "net_pct": 0
   },
   "ETH": {
-   "n": 50,
-   "wins": 26,
+   "n": 51,
+   "wins": 27,
    "open": 0,
    "stopped": 24,
-   "win_rate": 0.52,
-   "realized_pct": -2.881,
+   "win_rate": 0.529,
+   "realized_pct": -1.575,
    "open_now_pct": 0,
-   "net_pct": -2.881
+   "net_pct": -1.575
   },
   "SOL": {
    "n": 0,
@@ -91,17 +91,31 @@
  "wins": [
   {
    "asset": "ETH",
-   "id": 71,
-   "idea": 3683,
-   "entry": 1384.99,
-   "opened": "2026-12-15T17:01:25Z",
-   "exit": 1417.23828,
-   "closed": "2026-12-15T18:00:00Z",
-   "pnl_pct": 2.1648,
+   "id": 72,
+   "idea": 3723,
+   "entry": 1391.79,
+   "opened": "2026-12-15T18:01:18Z",
+   "exit": 1412.2284,
+   "closed": "2026-12-15T19:00:00Z",
+   "pnl_pct": 1.3063,
    "waited": true,
-   "strength": "WEAK",
+   "strength": "STRONG",
    "kind": "BUY_NOW",
    "version": "our-trades-0.4.2"
+  },
+  {
+   "asset": "ETH",
+   "closed": "2026-12-15T18:00:00Z",
+   "entry": 1384.99,
+   "exit": 1417.23828,
+   "id": 71,
+   "idea": 3683,
+   "kind": "BUY_NOW",
+   "opened": "2026-12-15T17:01:25Z",
+   "pnl_pct": 2.1648,
+   "strength": "WEAK",
+   "version": "our-trades-0.4.2",
+   "waited": true
   },
   {
    "asset": "ETH",
@@ -605,7 +619,7 @@
    "target": 3718.43,
    "now": 3717.345,
    "now_pct": 0.3256,
-   "days": 0.1,
+   "days": 0.2,
    "peak": null,
    "sell_if": null,
    "stop": 3681.53
@@ -1055,5 +1069,5 @@
    "version": "our-trades-0.4.2"
   }
  ],
- "built_at": "2026-12-15T19:02:23Z"
+ "built_at": "2026-12-15T20:03:19Z"
 }
