@@ -3,14 +3,14 @@
  "since": "2026-12-09T21:08:56Z",
  "recalculated": "our-trades-0.4",
  "total": {
-  "n": 68,
-  "wins": 33,
-  "open": 1,
+  "n": 69,
+  "wins": 35,
+  "open": 0,
   "stopped": 34,
-  "win_rate": 0.485,
-  "realized_pct": -3.92,
-  "open_now_pct": 0.441,
-  "net_pct": -3.48
+  "win_rate": 0.507,
+  "realized_pct": -3.074,
+  "open_now_pct": 0,
+  "net_pct": -3.074
  },
  "live": [
   "XAU",
@@ -19,13 +19,13 @@
  "by_asset": {
   "XAU": {
    "n": 20,
-   "wins": 9,
-   "open": 1,
+   "wins": 10,
+   "open": 0,
    "stopped": 10,
-   "win_rate": 0.45,
-   "realized_pct": 1.615,
-   "open_now_pct": 0.441,
-   "net_pct": 2.056
+   "win_rate": 0.5,
+   "realized_pct": 1.972,
+   "open_now_pct": 0,
+   "net_pct": 1.972
   },
   "BTC": {
    "n": 0,
@@ -38,14 +38,14 @@
    "net_pct": 0
   },
   "ETH": {
-   "n": 48,
-   "wins": 24,
+   "n": 49,
+   "wins": 25,
    "open": 0,
    "stopped": 24,
-   "win_rate": 0.5,
-   "realized_pct": -5.535,
+   "win_rate": 0.51,
+   "realized_pct": -5.046,
    "open_now_pct": 0,
-   "net_pct": -5.535
+   "net_pct": -5.046
   },
   "SOL": {
    "n": 0,
@@ -89,6 +89,34 @@
   }
  },
  "wins": [
+  {
+   "asset": "ETH",
+   "id": 69,
+   "idea": 3659,
+   "entry": 1385.22,
+   "opened": "2026-12-15T16:03:24Z",
+   "exit": 1394.22393,
+   "closed": "2026-12-15T17:00:00Z",
+   "pnl_pct": 0.4891,
+   "waited": false,
+   "strength": "WEAK",
+   "kind": "BUY_NOW",
+   "version": "our-trades-0.4.2"
+  },
+  {
+   "asset": "XAU",
+   "id": 66,
+   "idea": 3617,
+   "entry": 3681.01,
+   "opened": "2026-12-15T14:01:35Z",
+   "exit": 3696.01,
+   "closed": "2026-12-15T16:00:00Z",
+   "pnl_pct": 0.3573,
+   "waited": false,
+   "strength": "STRONG",
+   "kind": "BUY_NOW",
+   "version": "our-trades-0.4.2"
+  },
   {
    "asset": "ETH",
    "closed": "2026-12-15T11:00:00Z",
@@ -552,23 +580,7 @@
    "waited": true
   }
  ],
- "open": [
-  {
-   "asset": "XAU",
-   "id": 66,
-   "kind": "BUY_NOW",
-   "entry": 3681.01,
-   "opened": "2026-12-15T14:01:35Z",
-   "strength": "STRONG",
-   "target": 3696.01,
-   "now": 3699.082,
-   "now_pct": 0.4407,
-   "days": 0.1,
-   "peak": 3703.7037,
-   "sell_if": 3696.01,
-   "stop": 3673.83
-  }
- ],
+ "open": [],
  "stops": [
   {
    "asset": "ETH",
@@ -1013,5 +1025,5 @@
    "version": "our-trades-0.4.2"
   }
  ],
- "built_at": "2026-12-15T17:02:58Z"
+ "built_at": "2026-12-15T18:01:19Z"
 }
