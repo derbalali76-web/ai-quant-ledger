@@ -3,12 +3,12 @@
  "since": "2026-12-11T16:46:53Z",
  "total": {
   "n": 44,
-  "wins": 43,
-  "open": 1,
-  "win_rate": 0.977,
-  "realized_pct": 40.787,
-  "open_now_pct": 0.064,
-  "net_pct": 40.851
+  "wins": 44,
+  "open": 0,
+  "win_rate": 1.0,
+  "realized_pct": 41.22,
+  "open_now_pct": 0,
+  "net_pct": 41.22
  },
  "by_asset": {
   "XAU": {
@@ -67,15 +67,28 @@
   },
   "DOGE": {
    "n": 8,
-   "wins": 7,
-   "open": 1,
-   "win_rate": 0.875,
-   "realized_pct": 10.659,
-   "open_now_pct": 0.064,
-   "net_pct": 10.723
+   "wins": 8,
+   "open": 0,
+   "win_rate": 1.0,
+   "realized_pct": 11.092,
+   "open_now_pct": 0,
+   "net_pct": 11.092
   }
  },
  "wins": [
+  {
+   "asset": "DOGE",
+   "id": 44,
+   "idea": 3304,
+   "entry": 0.04585,
+   "opened": "2026-12-15T00:00:00Z",
+   "exit": 0.045552,
+   "closed": "2026-12-15T01:00:00Z",
+   "pnl_pct": 0.4331,
+   "waited": false,
+   "strength": "STRONG",
+   "version": "our-sells-0.1"
+  },
   {
    "asset": "DOGE",
    "closed": "2026-12-14T21:00:00Z",
@@ -636,20 +649,6 @@
    "waited": true
   }
  ],
- "open": [
-  {
-   "asset": "DOGE",
-   "id": 44,
-   "entry": 0.04585,
-   "opened": "2026-12-15T00:00:00Z",
-   "strength": "STRONG",
-   "target": 0.045552,
-   "now": 0.04572,
-   "now_pct": 0.064,
-   "days": 0.0,
-   "peak": null,
-   "sell_if": null
-  }
- ],
- "built_at": "2026-12-15T01:02:57Z"
+ "open": [],
+ "built_at": "2026-12-15T02:03:06Z"
 }
