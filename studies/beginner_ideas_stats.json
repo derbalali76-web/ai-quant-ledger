@@ -1,25 +1,25 @@
 {
  "version": "beginner-ideas-1.2",
- "ideas": 2252,
- "scored": 1702,
- "scored_current_version": 1330,
+ "ideas": 2260,
+ "scored": 1712,
+ "scored_current_version": 1338,
  "by_kind": {
   "BUY_NOW": {
-   "n": 254,
-   "mean_edge_pct": -0.574,
+   "n": 256,
+   "mean_edge_pct": -0.575,
    "success_rate": 0.535,
    "verdict": "NOT_USEFUL"
   },
   "HOLD_SELL_ABOVE": {
-   "n": 255,
-   "mean_edge_pct": -0.474,
-   "success_rate": 0.631,
+   "n": 257,
+   "mean_edge_pct": -0.465,
+   "success_rate": 0.634,
    "verdict": "NOT_USEFUL"
   },
   "SELL_REBUY": {
-   "n": 410,
-   "mean_edge_pct": 0.109,
-   "success_rate": 0.749,
+   "n": 412,
+   "mean_edge_pct": 0.111,
+   "success_rate": 0.75,
    "verdict": "USEFUL"
   },
   "WAIT": {
@@ -29,29 +29,29 @@
    "verdict": "INSUFFICIENT"
   },
   "WAIT_DIP": {
-   "n": 410,
-   "mean_edge_pct": 1.22,
-   "success_rate": 0.649,
+   "n": 412,
+   "mean_edge_pct": 1.215,
+   "success_rate": 0.65,
    "verdict": "USEFUL"
   }
  },
  "by_kind_horizon": {
   "BUY_NOW|HOURS": {
-   "n": 254,
-   "mean_edge_pct": -0.574,
+   "n": 256,
+   "mean_edge_pct": -0.575,
    "success_rate": 0.535,
    "verdict": "NOT_USEFUL"
   },
   "HOLD_SELL_ABOVE|HOURS": {
-   "n": 255,
-   "mean_edge_pct": -0.474,
-   "success_rate": 0.631,
+   "n": 257,
+   "mean_edge_pct": -0.465,
+   "success_rate": 0.634,
    "verdict": "NOT_USEFUL"
   },
   "SELL_REBUY|HOURS": {
-   "n": 410,
-   "mean_edge_pct": 0.109,
-   "success_rate": 0.749,
+   "n": 412,
+   "mean_edge_pct": 0.111,
+   "success_rate": 0.75,
    "verdict": "USEFUL"
   },
   "WAIT|HOURS": {
@@ -61,9 +61,9 @@
    "verdict": "INSUFFICIENT"
   },
   "WAIT_DIP|HOURS": {
-   "n": 410,
-   "mean_edge_pct": 1.22,
-   "success_rate": 0.649,
+   "n": 412,
+   "mean_edge_pct": 1.215,
+   "success_rate": 0.65,
    "verdict": "USEFUL"
   }
  },
@@ -630,8 +630,14 @@
    }
   },
   "beginner-ideas-0.9": {
-   "scored": 15,
+   "scored": 17,
    "by_kind": {
+    "HOLD_SELL_ABOVE": {
+     "n": 1,
+     "mean_edge_pct": -1.525,
+     "success_rate": 0.0,
+     "verdict": "INSUFFICIENT"
+    },
     "SELL_REBUY": {
      "n": 8,
      "mean_edge_pct": -2.131,
@@ -639,13 +645,19 @@
      "verdict": "INSUFFICIENT"
     },
     "WAIT": {
-     "n": 7,
-     "mean_edge_pct": -2.358,
-     "success_rate": 0.0,
+     "n": 8,
+     "mean_edge_pct": -1.857,
+     "success_rate": 0.125,
      "verdict": "INSUFFICIENT"
     }
    },
    "by_kind_horizon": {
+    "HOLD_SELL_ABOVE|WEEK": {
+     "n": 1,
+     "mean_edge_pct": -1.525,
+     "success_rate": 0.0,
+     "verdict": "INSUFFICIENT"
+    },
     "SELL_REBUY|HOURS": {
      "n": 8,
      "mean_edge_pct": -2.131,
@@ -656,6 +668,12 @@
      "n": 7,
      "mean_edge_pct": -2.358,
      "success_rate": 0.0,
+     "verdict": "INSUFFICIENT"
+    },
+    "WAIT|WEEK": {
+     "n": 1,
+     "mean_edge_pct": 1.649,
+     "success_rate": 1.0,
      "verdict": "INSUFFICIENT"
     }
    }
@@ -771,24 +789,24 @@
    }
   },
   "beginner-ideas-1.2": {
-   "scored": 1330,
+   "scored": 1338,
    "by_kind": {
     "BUY_NOW": {
-     "n": 254,
-     "mean_edge_pct": -0.574,
+     "n": 256,
+     "mean_edge_pct": -0.575,
      "success_rate": 0.535,
      "verdict": "NOT_USEFUL"
     },
     "HOLD_SELL_ABOVE": {
-     "n": 255,
-     "mean_edge_pct": -0.474,
-     "success_rate": 0.631,
+     "n": 257,
+     "mean_edge_pct": -0.465,
+     "success_rate": 0.634,
      "verdict": "NOT_USEFUL"
     },
     "SELL_REBUY": {
-     "n": 410,
-     "mean_edge_pct": 0.109,
-     "success_rate": 0.749,
+     "n": 412,
+     "mean_edge_pct": 0.111,
+     "success_rate": 0.75,
      "verdict": "USEFUL"
     },
     "WAIT": {
@@ -798,29 +816,29 @@
      "verdict": "INSUFFICIENT"
     },
     "WAIT_DIP": {
-     "n": 410,
-     "mean_edge_pct": 1.22,
-     "success_rate": 0.649,
+     "n": 412,
+     "mean_edge_pct": 1.215,
+     "success_rate": 0.65,
      "verdict": "USEFUL"
     }
    },
    "by_kind_horizon": {
     "BUY_NOW|HOURS": {
-     "n": 254,
-     "mean_edge_pct": -0.574,
+     "n": 256,
+     "mean_edge_pct": -0.575,
      "success_rate": 0.535,
      "verdict": "NOT_USEFUL"
     },
     "HOLD_SELL_ABOVE|HOURS": {
-     "n": 255,
-     "mean_edge_pct": -0.474,
-     "success_rate": 0.631,
+     "n": 257,
+     "mean_edge_pct": -0.465,
+     "success_rate": 0.634,
      "verdict": "NOT_USEFUL"
     },
     "SELL_REBUY|HOURS": {
-     "n": 410,
-     "mean_edge_pct": 0.109,
-     "success_rate": 0.749,
+     "n": 412,
+     "mean_edge_pct": 0.111,
+     "success_rate": 0.75,
      "verdict": "USEFUL"
     },
     "WAIT|HOURS": {
@@ -830,9 +848,9 @@
      "verdict": "INSUFFICIENT"
     },
     "WAIT_DIP|HOURS": {
-     "n": 410,
-     "mean_edge_pct": 1.22,
-     "success_rate": 0.649,
+     "n": 412,
+     "mean_edge_pct": 1.215,
+     "success_rate": 0.65,
      "verdict": "USEFUL"
     }
    }
@@ -840,18 +858,18 @@
  },
  "by_asset": {
   "XAU": {
-   "scored": 86,
+   "scored": 88,
    "by_kind": {
     "BUY_NOW": {
-     "n": 13,
-     "mean_edge_pct": -0.214,
-     "success_rate": 0.538,
+     "n": 14,
+     "mean_edge_pct": -0.174,
+     "success_rate": 0.571,
      "verdict": "INSUFFICIENT"
     },
     "HOLD_SELL_ABOVE": {
-     "n": 14,
-     "mean_edge_pct": 0.03,
-     "success_rate": 0.643,
+     "n": 15,
+     "mean_edge_pct": 0.058,
+     "success_rate": 0.667,
      "verdict": "INSUFFICIENT"
     },
     "SELL_REBUY": {
@@ -875,15 +893,15 @@
    },
    "by_kind_horizon": {
     "BUY_NOW|HOURS": {
-     "n": 13,
-     "mean_edge_pct": -0.214,
-     "success_rate": 0.538,
+     "n": 14,
+     "mean_edge_pct": -0.174,
+     "success_rate": 0.571,
      "verdict": "INSUFFICIENT"
     },
     "HOLD_SELL_ABOVE|HOURS": {
-     "n": 14,
-     "mean_edge_pct": 0.03,
-     "success_rate": 0.643,
+     "n": 15,
+     "mean_edge_pct": 0.058,
+     "success_rate": 0.667,
      "verdict": "INSUFFICIENT"
     },
     "SELL_REBUY|HOURS": {
@@ -1017,7 +1035,7 @@
    }
   },
   "SOL": {
-   "scored": 204,
+   "scored": 206,
    "by_kind": {
     "BUY_NOW": {
      "n": 46,
@@ -1032,15 +1050,15 @@
      "verdict": "NOT_USEFUL"
     },
     "SELL_REBUY": {
-     "n": 56,
-     "mean_edge_pct": 0.175,
-     "success_rate": 0.786,
+     "n": 57,
+     "mean_edge_pct": 0.177,
+     "success_rate": 0.789,
      "verdict": "USEFUL"
     },
     "WAIT_DIP": {
-     "n": 56,
-     "mean_edge_pct": 1.579,
-     "success_rate": 0.75,
+     "n": 57,
+     "mean_edge_pct": 1.552,
+     "success_rate": 0.754,
      "verdict": "USEFUL"
     }
    },
@@ -1058,32 +1076,32 @@
      "verdict": "NOT_USEFUL"
     },
     "SELL_REBUY|HOURS": {
-     "n": 56,
-     "mean_edge_pct": 0.175,
-     "success_rate": 0.786,
+     "n": 57,
+     "mean_edge_pct": 0.177,
+     "success_rate": 0.789,
      "verdict": "USEFUL"
     },
     "WAIT_DIP|HOURS": {
-     "n": 56,
-     "mean_edge_pct": 1.579,
-     "success_rate": 0.75,
+     "n": 57,
+     "mean_edge_pct": 1.552,
+     "success_rate": 0.754,
      "verdict": "USEFUL"
     }
    }
   },
   "XRP": {
-   "scored": 202,
+   "scored": 204,
    "by_kind": {
     "BUY_NOW": {
-     "n": 42,
-     "mean_edge_pct": -0.554,
-     "success_rate": 0.548,
+     "n": 43,
+     "mean_edge_pct": -0.581,
+     "success_rate": 0.535,
      "verdict": "NOT_USEFUL"
     },
     "HOLD_SELL_ABOVE": {
-     "n": 42,
-     "mean_edge_pct": -0.055,
-     "success_rate": 0.643,
+     "n": 43,
+     "mean_edge_pct": -0.032,
+     "success_rate": 0.651,
      "verdict": "NOT_USEFUL"
     },
     "SELL_REBUY": {
@@ -1101,15 +1119,15 @@
    },
    "by_kind_horizon": {
     "BUY_NOW|HOURS": {
-     "n": 42,
-     "mean_edge_pct": -0.554,
-     "success_rate": 0.548,
+     "n": 43,
+     "mean_edge_pct": -0.581,
+     "success_rate": 0.535,
      "verdict": "NOT_USEFUL"
     },
     "HOLD_SELL_ABOVE|HOURS": {
-     "n": 42,
-     "mean_edge_pct": -0.055,
-     "success_rate": 0.643,
+     "n": 43,
+     "mean_edge_pct": -0.032,
+     "success_rate": 0.651,
      "verdict": "NOT_USEFUL"
     },
     "SELL_REBUY|HOURS": {
@@ -1127,7 +1145,7 @@
    }
   },
   "BNB": {
-   "scored": 204,
+   "scored": 206,
    "by_kind": {
     "BUY_NOW": {
      "n": 40,
@@ -1142,15 +1160,15 @@
      "verdict": "NOT_USEFUL"
     },
     "SELL_REBUY": {
-     "n": 62,
-     "mean_edge_pct": 0.05,
-     "success_rate": 0.71,
+     "n": 63,
+     "mean_edge_pct": 0.06,
+     "success_rate": 0.714,
      "verdict": "USEFUL"
     },
     "WAIT_DIP": {
-     "n": 62,
-     "mean_edge_pct": 0.75,
-     "success_rate": 0.613,
+     "n": 63,
+     "mean_edge_pct": 0.741,
+     "success_rate": 0.619,
      "verdict": "USEFUL"
     }
    },
@@ -1168,15 +1186,15 @@
      "verdict": "NOT_USEFUL"
     },
     "SELL_REBUY|HOURS": {
-     "n": 62,
-     "mean_edge_pct": 0.05,
-     "success_rate": 0.71,
+     "n": 63,
+     "mean_edge_pct": 0.06,
+     "success_rate": 0.714,
      "verdict": "USEFUL"
     },
     "WAIT_DIP|HOURS": {
-     "n": 62,
-     "mean_edge_pct": 0.75,
-     "success_rate": 0.613,
+     "n": 63,
+     "mean_edge_pct": 0.741,
+     "success_rate": 0.619,
      "verdict": "USEFUL"
     }
    }
@@ -1237,7 +1255,7 @@
    }
   }
  },
- "sell_rebuy_rose_no_return": 0.259,
+ "sell_rebuy_rose_no_return": 0.257,
  "btc_filter": {
   "n": 1,
   "shown_mean_edge_pct": 13.809,
@@ -1273,9 +1291,9 @@
   }
  },
  "last_run": {
-  "at": "2026-12-16T03:01:07Z",
-  "added": 12,
-  "scored": 8,
+  "at": "2026-12-16T04:03:37Z",
+  "added": 8,
+  "scored": 10,
   "skipped": {},
   "trend_in_snapshot": true
  }
