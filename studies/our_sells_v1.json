@@ -3,13 +3,13 @@
  "since": "2026-12-11T16:46:53Z",
  "total": {
   "n": 44,
-  "wins": 35,
-  "open": 2,
+  "wins": 37,
+  "open": 0,
   "stopped": 7,
-  "win_rate": 0.795,
-  "realized_pct": 8.184,
-  "open_now_pct": -0.764,
-  "net_pct": 7.42
+  "win_rate": 0.841,
+  "realized_pct": 9.672,
+  "open_now_pct": 0,
+  "net_pct": 9.672
  },
  "by_asset": {
   "XAU": {
@@ -44,13 +44,13 @@
   },
   "SOL": {
    "n": 8,
-   "wins": 6,
-   "open": 1,
+   "wins": 7,
+   "open": 0,
    "stopped": 1,
-   "win_rate": 0.75,
-   "realized_pct": 0.333,
-   "open_now_pct": -0.669,
-   "net_pct": -0.336
+   "win_rate": 0.875,
+   "realized_pct": 0.789,
+   "open_now_pct": 0,
+   "net_pct": 0.789
   },
   "XRP": {
    "n": 5,
@@ -64,13 +64,13 @@
   },
   "BNB": {
    "n": 7,
-   "wins": 4,
-   "open": 1,
+   "wins": 5,
+   "open": 0,
    "stopped": 2,
-   "win_rate": 0.571,
-   "realized_pct": -1.39,
-   "open_now_pct": -0.095,
-   "net_pct": -1.484
+   "win_rate": 0.714,
+   "realized_pct": -0.357,
+   "open_now_pct": 0,
+   "net_pct": -0.357
   },
   "DOGE": {
    "n": 7,
@@ -84,6 +84,32 @@
   }
  },
  "wins": [
+  {
+   "asset": "BNB",
+   "id": 36,
+   "idea": 3544,
+   "entry": 429.56,
+   "opened": "2026-12-15T11:00:00Z",
+   "exit": 424.4912,
+   "closed": "2026-12-16T09:00:00Z",
+   "pnl_pct": 1.0323,
+   "waited": true,
+   "strength": "STRONG",
+   "version": "our-sells-0.2"
+  },
+  {
+   "asset": "SOL",
+   "id": 24,
+   "idea": 3862,
+   "entry": 55.25,
+   "opened": "2026-12-16T01:00:00Z",
+   "exit": 54.87864,
+   "closed": "2026-12-16T09:00:00Z",
+   "pnl_pct": 0.4554,
+   "waited": true,
+   "strength": "STRONG",
+   "version": "our-sells-0.2"
+  },
   {
    "asset": "DOGE",
    "closed": "2026-12-16T07:00:00Z",
@@ -540,34 +566,7 @@
    "waited": false
   }
  ],
- "open": [
-  {
-   "asset": "BNB",
-   "id": 36,
-   "entry": 429.56,
-   "opened": "2026-12-15T11:00:00Z",
-   "strength": "STRONG",
-   "target": 426.76786,
-   "now": 429.28,
-   "now_pct": -0.0948,
-   "days": 0.9,
-   "peak": null,
-   "sell_if": null
-  },
-  {
-   "asset": "SOL",
-   "id": 24,
-   "entry": 55.25,
-   "opened": "2026-12-16T01:00:00Z",
-   "strength": "STRONG",
-   "target": 54.890875,
-   "now": 55.5,
-   "now_pct": -0.6692,
-   "days": 0.3,
-   "peak": null,
-   "sell_if": null
-  }
- ],
+ "open": [],
  "stops": [
   {
    "asset": "BNB",
@@ -661,5 +660,5 @@
    "why": "time"
   }
  ],
- "built_at": "2026-12-16T09:01:37Z"
+ "built_at": "2026-12-16T10:01:16Z"
 }
