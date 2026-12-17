@@ -3,14 +3,14 @@
  "since": "2026-12-09T21:08:56Z",
  "recalculated": "our-trades-0.5.1",
  "total": {
-  "n": 388,
-  "wins": 290,
+  "n": 389,
+  "wins": 291,
   "open": 1,
   "stopped": 97,
-  "win_rate": 0.747,
-  "realized_pct": -60.56,
-  "open_now_pct": -0.271,
-  "net_pct": -60.831
+  "win_rate": 0.748,
+  "realized_pct": -60.071,
+  "open_now_pct": -0.58,
+  "net_pct": -60.651
  },
  "live": [
   "XAU",
@@ -33,14 +33,14 @@
    "net_pct": 9.283
   },
   "BTC": {
-   "n": 55,
-   "wins": 41,
+   "n": 56,
+   "wins": 42,
    "open": 0,
    "stopped": 14,
-   "win_rate": 0.745,
-   "realized_pct": -8.615,
+   "win_rate": 0.75,
+   "realized_pct": -8.126,
    "open_now_pct": 0,
-   "net_pct": -8.615
+   "net_pct": -8.126
   },
   "ETH": {
    "n": 66,
@@ -59,8 +59,8 @@
    "stopped": 18,
    "win_rate": 0.703,
    "realized_pct": -26.078,
-   "open_now_pct": -0.271,
-   "net_pct": -26.349
+   "open_now_pct": -0.58,
+   "net_pct": -26.658
   },
   "XRP": {
    "n": 65,
@@ -95,13 +95,13 @@
  },
  "wins": [
   {
-   "asset": "BNB",
-   "id": 388,
-   "idea": 4983,
-   "entry": 444.8,
-   "opened": "2026-12-17T18:31:21Z",
-   "exit": 447.6912,
-   "closed": "2026-12-17T20:00:00Z",
+   "asset": "BTC",
+   "id": 389,
+   "idea": 5013,
+   "entry": 45890.08,
+   "opened": "2026-12-17T20:12:26Z",
+   "exit": 46188.36552,
+   "closed": "2026-12-17T21:00:00Z",
    "pnl_pct": 0.4891,
    "waited": false,
    "strength": "STRONG",
@@ -109,18 +109,32 @@
    "version": "our-trades-0.5.1"
   },
   {
+   "asset": "BNB",
+   "closed": "2026-12-17T20:00:00Z",
+   "entry": 444.8,
+   "exit": 447.6912,
+   "id": 388,
+   "idea": 4983,
+   "kind": "BUY_NOW",
+   "opened": "2026-12-17T18:31:21Z",
+   "pnl_pct": 0.4891,
+   "strength": "STRONG",
+   "version": "our-trades-0.5.1",
+   "waited": false
+  },
+  {
    "asset": "ETH",
+   "closed": "2026-12-17T20:00:00Z",
+   "entry": 1486.08,
+   "exit": 1495.73952,
    "id": 386,
    "idea": 4979,
-   "entry": 1486.08,
-   "opened": "2026-12-17T18:31:21Z",
-   "exit": 1495.73952,
-   "closed": "2026-12-17T20:00:00Z",
-   "pnl_pct": 0.4891,
-   "waited": false,
-   "strength": "MEDIUM",
    "kind": "BUY_NOW",
-   "version": "our-trades-0.5.1"
+   "opened": "2026-12-17T18:31:21Z",
+   "pnl_pct": 0.4891,
+   "strength": "MEDIUM",
+   "version": "our-trades-0.5.1",
+   "waited": false
   },
   {
    "asset": "XRP",
@@ -4164,8 +4178,8 @@
    "opened": "2026-12-17T18:31:21Z",
    "strength": "STRONG",
    "target": 58.49778,
-   "now": 58.09,
-   "now_pct": -0.2713,
+   "now": 57.91,
+   "now_pct": -0.5803,
    "days": 0.1,
    "peak": null,
    "sell_if": null,
@@ -5532,5 +5546,5 @@
    "why": "time"
   }
  ],
- "built_at": "2026-12-17T21:04:35Z"
+ "built_at": "2026-12-17T22:04:02Z"
 }
