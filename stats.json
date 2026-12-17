@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated_at": "2026-12-17T00:03:26Z",
- "chain_head": "6da4bf85df74b66b0c393c4fe5abe2d6dd16c6289dc363ee6a5bd30c4d54c01d",
- "lines": 5058,
+ "updated_at": "2026-12-17T00:13:27Z",
+ "chain_head": "575132cac1c7eb812ff767ea5cdb4e763703f90e85c94f7411dfd6ba45610bcc",
+ "lines": 5064,
  "tracking_since": "2026-11-16T02:48:38Z",
  "days_tracked": 30,
  "recommendations": {
@@ -24,7 +24,7 @@
  "by_horizon": {},
  "by_model": {},
  "analysis": {
-  "days": 27,
+  "days": 28,
   "scored": 15,
   "correct": 6,
   "accuracy": 0.4,
@@ -1283,6 +1283,17 @@
  },
  "briefs": [
   {
+   "seq": 5059,
+   "asset": "XAU",
+   "date": "2026-12-17",
+   "bias": "SIDEWAYS",
+   "price": 3658.42,
+   "recorded_at": "2026-12-17T00:13:27Z",
+   "outcome": "PENDING",
+   "close": null,
+   "baseline_up_correct": null
+  },
+  {
    "seq": 5054,
    "asset": "DOGE",
    "date": "2026-12-17",
@@ -1355,9 +1366,9 @@
    "bias": "SIDEWAYS",
    "price": 3700.02,
    "recorded_at": "2026-12-16T01:01:03Z",
-   "outcome": "PENDING",
-   "close": null,
-   "baseline_up_correct": null
+   "outcome": "NOT_SCORED",
+   "close": 3645.391,
+   "baseline_up_correct": false
   },
   {
    "seq": 4841,
@@ -15474,7 +15485,7 @@
     }
    }
   },
-  "recorded": 161
+  "recorded": 162
  },
  "assets": {
   "XAU": {
@@ -15499,7 +15510,7 @@
    "by_horizon": {},
    "by_model": {},
    "analysis": {
-    "days": 27,
+    "days": 28,
     "scored": 15,
     "correct": 6,
     "accuracy": 0.4,
