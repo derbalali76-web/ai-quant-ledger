@@ -3,14 +3,14 @@
  "since": "2026-12-09T21:08:56Z",
  "recalculated": "our-trades-0.5.1",
  "total": {
-  "n": 362,
+  "n": 363,
   "wins": 262,
-  "open": 3,
+  "open": 4,
   "stopped": 97,
-  "win_rate": 0.724,
+  "win_rate": 0.722,
   "realized_pct": -87.218,
-  "open_now_pct": 2.233,
-  "net_pct": -84.985
+  "open_now_pct": 3.832,
+  "net_pct": -83.385
  },
  "live": [
   "XAU",
@@ -59,8 +59,8 @@
    "stopped": 18,
    "win_rate": 0.683,
    "realized_pct": -30.349,
-   "open_now_pct": 0.644,
-   "net_pct": -29.705
+   "open_now_pct": 0.95,
+   "net_pct": -29.399
   },
   "XRP": {
    "n": 60,
@@ -79,18 +79,18 @@
    "stopped": 11,
    "win_rate": 0.75,
    "realized_pct": 5.742,
-   "open_now_pct": -0.047,
-   "net_pct": 5.694
+   "open_now_pct": 0.114,
+   "net_pct": 5.856
   },
   "DOGE": {
-   "n": 55,
+   "n": 56,
    "wins": 38,
-   "open": 1,
+   "open": 2,
    "stopped": 16,
-   "win_rate": 0.691,
+   "win_rate": 0.679,
    "realized_pct": -27.676,
-   "open_now_pct": 1.636,
-   "net_pct": -26.04
+   "open_now_pct": 2.769,
+   "net_pct": -24.908
   }
  },
  "wins": [
@@ -3772,8 +3772,8 @@
    "opened": "2026-12-17T03:02:38Z",
    "strength": "STRONG",
    "target": 436.529115,
-   "now": 434.2,
-   "now_pct": -0.0471,
+   "now": 434.9,
+   "now_pct": 0.1141,
    "days": 0.2,
    "peak": null,
    "sell_if": null,
@@ -3787,11 +3787,11 @@
    "opened": "2026-12-17T03:02:38Z",
    "strength": "STRONG",
    "target": 0.04491,
-   "now": 0.04545,
-   "now_pct": 1.6363,
+   "now": 0.04562,
+   "now_pct": 2.0165,
    "days": 0.2,
-   "peak": 0.04552,
-   "sell_if": 0.045338,
+   "peak": 0.04566,
+   "sell_if": 0.045477,
    "stop": null
   },
   {
@@ -3802,28 +3802,43 @@
    "opened": "2026-12-17T04:01:17Z",
    "strength": "STRONG",
    "target": 55.830555,
-   "now": 55.95,
-   "now_pct": 0.6437,
+   "now": 56.12,
+   "now_pct": 0.9495,
    "days": 0.2,
-   "peak": 56.02,
-   "sell_if": 55.830555,
+   "peak": 56.33,
+   "sell_if": 56.10468,
+   "stop": null
+  },
+  {
+   "asset": "DOGE",
+   "id": 363,
+   "kind": "BUY_NOW",
+   "entry": 0.04518,
+   "opened": "2026-12-17T06:01:07Z",
+   "strength": "STRONG",
+   "target": 0.045474,
+   "now": 0.04562,
+   "now_pct": 0.752,
+   "days": 0.1,
+   "peak": 0.04566,
+   "sell_if": 0.045477,
    "stop": null
   }
  ],
  "stops": [
   {
    "asset": "XAU",
+   "closed": "2026-12-17T06:00:00Z",
+   "entry": 3677.56,
+   "exit": 3679.363,
    "id": 304,
    "idea": 4007,
-   "entry": 3677.56,
+   "kind": "BUY_NOW",
    "opened": "2026-12-16T06:40:05Z",
-   "exit": 3679.363,
-   "closed": "2026-12-17T06:00:00Z",
-   "why": "time",
    "pnl_pct": -0.001,
    "strength": "STRONG",
-   "kind": "BUY_NOW",
-   "version": "our-trades-0.5.1"
+   "version": "our-trades-0.5.1",
+   "why": "time"
   },
   {
    "asset": "XAU",
@@ -5170,5 +5185,5 @@
    "why": "time"
   }
  ],
- "built_at": "2026-12-17T07:45:16Z"
+ "built_at": "2026-12-17T08:01:32Z"
 }
