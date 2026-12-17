@@ -1,26 +1,26 @@
 {
  "version": "forecast-0.1",
- "forecasts": 7749,
- "settled": 7514,
+ "forecasts": 7752,
+ "settled": 7516,
  "horizons": {
   "1h": {
    "all": {
-    "n": 2575,
-    "brier_learner": 0.2514,
-    "brier_baseline": 0.25177,
-    "skill": 0.0015,
-    "accuracy": 0.5006,
-    "rose_share": 0.4983
+    "n": 2576,
+    "brier_learner": 0.25142,
+    "brier_baseline": 0.25178,
+    "skill": 0.0014,
+    "accuracy": 0.5004,
+    "rose_share": 0.4984
    },
    "non_overlapping": {
-    "n": 2575,
-    "brier_learner": 0.2514,
-    "brier_baseline": 0.25177,
-    "skill": 0.0015,
-    "accuracy": 0.5006,
-    "rose_share": 0.4983
+    "n": 2576,
+    "brier_learner": 0.25142,
+    "brier_baseline": 0.25178,
+    "skill": 0.0014,
+    "accuracy": 0.5004,
+    "rose_share": 0.4984
    },
-   "t_stat": 0.44,
+   "t_stat": 0.42,
    "verdict": "NOT_USEFUL",
    "calibration": [
     {
@@ -32,8 +32,8 @@
     {
      "p_from": 0.4,
      "p_to": 0.47,
-     "n": 747,
-     "rose": 0.483
+     "n": 748,
+     "rose": 0.484
     },
     {
      "p_from": 0.47,
@@ -56,12 +56,12 @@
    ],
    "by_asset": {
     "XAU": {
-     "n": 241,
-     "brier_learner": 0.25155,
-     "brier_baseline": 0.25014,
-     "skill": -0.0056,
-     "accuracy": 0.5228,
-     "rose_share": 0.4772
+     "n": 242,
+     "brier_learner": 0.2518,
+     "brier_baseline": 0.25026,
+     "skill": -0.0061,
+     "accuracy": 0.5207,
+     "rose_share": 0.4793
     },
     "BTC": {
      "n": 464,
@@ -225,12 +225,12 @@
   },
   "24h": {
    "all": {
-    "n": 2388,
-    "brier_learner": 0.25824,
-    "brier_baseline": 0.27415,
-    "skill": 0.0581,
-    "accuracy": 0.4711,
-    "rose_share": 0.446
+    "n": 2389,
+    "brier_learner": 0.25819,
+    "brier_baseline": 0.27419,
+    "skill": 0.0583,
+    "accuracy": 0.4713,
+    "rose_share": 0.4462
    },
    "non_overlapping": {
     "n": 100,
@@ -270,18 +270,18 @@
     {
      "p_from": 0.6,
      "p_to": 1.0,
-     "n": 56,
-     "rose": 0.411
+     "n": 57,
+     "rose": 0.421
     }
    ],
    "by_asset": {
     "XAU": {
-     "n": 192,
-     "brier_learner": 0.2496,
-     "brier_baseline": 0.27054,
-     "skill": 0.0774,
-     "accuracy": 0.5365,
-     "rose_share": 0.5052
+     "n": 193,
+     "brier_learner": 0.24903,
+     "brier_baseline": 0.27095,
+     "skill": 0.0809,
+     "accuracy": 0.5389,
+     "rose_share": 0.5078
     },
     "BTC": {
      "n": 441,
@@ -335,8 +335,8 @@
   }
  },
  "last_run": {
-  "at": "2026-12-17T18:01:19Z",
-  "added": 21,
-  "settled": 21
+  "at": "2026-12-17T18:31:22Z",
+  "added": 3,
+  "settled": 2
  }
 }
