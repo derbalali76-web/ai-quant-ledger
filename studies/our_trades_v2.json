@@ -4,13 +4,13 @@
  "recalculated": "our-trades-0.5.1",
  "total": {
   "n": 385,
-  "wins": 286,
-  "open": 2,
+  "wins": 287,
+  "open": 1,
   "stopped": 97,
-  "win_rate": 0.743,
-  "realized_pct": -63.074,
-  "open_now_pct": 0.707,
-  "net_pct": -62.367
+  "win_rate": 0.745,
+  "realized_pct": -61.967,
+  "open_now_pct": -0.258,
+  "net_pct": -62.225
  },
  "live": [
   "XAU",
@@ -24,13 +24,13 @@
  "by_asset": {
   "XAU": {
    "n": 29,
-   "wins": 22,
-   "open": 1,
+   "wins": 23,
+   "open": 0,
    "stopped": 6,
-   "win_rate": 0.759,
-   "realized_pct": 8.176,
-   "open_now_pct": 0.965,
-   "net_pct": 9.141
+   "win_rate": 0.793,
+   "realized_pct": 9.283,
+   "open_now_pct": 0,
+   "net_pct": 9.283
   },
   "BTC": {
    "n": 55,
@@ -95,18 +95,32 @@
  },
  "wins": [
   {
-   "asset": "XRP",
-   "id": 385,
-   "idea": 4909,
-   "entry": 0.7688,
-   "opened": "2026-12-17T16:03:33Z",
-   "exit": 0.777577,
+   "asset": "XAU",
+   "id": 378,
+   "idea": 4819,
+   "entry": 3669.39,
+   "opened": "2026-12-17T14:00:00Z",
+   "exit": 3711.88,
    "closed": "2026-12-17T18:00:00Z",
-   "pnl_pct": 0.9194,
+   "pnl_pct": 1.1074,
    "waited": true,
    "strength": "STRONG",
-   "kind": "BUY_NOW",
+   "kind": "WAIT_DIP",
    "version": "our-trades-0.5.1"
+  },
+  {
+   "asset": "XRP",
+   "closed": "2026-12-17T18:00:00Z",
+   "entry": 0.7688,
+   "exit": 0.777577,
+   "id": 385,
+   "idea": 4909,
+   "kind": "BUY_NOW",
+   "opened": "2026-12-17T16:03:33Z",
+   "pnl_pct": 0.9194,
+   "strength": "STRONG",
+   "version": "our-trades-0.5.1",
+   "waited": true
   },
   {
    "asset": "SOL",
@@ -4101,21 +4115,6 @@
  ],
  "open": [
   {
-   "asset": "XAU",
-   "id": 378,
-   "kind": "WAIT_DIP",
-   "entry": 3669.39,
-   "opened": "2026-12-17T14:00:00Z",
-   "strength": "STRONG",
-   "target": 3684.39,
-   "now": 3706.662,
-   "now_pct": 0.9653,
-   "days": 0.2,
-   "peak": 3710.566,
-   "sell_if": 3702.566,
-   "stop": null
-  },
-  {
    "asset": "XRP",
    "id": 383,
    "kind": "BUY_NOW",
@@ -5491,5 +5490,5 @@
    "why": "time"
   }
  ],
- "built_at": "2026-12-17T19:01:50Z"
+ "built_at": "2026-12-17T20:02:47Z"
 }
