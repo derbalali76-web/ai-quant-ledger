@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated_at": "2026-12-18T00:03:43Z",
- "chain_head": "9d6c6fb4066cc9ec5c699c6398e0a334b9208b2fc3e73b6e00c88a1533129a49",
- "lines": 5267,
+ "updated_at": "2026-12-18T01:02:44Z",
+ "chain_head": "3cd04e130f2c48cb423d12ae37a4516197d3730d92499f82f6108182b84da264",
+ "lines": 5273,
  "tracking_since": "2026-11-16T02:48:38Z",
  "days_tracked": 31,
  "recommendations": {
@@ -24,7 +24,7 @@
  "by_horizon": {},
  "by_model": {},
  "analysis": {
-  "days": 28,
+  "days": 29,
   "scored": 15,
   "correct": 6,
   "accuracy": 0.4,
@@ -1283,6 +1283,17 @@
  },
  "briefs": [
   {
+   "seq": 5268,
+   "asset": "XAU",
+   "date": "2026-12-18",
+   "bias": "SIDEWAYS",
+   "price": 3699.57,
+   "recorded_at": "2026-12-18T01:02:44Z",
+   "outcome": "PENDING",
+   "close": null,
+   "baseline_up_correct": null
+  },
+  {
    "seq": 5263,
    "asset": "BNB",
    "date": "2026-12-18",
@@ -1344,9 +1355,9 @@
    "bias": "SIDEWAYS",
    "price": 3658.42,
    "recorded_at": "2026-12-17T00:13:27Z",
-   "outcome": "PENDING",
-   "close": null,
-   "baseline_up_correct": null
+   "outcome": "NOT_SCORED",
+   "close": 3713.483,
+   "baseline_up_correct": true
   },
   {
    "seq": 5054,
@@ -15666,7 +15677,7 @@
     }
    }
   },
-  "recorded": 167
+  "recorded": 168
  },
  "assets": {
   "XAU": {
@@ -15691,7 +15702,7 @@
    "by_horizon": {},
    "by_model": {},
    "analysis": {
-    "days": 28,
+    "days": 29,
     "scored": 15,
     "correct": 6,
     "accuracy": 0.4,
