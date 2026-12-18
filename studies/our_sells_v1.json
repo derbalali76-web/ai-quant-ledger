@@ -4,12 +4,12 @@
  "total": {
   "n": 86,
   "wins": 54,
-  "open": 3,
-  "stopped": 29,
+  "open": 2,
+  "stopped": 30,
   "win_rate": 0.628,
-  "realized_pct": -43.78,
-  "open_now_pct": -4.724,
-  "net_pct": -48.504
+  "realized_pct": -46.848,
+  "open_now_pct": -3.961,
+  "net_pct": -50.809
  },
  "by_asset": {
   "XAU": {
@@ -25,12 +25,12 @@
   "BTC": {
    "n": 15,
    "wins": 9,
-   "open": 2,
-   "stopped": 4,
+   "open": 1,
+   "stopped": 5,
    "win_rate": 0.6,
-   "realized_pct": -3.545,
-   "open_now_pct": -2.986,
-   "net_pct": -6.531
+   "realized_pct": -6.613,
+   "open_now_pct": -1.584,
+   "net_pct": -8.197
   },
   "ETH": {
    "n": 15,
@@ -69,8 +69,8 @@
    "stopped": 4,
    "win_rate": 0.583,
    "realized_pct": -5.078,
-   "open_now_pct": -1.738,
-   "net_pct": -6.816
+   "open_now_pct": -2.377,
+   "net_pct": -7.454
   },
   "DOGE": {
    "n": 13,
@@ -795,21 +795,8 @@
    "opened": "2026-12-18T14:00:00Z",
    "strength": "STRONG",
    "target": 433.553465,
-   "now": 443.4,
-   "now_pct": -1.7383,
-   "days": 0.3,
-   "peak": null,
-   "sell_if": null
-  },
-  {
-   "asset": "BTC",
-   "id": 81,
-   "entry": 44769.59,
-   "opened": "2026-12-18T15:00:00Z",
-   "strength": "STRONG",
-   "target": 44478.587665,
-   "now": 45679.96,
-   "now_pct": -2.1496,
+   "now": 446.3,
+   "now_pct": -2.3768,
    "days": 0.3,
    "peak": null,
    "sell_if": null
@@ -821,14 +808,27 @@
    "opened": "2026-12-18T16:00:00Z",
    "strength": "STRONG",
    "target": 45075.701035,
-   "now": 45679.96,
-   "now_pct": -0.836,
-   "days": 0.2,
+   "now": 46027.35,
+   "now_pct": -1.5844,
+   "days": 0.3,
    "peak": null,
    "sell_if": null
   }
  ],
  "stops": [
+  {
+   "asset": "BTC",
+   "id": 81,
+   "idea": 5476,
+   "entry": 44769.59,
+   "opened": "2026-12-18T15:00:00Z",
+   "exit": 46112.6777,
+   "closed": "2026-12-18T21:00:00Z",
+   "why": "pct",
+   "pnl_pct": -3.0678,
+   "strength": "STRONG",
+   "version": "our-sells-0.2"
+  },
   {
    "asset": "SOL",
    "closed": "2026-12-18T19:00:00Z",
@@ -1207,5 +1207,5 @@
    "why": "time"
   }
  ],
- "built_at": "2026-12-18T21:14:02Z"
+ "built_at": "2026-12-18T22:03:54Z"
 }

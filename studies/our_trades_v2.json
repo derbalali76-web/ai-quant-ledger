@@ -3,14 +3,14 @@
  "since": "2026-12-09T21:08:56Z",
  "recalculated": "our-trades-0.5.1",
  "total": {
-  "n": 442,
-  "wins": 332,
+  "n": 443,
+  "wins": 333,
   "open": 3,
   "stopped": 107,
-  "win_rate": 0.751,
-  "realized_pct": -44.003,
-  "open_now_pct": -2.125,
-  "net_pct": -46.128
+  "win_rate": 0.752,
+  "realized_pct": -42.363,
+  "open_now_pct": -0.889,
+  "net_pct": -43.252
  },
  "live": [
   "XAU",
@@ -54,23 +54,23 @@
   },
   "SOL": {
    "n": 76,
-   "wins": 55,
-   "open": 1,
+   "wins": 56,
+   "open": 0,
    "stopped": 20,
-   "win_rate": 0.724,
-   "realized_pct": -20.946,
-   "open_now_pct": -0.011,
-   "net_pct": -20.957
+   "win_rate": 0.737,
+   "realized_pct": -19.307,
+   "open_now_pct": 0,
+   "net_pct": -19.307
   },
   "XRP": {
-   "n": 71,
+   "n": 72,
    "wins": 52,
-   "open": 0,
+   "open": 1,
    "stopped": 19,
-   "win_rate": 0.732,
+   "win_rate": 0.722,
    "realized_pct": -22.302,
-   "open_now_pct": 0,
-   "net_pct": -22.302
+   "open_now_pct": 1.226,
+   "net_pct": -21.076
   },
   "BNB": {
    "n": 56,
@@ -94,6 +94,20 @@
   }
  },
  "wins": [
+  {
+   "asset": "SOL",
+   "id": 442,
+   "idea": 5623,
+   "entry": 57.21,
+   "opened": "2026-12-18T20:00:00Z",
+   "exit": 58.27596,
+   "closed": "2026-12-18T21:00:00Z",
+   "pnl_pct": 1.6394,
+   "waited": true,
+   "strength": "STRONG",
+   "kind": "WAIT_DIP",
+   "version": "our-trades-0.5.1"
+  },
   {
    "asset": "BNB",
    "closed": "2026-12-18T19:00:00Z",
@@ -4279,20 +4293,6 @@
    "strength": "STRONG",
    "version": "our-trades-0.5.1",
    "waited": false
-  },
-  {
-   "asset": "BTC",
-   "closed": "2026-12-12T15:00:00Z",
-   "entry": 47849.65,
-   "exit": 48160.672725,
-   "id": 43,
-   "idea": 2049,
-   "kind": "BUY_NOW",
-   "opened": "2026-12-12T14:01:14Z",
-   "pnl_pct": 0.4891,
-   "strength": "STRONG",
-   "version": "our-trades-0.5.1",
-   "waited": false
   }
  ],
  "open": [
@@ -4306,7 +4306,7 @@
    "target": 3714.57,
    "now": 3647.972,
    "now_pct": -1.444,
-   "days": 0.8,
+   "days": 0.9,
    "peak": null,
    "sell_if": null,
    "stop": null
@@ -4321,22 +4321,22 @@
    "target": 3685.77,
    "now": 3647.972,
    "now_pct": -0.6707,
-   "days": 0.5,
+   "days": 0.6,
    "peak": null,
    "sell_if": null,
    "stop": null
   },
   {
-   "asset": "SOL",
-   "id": 442,
+   "asset": "XRP",
+   "id": 443,
    "kind": "WAIT_DIP",
-   "entry": 57.21,
-   "opened": "2026-12-18T20:00:00Z",
+   "entry": 0.766,
+   "opened": "2026-12-18T21:00:00Z",
    "strength": "STRONG",
-   "target": 57.581865,
-   "now": 57.33,
-   "now_pct": -0.0105,
-   "days": 0.1,
+   "target": 0.770979,
+   "now": 0.7771,
+   "now_pct": 1.2261,
+   "days": 0.0,
    "peak": null,
    "sell_if": null,
    "stop": null
@@ -5842,5 +5842,5 @@
    "why": "time"
   }
  ],
- "built_at": "2026-12-18T21:14:02Z"
+ "built_at": "2026-12-18T22:03:54Z"
 }
