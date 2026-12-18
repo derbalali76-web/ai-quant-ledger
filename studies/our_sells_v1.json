@@ -3,24 +3,24 @@
  "since": "2026-12-11T16:46:53Z",
  "total": {
   "n": 74,
-  "wins": 46,
-  "open": 3,
-  "stopped": 25,
-  "win_rate": 0.622,
-  "realized_pct": -41.429,
-  "open_now_pct": -4.427,
-  "net_pct": -45.856
+  "wins": 47,
+  "open": 1,
+  "stopped": 26,
+  "win_rate": 0.635,
+  "realized_pct": -42.141,
+  "open_now_pct": -0.183,
+  "net_pct": -42.323
  },
  "by_asset": {
   "XAU": {
    "n": 3,
    "wins": 2,
-   "open": 1,
-   "stopped": 0,
+   "open": 0,
+   "stopped": 1,
    "win_rate": 0.667,
-   "realized_pct": 0.715,
-   "open_now_pct": -1.73,
-   "net_pct": -1.014
+   "realized_pct": -0.918,
+   "open_now_pct": 0,
+   "net_pct": -0.918
   },
   "BTC": {
    "n": 12,
@@ -64,13 +64,13 @@
   },
   "BNB": {
    "n": 11,
-   "wins": 5,
-   "open": 2,
+   "wins": 6,
+   "open": 1,
    "stopped": 4,
-   "win_rate": 0.455,
-   "realized_pct": -6.493,
-   "open_now_pct": -2.698,
-   "net_pct": -9.19
+   "win_rate": 0.545,
+   "realized_pct": -5.571,
+   "open_now_pct": -0.183,
+   "net_pct": -5.754
   },
   "DOGE": {
    "n": 12,
@@ -84,6 +84,19 @@
   }
  },
  "wins": [
+  {
+   "asset": "BNB",
+   "id": 70,
+   "idea": 4790,
+   "entry": 439.95,
+   "opened": "2026-12-17T14:00:00Z",
+   "exit": 435.234,
+   "closed": "2026-12-17T23:00:00Z",
+   "pnl_pct": 0.922,
+   "waited": true,
+   "strength": "STRONG",
+   "version": "our-sells-0.2"
+  },
   {
    "asset": "XRP",
    "closed": "2026-12-17T22:00:00Z",
@@ -685,46 +698,33 @@
  ],
  "open": [
   {
-   "asset": "XAU",
-   "id": 52,
-   "entry": 3646.18,
-   "opened": "2026-12-16T20:00:00Z",
-   "strength": "STRONG",
-   "target": 3631.18,
-   "now": 3708.497,
-   "now_pct": -1.7295,
-   "days": 1.2,
-   "peak": null,
-   "sell_if": null
-  },
-  {
    "asset": "BNB",
    "id": 65,
    "entry": 435.5,
    "opened": "2026-12-17T10:00:00Z",
    "strength": "STRONG",
    "target": 432.66925,
-   "now": 443.0,
-   "now_pct": -1.8502,
+   "now": 435.6,
+   "now_pct": -0.1828,
    "days": 0.6,
-   "peak": null,
-   "sell_if": null
-  },
-  {
-   "asset": "BNB",
-   "id": 70,
-   "entry": 439.95,
-   "opened": "2026-12-17T14:00:00Z",
-   "strength": "STRONG",
-   "target": 437.090325,
-   "now": 443.0,
-   "now_pct": -0.8473,
-   "days": 0.4,
    "peak": null,
    "sell_if": null
   }
  ],
  "stops": [
+  {
+   "asset": "XAU",
+   "id": 52,
+   "idea": 4288,
+   "entry": 3646.18,
+   "opened": "2026-12-16T20:00:00Z",
+   "exit": 3704.86,
+   "closed": "2026-12-17T20:00:00Z",
+   "why": "time",
+   "pnl_pct": -1.6331,
+   "strength": "STRONG",
+   "version": "our-sells-0.2"
+  },
   {
    "asset": "DOGE",
    "closed": "2026-12-17T17:00:00Z",
@@ -1051,5 +1051,5 @@
    "why": "time"
   }
  ],
- "built_at": "2026-12-17T23:57:25Z"
+ "built_at": "2026-12-18T00:03:51Z"
 }
