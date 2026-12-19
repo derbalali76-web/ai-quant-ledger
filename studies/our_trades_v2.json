@@ -4,13 +4,13 @@
  "recalculated": "our-trades-0.5.1",
  "total": {
   "n": 457,
-  "wins": 345,
-  "open": 5,
+  "wins": 346,
+  "open": 4,
   "stopped": 107,
-  "win_rate": 0.755,
-  "realized_pct": -26.671,
-  "open_now_pct": -1.699,
-  "net_pct": -28.37
+  "win_rate": 0.757,
+  "realized_pct": -26.182,
+  "open_now_pct": -0.931,
+  "net_pct": -27.113
  },
  "live": [
   "XAU",
@@ -69,18 +69,18 @@
    "stopped": 19,
    "win_rate": 0.733,
    "realized_pct": -19.155,
-   "open_now_pct": -0.169,
-   "net_pct": -19.325
+   "open_now_pct": 0.045,
+   "net_pct": -19.111
   },
   "BNB": {
    "n": 60,
-   "wins": 46,
-   "open": 1,
+   "wins": 47,
+   "open": 0,
    "stopped": 13,
-   "win_rate": 0.767,
-   "realized_pct": 8.262,
-   "open_now_pct": 0.172,
-   "net_pct": 8.433
+   "win_rate": 0.783,
+   "realized_pct": 8.751,
+   "open_now_pct": 0,
+   "net_pct": 8.751
   },
   "DOGE": {
    "n": 63,
@@ -89,11 +89,25 @@
    "stopped": 17,
    "win_rate": 0.714,
    "realized_pct": -24.583,
-   "open_now_pct": 0.002,
-   "net_pct": -24.582
+   "open_now_pct": 0.727,
+   "net_pct": -23.856
   }
  },
  "wins": [
+  {
+   "asset": "BNB",
+   "id": 456,
+   "idea": 5881,
+   "entry": 451.9,
+   "opened": "2026-12-19T04:01:04Z",
+   "exit": 454.83735,
+   "closed": "2026-12-19T06:00:00Z",
+   "pnl_pct": 0.4891,
+   "waited": false,
+   "strength": "STRONG",
+   "kind": "BUY_NOW",
+   "version": "our-trades-0.5.1"
+  },
   {
    "asset": "BNB",
    "closed": "2026-12-19T04:00:00Z",
@@ -4279,20 +4293,6 @@
    "strength": "STRONG",
    "version": "our-trades-0.5.1",
    "waited": true
-  },
-  {
-   "asset": "BTC",
-   "closed": "2026-12-15T11:00:00Z",
-   "entry": 44134.03,
-   "exit": 45403.656,
-   "id": 62,
-   "idea": 3489,
-   "kind": "BUY_NOW",
-   "opened": "2026-12-15T08:03:24Z",
-   "pnl_pct": 2.7123,
-   "strength": "STRONG",
-   "version": "our-trades-0.5.1",
-   "waited": true
   }
  ],
  "open": [
@@ -4334,23 +4334,8 @@
    "opened": "2026-12-19T04:01:04Z",
    "strength": "STRONG",
    "target": 0.797249,
-   "now": 0.7925,
-   "now_pct": -0.1694,
-   "days": 0.1,
-   "peak": null,
-   "sell_if": null,
-   "stop": null
-  },
-  {
-   "asset": "BNB",
-   "id": 456,
-   "kind": "BUY_NOW",
-   "entry": 451.9,
-   "opened": "2026-12-19T04:01:04Z",
-   "strength": "STRONG",
-   "target": 454.83735,
-   "now": 453.4,
-   "now_pct": 0.1715,
+   "now": 0.7942,
+   "now_pct": 0.0448,
    "days": 0.1,
    "peak": null,
    "sell_if": null,
@@ -4364,11 +4349,11 @@
    "opened": "2026-12-19T04:01:04Z",
    "strength": "STRONG",
    "target": 0.049862,
-   "now": 0.04965,
-   "now_pct": 0.0018,
+   "now": 0.05001,
+   "now_pct": 0.7269,
    "days": 0.1,
-   "peak": null,
-   "sell_if": null,
+   "peak": 0.05007,
+   "sell_if": 0.04987,
    "stop": null
   }
  ],
@@ -5872,5 +5857,5 @@
    "why": "time"
   }
  ],
- "built_at": "2026-12-19T06:58:02Z"
+ "built_at": "2026-12-19T07:01:43Z"
 }
