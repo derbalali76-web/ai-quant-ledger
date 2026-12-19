@@ -4,13 +4,13 @@
  "recalculated": "our-trades-0.5.1",
  "total": {
   "n": 454,
-  "wins": 344,
-  "open": 3,
+  "wins": 345,
+  "open": 2,
   "stopped": 107,
-  "win_rate": 0.758,
-  "realized_pct": -27.161,
-  "open_now_pct": -1.663,
-  "net_pct": -28.824
+  "win_rate": 0.76,
+  "realized_pct": -26.671,
+  "open_now_pct": -1.703,
+  "net_pct": -28.374
  },
  "live": [
   "XAU",
@@ -74,13 +74,13 @@
   },
   "BNB": {
    "n": 59,
-   "wins": 45,
-   "open": 1,
+   "wins": 46,
+   "open": 0,
    "stopped": 13,
-   "win_rate": 0.763,
-   "realized_pct": 7.773,
-   "open_now_pct": 0.039,
-   "net_pct": 7.812
+   "win_rate": 0.78,
+   "realized_pct": 8.262,
+   "open_now_pct": 0,
+   "net_pct": 8.262
   },
   "DOGE": {
    "n": 62,
@@ -94,6 +94,20 @@
   }
  },
  "wins": [
+  {
+   "asset": "BNB",
+   "id": 453,
+   "idea": 5813,
+   "entry": 451.0,
+   "opened": "2026-12-19T01:40:08Z",
+   "exit": 453.9315,
+   "closed": "2026-12-19T04:00:00Z",
+   "pnl_pct": 0.4891,
+   "waited": false,
+   "strength": "STRONG",
+   "kind": "BUY_NOW",
+   "version": "our-trades-0.5.1"
+  },
   {
    "asset": "DOGE",
    "closed": "2026-12-19T02:00:00Z",
@@ -4279,20 +4293,6 @@
    "strength": "STRONG",
    "version": "our-trades-0.5.1",
    "waited": true
-  },
-  {
-   "asset": "BTC",
-   "closed": "2026-12-15T09:00:00Z",
-   "entry": 44647.6,
-   "exit": 44937.8094,
-   "id": 58,
-   "idea": 3379,
-   "kind": "WAIT_DIP",
-   "opened": "2026-12-15T04:00:00Z",
-   "pnl_pct": 0.4891,
-   "strength": "STRONG",
-   "version": "our-trades-0.5.1",
-   "waited": false
   }
  ],
  "open": [
@@ -4306,7 +4306,7 @@
    "target": 3714.57,
    "now": 3655.564,
    "now_pct": -1.2389,
-   "days": 1.1,
+   "days": 1.2,
    "peak": null,
    "sell_if": null,
    "stop": null
@@ -4321,22 +4321,7 @@
    "target": 3685.77,
    "now": 3655.564,
    "now_pct": -0.464,
-   "days": 0.8,
-   "peak": null,
-   "sell_if": null,
-   "stop": null
-  },
-  {
-   "asset": "BNB",
-   "id": 453,
-   "kind": "BUY_NOW",
-   "entry": 451.0,
-   "opened": "2026-12-19T01:40:08Z",
-   "strength": "STRONG",
-   "target": 453.9315,
-   "now": 451.9,
-   "now_pct": 0.0394,
-   "days": 0.1,
+   "days": 0.9,
    "peak": null,
    "sell_if": null,
    "stop": null
@@ -5842,5 +5827,5 @@
    "why": "time"
   }
  ],
- "built_at": "2026-12-19T04:01:06Z"
+ "built_at": "2026-12-19T05:01:12Z"
 }
