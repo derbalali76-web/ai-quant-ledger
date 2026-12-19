@@ -3,14 +3,14 @@
  "since": "2026-12-09T21:08:56Z",
  "recalculated": "our-trades-0.5.1",
  "total": {
-  "n": 454,
+  "n": 457,
   "wins": 345,
-  "open": 2,
+  "open": 5,
   "stopped": 107,
-  "win_rate": 0.76,
+  "win_rate": 0.755,
   "realized_pct": -26.671,
-  "open_now_pct": -1.703,
-  "net_pct": -28.374
+  "open_now_pct": -1.699,
+  "net_pct": -28.37
  },
  "live": [
   "XAU",
@@ -63,50 +63,50 @@
    "net_pct": -16.025
   },
   "XRP": {
-   "n": 74,
+   "n": 75,
    "wins": 55,
-   "open": 0,
+   "open": 1,
    "stopped": 19,
-   "win_rate": 0.743,
+   "win_rate": 0.733,
    "realized_pct": -19.155,
-   "open_now_pct": 0,
-   "net_pct": -19.155
+   "open_now_pct": -0.169,
+   "net_pct": -19.325
   },
   "BNB": {
-   "n": 59,
+   "n": 60,
    "wins": 46,
-   "open": 0,
+   "open": 1,
    "stopped": 13,
-   "win_rate": 0.78,
+   "win_rate": 0.767,
    "realized_pct": 8.262,
-   "open_now_pct": 0,
-   "net_pct": 8.262
+   "open_now_pct": 0.172,
+   "net_pct": 8.433
   },
   "DOGE": {
-   "n": 62,
+   "n": 63,
    "wins": 45,
-   "open": 0,
+   "open": 1,
    "stopped": 17,
-   "win_rate": 0.726,
+   "win_rate": 0.714,
    "realized_pct": -24.583,
-   "open_now_pct": 0,
-   "net_pct": -24.583
+   "open_now_pct": 0.002,
+   "net_pct": -24.582
   }
  },
  "wins": [
   {
    "asset": "BNB",
+   "closed": "2026-12-19T04:00:00Z",
+   "entry": 451.0,
+   "exit": 453.9315,
    "id": 453,
    "idea": 5813,
-   "entry": 451.0,
-   "opened": "2026-12-19T01:40:08Z",
-   "exit": 453.9315,
-   "closed": "2026-12-19T04:00:00Z",
-   "pnl_pct": 0.4891,
-   "waited": false,
-   "strength": "STRONG",
    "kind": "BUY_NOW",
-   "version": "our-trades-0.5.1"
+   "opened": "2026-12-19T01:40:08Z",
+   "pnl_pct": 0.4891,
+   "strength": "STRONG",
+   "version": "our-trades-0.5.1",
+   "waited": false
   },
   {
    "asset": "DOGE",
@@ -4325,6 +4325,51 @@
    "peak": null,
    "sell_if": null,
    "stop": null
+  },
+  {
+   "asset": "XRP",
+   "id": 455,
+   "kind": "BUY_NOW",
+   "entry": 0.7921,
+   "opened": "2026-12-19T04:01:04Z",
+   "strength": "STRONG",
+   "target": 0.797249,
+   "now": 0.7925,
+   "now_pct": -0.1694,
+   "days": 0.1,
+   "peak": null,
+   "sell_if": null,
+   "stop": null
+  },
+  {
+   "asset": "BNB",
+   "id": 456,
+   "kind": "BUY_NOW",
+   "entry": 451.9,
+   "opened": "2026-12-19T04:01:04Z",
+   "strength": "STRONG",
+   "target": 454.83735,
+   "now": 453.4,
+   "now_pct": 0.1715,
+   "days": 0.1,
+   "peak": null,
+   "sell_if": null,
+   "stop": null
+  },
+  {
+   "asset": "DOGE",
+   "id": 457,
+   "kind": "BUY_NOW",
+   "entry": 0.04954,
+   "opened": "2026-12-19T04:01:04Z",
+   "strength": "STRONG",
+   "target": 0.049862,
+   "now": 0.04965,
+   "now_pct": 0.0018,
+   "days": 0.1,
+   "peak": null,
+   "sell_if": null,
+   "stop": null
   }
  ],
  "stops": [
@@ -5827,5 +5872,5 @@
    "why": "time"
   }
  ],
- "built_at": "2026-12-19T05:01:12Z"
+ "built_at": "2026-12-19T06:01:31Z"
 }
