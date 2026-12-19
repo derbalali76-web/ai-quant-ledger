@@ -1,68 +1,68 @@
 {
  "version": "advice-units-0.1",
  "min_n": 20,
- "n": 8,
- "independent_weeks": 2,
+ "n": 11,
+ "independent_weeks": 3,
  "pre_emptive": {
-  "mean_gain_pct": 0.7318,
-  "beat_hold_rate": 0.625,
+  "mean_gain_pct": 0.0697,
+  "beat_hold_rate": 0.4545,
   "no_rebuy": 0,
   "rose_no_return": 1,
-  "protection_exits": 3
+  "protection_exits": 6
  },
  "after_break": {
-  "mean_gain_pct": 1.1484,
-  "beat_hold_rate": 0.875
+  "mean_gain_pct": 1.0382,
+  "beat_hold_rate": 0.9091
  },
  "by_asset": {
   "BTC": {
    "version": "advice-units-0.1",
    "min_n": 20,
-   "n": 3,
-   "independent_weeks": 2,
+   "n": 4,
+   "independent_weeks": 3,
    "pre_emptive": {
-    "mean_gain_pct": 0.3045,
-    "beat_hold_rate": 0.6667,
+    "mean_gain_pct": -0.2158,
+    "beat_hold_rate": 0.5,
     "no_rebuy": 0,
     "rose_no_return": 0,
-    "protection_exits": 1
+    "protection_exits": 2
    },
    "after_break": {
-    "mean_gain_pct": 1.5297,
+    "mean_gain_pct": 1.3323,
     "beat_hold_rate": 1.0
    }
   },
   "ETH": {
    "version": "advice-units-0.1",
    "min_n": 20,
-   "n": 3,
-   "independent_weeks": 2,
+   "n": 4,
+   "independent_weeks": 3,
    "pre_emptive": {
-    "mean_gain_pct": -1.0613,
-    "beat_hold_rate": 0.3333,
+    "mean_gain_pct": -1.147,
+    "beat_hold_rate": 0.25,
     "no_rebuy": 0,
     "rose_no_return": 1,
-    "protection_exits": 2
+    "protection_exits": 3
    },
    "after_break": {
-    "mean_gain_pct": 0.8038,
-    "beat_hold_rate": 0.6667
+    "mean_gain_pct": 0.8034,
+    "beat_hold_rate": 0.75
    }
   },
   "SOL": {
    "version": "advice-units-0.1",
    "min_n": 20,
-   "n": 2,
-   "independent_weeks": 2,
+   "n": 3,
+   "independent_weeks": 3,
    "pre_emptive": {
-    "mean_gain_pct": 4.0623,
-    "beat_hold_rate": 1.0,
+    "mean_gain_pct": 2.0725,
+    "beat_hold_rate": 0.6667,
     "no_rebuy": 0,
     "rose_no_return": 0,
-    "protection_exits": 0
+    "protection_exits": 1
    },
    "after_break": {
-    "mean_gain_pct": 1.0934,
+    "mean_gain_pct": 0.9591,
     "beat_hold_rate": 1.0
    }
   }
