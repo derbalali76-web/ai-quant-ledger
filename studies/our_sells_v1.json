@@ -4,12 +4,12 @@
  "total": {
   "n": 92,
   "wins": 57,
-  "open": 3,
-  "stopped": 32,
+  "open": 2,
+  "stopped": 33,
   "win_rate": 0.62,
-  "realized_pct": -51.211,
-  "open_now_pct": -5.691,
-  "net_pct": -56.903
+  "realized_pct": -54.279,
+  "open_now_pct": -4.47,
+  "net_pct": -58.749
  },
  "by_asset": {
   "XAU": {
@@ -35,12 +35,12 @@
   "ETH": {
    "n": 16,
    "wins": 9,
-   "open": 1,
-   "stopped": 6,
+   "open": 0,
+   "stopped": 7,
    "win_rate": 0.562,
-   "realized_pct": -9.349,
-   "open_now_pct": -2.14,
-   "net_pct": -11.49
+   "realized_pct": -12.417,
+   "open_now_pct": 0,
+   "net_pct": -12.417
   },
   "SOL": {
    "n": 19,
@@ -59,8 +59,8 @@
    "stopped": 3,
    "win_rate": 0.667,
    "realized_pct": -4.889,
-   "open_now_pct": -2.205,
-   "net_pct": -7.094
+   "open_now_pct": -2.756,
+   "net_pct": -7.644
   },
   "BNB": {
    "n": 13,
@@ -69,8 +69,8 @@
    "stopped": 5,
    "win_rate": 0.538,
    "realized_pct": -8.145,
-   "open_now_pct": -1.346,
-   "net_pct": -9.492
+   "open_now_pct": -1.714,
+   "net_pct": -9.859
   },
   "DOGE": {
    "n": 14,
@@ -828,27 +828,14 @@
  ],
  "open": [
   {
-   "asset": "ETH",
-   "id": 89,
-   "entry": 1534.68,
-   "opened": "2026-12-19T00:00:00Z",
-   "strength": "STRONG",
-   "target": 1524.70458,
-   "now": 1565.74,
-   "now_pct": -2.1404,
-   "days": 0.3,
-   "peak": null,
-   "sell_if": null
-  },
-  {
    "asset": "XRP",
    "id": 90,
    "entry": 0.7784,
    "opened": "2026-12-19T00:00:00Z",
    "strength": "STRONG",
    "target": 0.77334,
-   "now": 0.7942,
-   "now_pct": -2.2048,
+   "now": 0.7987,
+   "now_pct": -2.7558,
    "days": 0.3,
    "peak": null,
    "sell_if": null
@@ -860,14 +847,27 @@
    "opened": "2026-12-19T01:00:00Z",
    "strength": "STRONG",
    "target": 446.18085,
-   "now": 454.5,
-   "now_pct": -1.3461,
+   "now": 456.2,
+   "now_pct": -1.7137,
    "days": 0.3,
    "peak": null,
    "sell_if": null
   }
  ],
  "stops": [
+  {
+   "asset": "ETH",
+   "id": 89,
+   "idea": 5704,
+   "entry": 1534.68,
+   "opened": "2026-12-19T00:00:00Z",
+   "exit": 1580.7204,
+   "closed": "2026-12-19T07:00:00Z",
+   "why": "pct",
+   "pnl_pct": -3.0678,
+   "strength": "STRONG",
+   "version": "our-sells-0.2"
+  },
   {
    "asset": "BTC",
    "closed": "2026-12-19T01:00:00Z",
@@ -1285,5 +1285,5 @@
    "why": "time"
   }
  ],
- "built_at": "2026-12-19T07:01:44Z"
+ "built_at": "2026-12-19T08:02:11Z"
 }
