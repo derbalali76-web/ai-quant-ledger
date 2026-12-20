@@ -2,14 +2,14 @@
  "version": "our-sells-0.3.2",
  "since": "2026-12-11T16:46:53Z",
  "total": {
-  "n": 99,
+  "n": 100,
   "wins": 77,
   "open": 2,
-  "stopped": 20,
-  "win_rate": 0.778,
-  "realized_pct": -26.745,
-  "open_now_pct": -2.853,
-  "net_pct": -29.597
+  "stopped": 21,
+  "win_rate": 0.77,
+  "realized_pct": -29.864,
+  "open_now_pct": -1.181,
+  "net_pct": -31.045
  },
  "by_asset": {
   "XAU": {
@@ -25,12 +25,12 @@
   "BTC": {
    "n": 18,
    "wins": 16,
-   "open": 1,
-   "stopped": 1,
+   "open": 0,
+   "stopped": 2,
    "win_rate": 0.889,
-   "realized_pct": 7.752,
-   "open_now_pct": -2.339,
-   "net_pct": 5.414
+   "realized_pct": 4.633,
+   "open_now_pct": 0,
+   "net_pct": 4.633
   },
   "ETH": {
    "n": 18,
@@ -59,18 +59,18 @@
    "stopped": 3,
    "win_rate": 0.667,
    "realized_pct": -10.424,
-   "open_now_pct": -0.514,
-   "net_pct": -10.938
+   "open_now_pct": -0.932,
+   "net_pct": -11.357
   },
   "BNB": {
-   "n": 13,
+   "n": 14,
    "wins": 9,
-   "open": 0,
+   "open": 1,
    "stopped": 4,
-   "win_rate": 0.692,
+   "win_rate": 0.643,
    "realized_pct": -6.277,
-   "open_now_pct": 0,
-   "net_pct": -6.277
+   "open_now_pct": -0.248,
+   "net_pct": -6.525
   },
   "DOGE": {
    "n": 15,
@@ -1088,33 +1088,46 @@
  ],
  "open": [
   {
-   "asset": "BTC",
-   "id": 18,
-   "entry": 45370.61,
-   "opened": "2026-12-18T16:00:00Z",
-   "strength": "STRONG",
-   "target": 45075.701035,
-   "now": 46382.87,
-   "now_pct": -2.3388,
-   "days": 2.0,
-   "peak": null,
-   "sell_if": null
-  },
-  {
    "asset": "XRP",
    "id": 71,
    "entry": 0.7784,
    "opened": "2026-12-19T00:00:00Z",
    "strength": "STRONG",
    "target": 0.77334,
-   "now": 0.7807,
-   "now_pct": -0.5137,
+   "now": 0.784,
+   "now_pct": -0.9325,
    "days": 1.7,
+   "peak": null,
+   "sell_if": null
+  },
+  {
+   "asset": "BNB",
+   "id": 100,
+   "entry": 451.3,
+   "opened": "2026-12-20T16:00:00Z",
+   "strength": "STRONG",
+   "target": 448.36655,
+   "now": 451.7,
+   "now_pct": -0.2483,
+   "days": 0.0,
    "peak": null,
    "sell_if": null
   }
  ],
  "stops": [
+  {
+   "asset": "BTC",
+   "id": 18,
+   "idea": 5496,
+   "entry": 45370.61,
+   "opened": "2026-12-18T16:00:00Z",
+   "exit": 46756.63,
+   "closed": "2026-12-20T16:00:00Z",
+   "why": "time",
+   "pnl_pct": -3.1195,
+   "strength": "STRONG",
+   "version": "our-sells-0.3.2"
+  },
   {
    "asset": "BNB",
    "closed": "2026-12-20T14:00:00Z",
@@ -1376,5 +1389,5 @@
    "why": "pct"
   }
  ],
- "built_at": "2026-12-20T16:21:11Z"
+ "built_at": "2026-12-20T17:01:16Z"
 }
