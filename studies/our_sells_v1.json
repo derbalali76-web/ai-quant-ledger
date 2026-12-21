@@ -11,14 +11,14 @@
  },
  "since": "2026-12-11T16:46:53Z",
  "total": {
-  "n": 455,
-  "wins": 381,
+  "n": 456,
+  "wins": 382,
   "open": 5,
   "stopped": 69,
-  "win_rate": 0.837,
-  "realized_pct": 35.093,
-  "open_now_pct": 0.045,
-  "net_pct": 35.138
+  "win_rate": 0.838,
+  "realized_pct": 35.586,
+  "open_now_pct": 0.269,
+  "net_pct": 35.855
  },
  "by_asset": {
   "XAU": {
@@ -33,13 +33,13 @@
   },
   "BTC": {
    "n": 79,
-   "wins": 71,
-   "open": 1,
+   "wins": 72,
+   "open": 0,
    "stopped": 7,
-   "win_rate": 0.899,
-   "realized_pct": 36.36,
-   "open_now_pct": 0.502,
-   "net_pct": 36.862
+   "win_rate": 0.911,
+   "realized_pct": 36.853,
+   "open_now_pct": 0,
+   "net_pct": 36.853
   },
   "ETH": {
    "n": 73,
@@ -48,18 +48,18 @@
    "stopped": 12,
    "win_rate": 0.822,
    "realized_pct": 12.173,
-   "open_now_pct": -0.15,
-   "net_pct": 12.023
+   "open_now_pct": 0.183,
+   "net_pct": 12.356
   },
   "SOL": {
-   "n": 80,
+   "n": 81,
    "wins": 63,
-   "open": 0,
+   "open": 1,
    "stopped": 17,
-   "win_rate": 0.787,
+   "win_rate": 0.778,
    "realized_pct": -24.083,
-   "open_now_pct": 0,
-   "net_pct": -24.083
+   "open_now_pct": 0.547,
+   "net_pct": -23.535
   },
   "XRP": {
    "n": 73,
@@ -68,8 +68,8 @@
    "stopped": 10,
    "win_rate": 0.849,
    "realized_pct": -5.435,
-   "open_now_pct": -0.087,
-   "net_pct": -5.522
+   "open_now_pct": -0.286,
+   "net_pct": -5.721
   },
   "BNB": {
    "n": 59,
@@ -78,8 +78,8 @@
    "stopped": 10,
    "win_rate": 0.814,
    "realized_pct": 7.08,
-   "open_now_pct": -0.092,
-   "net_pct": 6.989
+   "open_now_pct": -0.046,
+   "net_pct": 7.034
   },
   "DOGE": {
    "n": 68,
@@ -94,18 +94,32 @@
  },
  "wins": [
   {
-   "asset": "SOL",
-   "id": 449,
-   "idea": 7392,
-   "entry": 57.61,
-   "opened": "2026-12-21T13:03:19Z",
-   "exit": 57.235535,
-   "closed": "2026-12-21T17:00:00Z",
-   "pnl_pct": 0.4331,
+   "asset": "BTC",
+   "id": 452,
+   "idea": 7432,
+   "entry": 45167.11,
+   "opened": "2026-12-21T14:03:54Z",
+   "exit": 44873.523785,
+   "closed": "2026-12-21T18:00:00Z",
+   "pnl_pct": 0.4933,
    "waited": false,
    "strength": "STRONG",
    "kind": "SELL_NOW",
    "version": "our-sells-1.1"
+  },
+  {
+   "asset": "SOL",
+   "closed": "2026-12-21T17:00:00Z",
+   "entry": 57.61,
+   "exit": 57.235535,
+   "id": 449,
+   "idea": 7392,
+   "kind": "SELL_NOW",
+   "opened": "2026-12-21T13:03:19Z",
+   "pnl_pct": 0.4331,
+   "strength": "STRONG",
+   "version": "our-sells-1.1",
+   "waited": false
   },
   {
    "asset": "XRP",
@@ -5436,9 +5450,9 @@
    "opened": "2026-12-21T13:03:19Z",
    "strength": "STRONG",
    "target": 436.1465,
-   "now": 438.7,
-   "now_pct": -0.0916,
-   "days": 0.2,
+   "now": 438.5,
+   "now_pct": -0.046,
+   "days": 0.3,
    "peak": null,
    "sell_if": null
   },
@@ -5456,28 +5470,15 @@
    "sell_if": null
   },
   {
-   "asset": "BTC",
-   "id": 452,
-   "entry": 45167.11,
-   "opened": "2026-12-21T14:03:54Z",
-   "strength": "STRONG",
-   "target": 44873.523785,
-   "now": 44869.59,
-   "now_pct": 0.5021,
-   "days": 0.2,
-   "peak": 44828.0,
-   "sell_if": 44873.523785
-  },
-  {
    "asset": "ETH",
    "id": 454,
    "entry": 1479.67,
    "opened": "2026-12-21T15:02:54Z",
    "strength": "STRONG",
    "target": 1470.052145,
-   "now": 1479.52,
-   "now_pct": -0.1497,
-   "days": 0.1,
+   "now": 1474.61,
+   "now_pct": 0.1827,
+   "days": 0.2,
    "peak": null,
    "sell_if": null
   },
@@ -5488,11 +5489,24 @@
    "opened": "2026-12-21T15:02:54Z",
    "strength": "MEDIUM",
    "target": 0.745721,
-   "now": 0.7496,
-   "now_pct": -0.0866,
-   "days": 0.1,
+   "now": 0.7511,
+   "now_pct": -0.2862,
+   "days": 0.2,
    "peak": null,
    "sell_if": null
+  },
+  {
+   "asset": "SOL",
+   "id": 456,
+   "entry": 57.67,
+   "opened": "2026-12-21T17:08:49Z",
+   "strength": "STRONG",
+   "target": 57.295145,
+   "now": 57.23,
+   "now_pct": 0.5474,
+   "days": 0.1,
+   "peak": 57.19,
+   "sell_if": 57.295145
   }
  ],
  "stops": [
@@ -6463,5 +6477,5 @@
    "why": "time"
   }
  ],
- "built_at": "2026-12-21T18:07:43Z"
+ "built_at": "2026-12-21T19:07:39Z"
 }
