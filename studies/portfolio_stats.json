@@ -16,15 +16,51 @@
    "opps": {
     "list": [
      {
+      "at": "2026-12-22T09:00:00Z",
+      "side": "BUY",
+      "asset": "XAU",
+      "entry": 3588.6,
+      "target": 3603.6,
+      "stop": 3579.5315,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false
+     },
+     {
+      "at": "2026-12-22T09:00:00Z",
+      "side": "BUY",
+      "asset": "XAU",
+      "entry": 3588.6,
+      "target": 3603.6,
+      "stop": 3579.201,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false
+     },
+     {
+      "at": "2026-12-22T09:00:00Z",
+      "side": "BUY",
+      "asset": "XAU",
+      "entry": 3599.922,
+      "target": 3615.07,
+      "stop": 3575.65,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false
+     },
+     {
       "at": "2026-12-22T07:00:00Z",
       "side": "BUY",
       "asset": "XAU",
       "entry": 3594.868,
       "target": 3626.08,
       "stop": 3588.6,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "STOP",
+      "exit": 3588.6,
+      "exit_at": "2026-12-22T09:00:00Z",
       "taken": false
      },
      {
@@ -1326,11 +1362,11 @@
       "asset": "XAU"
      }
     ],
-    "n": 109,
+    "n": 112,
     "target": 40,
-    "stop": 67,
-    "open": 2,
-    "rate": 0.374
+    "stop": 68,
+    "open": 4,
+    "rate": 0.37
    }
   },
   "BTC": {
@@ -3772,9 +3808,9 @@
       "entry": 1452.91,
       "target": 1466.0,
       "stop": 1429.01,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 1475.41,
+      "exit_at": "2026-12-22T09:00:00Z",
       "taken": false
      },
      {
@@ -6167,10 +6203,10 @@
      }
     ],
     "n": 230,
-    "target": 139,
+    "target": 140,
     "stop": 90,
-    "open": 1,
-    "rate": 0.607
+    "open": 0,
+    "rate": 0.609
    }
   },
   "SOL": {
@@ -6185,6 +6221,18 @@
    "open": null,
    "opps": {
     "list": [
+     {
+      "at": "2026-12-22T09:00:00Z",
+      "side": "BUY",
+      "asset": "SOL",
+      "entry": 57.52,
+      "target": 57.62,
+      "stop": 56.01,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false
+     },
      {
       "at": "2026-12-22T07:00:00Z",
       "side": "BUY",
@@ -8572,24 +8620,12 @@
       "exit": 57.19,
       "exit_at": "2026-12-12T23:00:00Z",
       "taken": false
-     },
-     {
-      "at": "2026-12-12T12:00:00Z",
-      "side": "BUY",
-      "asset": "SOL",
-      "entry": 58.02,
-      "target": 58.88,
-      "stop": 56.75,
-      "why": "STOP",
-      "exit": 56.75,
-      "exit_at": "2026-12-14T16:00:00Z",
-      "taken": false
      }
     ],
-    "n": 250,
+    "n": 251,
     "target": 125,
     "stop": 125,
-    "open": 0,
+    "open": 1,
     "rate": 0.5
    }
   },
@@ -15928,5 +15964,5 @@
    "equity": 7000.0
   }
  ],
- "last_run": "2026-12-22T09:12:13Z"
+ "last_run": "2026-12-22T10:04:42Z"
 }
