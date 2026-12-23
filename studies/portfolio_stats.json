@@ -16,6 +16,18 @@
    "opps": {
     "list": [
      {
+      "at": "2026-12-23T22:00:00Z",
+      "side": "BUY",
+      "asset": "XAU",
+      "entry": 3625.159,
+      "target": 3636.23,
+      "stop": 3595.51,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false
+     },
+     {
       "at": "2026-12-23T20:00:00Z",
       "side": "BUY",
       "asset": "XAU",
@@ -1698,10 +1710,10 @@
       "asset": "XAU"
      }
     ],
-    "n": 140,
+    "n": 141,
     "target": 57,
     "stop": 81,
-    "open": 2,
+    "open": 3,
     "rate": 0.413
    }
   },
@@ -1718,15 +1730,27 @@
    "opps": {
     "list": [
      {
+      "at": "2026-12-23T22:00:00Z",
+      "side": "BUY",
+      "asset": "BTC",
+      "entry": 46967.81,
+      "target": 47647.11,
+      "stop": 46600.0,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false
+     },
+     {
       "at": "2026-12-23T20:00:00Z",
       "side": "BUY",
       "asset": "BTC",
       "entry": 47087.08,
       "target": 47228.9,
       "stop": 46150.0,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 47228.9,
+      "exit_at": "2026-12-23T22:00:00Z",
       "taken": false
      },
      {
@@ -4104,25 +4128,13 @@
       "exit": 47990.01,
       "exit_at": "2026-12-13T03:00:00Z",
       "taken": false
-     },
-     {
-      "at": "2026-12-13T00:00:00Z",
-      "side": "BUY",
-      "asset": "BTC",
-      "entry": 47625.37,
-      "target": 48452.04,
-      "stop": 47555.08,
-      "why": "TARGET",
-      "exit": 48452.04,
-      "exit_at": "2026-12-13T05:00:00Z",
-      "taken": false
      }
     ],
-    "n": 256,
-    "target": 165,
+    "n": 257,
+    "target": 166,
     "stop": 89,
     "open": 2,
-    "rate": 0.65
+    "rate": 0.651
    }
   },
   "ETH": {
@@ -4144,9 +4156,9 @@
       "entry": 1515.07,
       "target": 1525.96,
       "stop": 1496.64,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 1525.96,
+      "exit_at": "2026-12-23T22:00:00Z",
       "taken": false
      },
      {
@@ -6539,10 +6551,10 @@
      }
     ],
     "n": 253,
-    "target": 156,
+    "target": 157,
     "stop": 96,
-    "open": 1,
-    "rate": 0.619
+    "open": 0,
+    "rate": 0.621
    }
   },
   "SOL": {
@@ -11524,9 +11536,9 @@
       "entry": 449.3,
       "target": 456.3,
       "stop": 444.29,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 456.3,
+      "exit_at": "2026-12-23T22:00:00Z",
       "taken": false
      },
      {
@@ -11536,9 +11548,9 @@
       "entry": 448.6,
       "target": 456.3,
       "stop": 444.29,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 456.3,
+      "exit_at": "2026-12-23T22:00:00Z",
       "taken": false
      },
      {
@@ -13799,10 +13811,10 @@
      }
     ],
     "n": 251,
-    "target": 152,
+    "target": 154,
     "stop": 96,
-    "open": 3,
-    "rate": 0.613
+    "open": 1,
+    "rate": 0.616
    }
   },
   "DOGE": {
@@ -13817,6 +13829,18 @@
    "open": null,
    "opps": {
     "list": [
+     {
+      "at": "2026-12-23T22:00:00Z",
+      "side": "BUY",
+      "asset": "DOGE",
+      "entry": 0.04941,
+      "target": 0.05008,
+      "stop": 0.04873,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false
+     },
      {
       "at": "2026-12-23T19:00:00Z",
       "side": "BUY",
@@ -16204,24 +16228,12 @@
       "exit": 0.046123,
       "exit_at": "2026-12-11T14:00:00Z",
       "taken": false
-     },
-     {
-      "at": "2026-12-11T14:00:00Z",
-      "side": "BUY",
-      "asset": "DOGE",
-      "entry": 0.04641,
-      "target": 0.046712,
-      "stop": 0.046148,
-      "why": "STOP",
-      "exit": 0.046148,
-      "exit_at": "2026-12-11T14:00:00Z",
-      "taken": false
      }
     ],
-    "n": 232,
+    "n": 233,
     "target": 111,
     "stop": 121,
-    "open": 0,
+    "open": 1,
     "rate": 0.478
    }
   }
@@ -16304,5 +16316,5 @@
    "equity": 7000.0
   }
  ],
- "last_run": "2026-12-23T22:03:30Z"
+ "last_run": "2026-12-23T23:02:59Z"
 }
