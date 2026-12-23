@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated_at": "2026-12-23T00:00:51Z",
- "chain_head": "ea92b028280254a36b9eb6b8db92e279ad0fdddd0fa8ffc1a5bef52484720807",
- "lines": 6302,
+ "updated_at": "2026-12-23T00:04:32Z",
+ "chain_head": "3978fbead8f970cf04b4105205cbe0383303ba8f43327a18e5b7858163877bc6",
+ "lines": 6309,
  "tracking_since": "2026-11-16T02:48:38Z",
  "days_tracked": 36,
  "recommendations": {
@@ -24,11 +24,11 @@
  "by_horizon": {},
  "by_model": {},
  "analysis": {
-  "days": 31,
-  "scored": 15,
-  "correct": 6,
-  "accuracy": 0.4,
-  "baseline_accuracy": 0.4
+  "days": 32,
+  "scored": 16,
+  "correct": 7,
+  "accuracy": 0.4375,
+  "baseline_accuracy": 0.375
  },
  "recent": [],
  "scenarios": {
@@ -1391,6 +1391,17 @@
  },
  "briefs": [
   {
+   "seq": 6305,
+   "asset": "XAU",
+   "date": "2026-12-23",
+   "bias": "SIDEWAYS",
+   "price": 3605.74,
+   "recorded_at": "2026-12-23T00:04:32Z",
+   "outcome": "PENDING",
+   "close": null,
+   "baseline_up_correct": null
+  },
+  {
    "seq": 6293,
    "asset": "DOGE",
    "date": "2026-12-23",
@@ -1518,9 +1529,9 @@
    "bias": "DOWN",
    "price": 3624.01,
    "recorded_at": "2026-12-22T00:04:57Z",
-   "outcome": "PENDING",
-   "close": null,
-   "baseline_up_correct": null
+   "outcome": "CORRECT",
+   "close": 3596.247,
+   "baseline_up_correct": false
   },
   {
    "seq": 5880,
@@ -3788,8 +3799,8 @@
   "XAU": {
    "4h": {
     "recorded": 153,
-    "settled": 151,
-    "inside": 117,
+    "settled": 152,
+    "inside": 118,
     "last": {
      "issued_at": "2026-12-23T00:00:00Z",
      "low": 3589.306288000741,
@@ -4131,9 +4142,9 @@
    "high": 3614.1533008353526,
    "price_at_issue": 3595.84867,
    "bars": 4,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 3606.607,
+   "target_bar": "2026-12-22T23:00:00Z"
   },
   {
    "seq": 6227,
@@ -16707,7 +16718,7 @@
     }
    }
   },
-  "recorded": 199
+  "recorded": 200
  },
  "assets": {
   "XAU": {
@@ -16732,11 +16743,11 @@
    "by_horizon": {},
    "by_model": {},
    "analysis": {
-    "days": 31,
-    "scored": 15,
-    "correct": 6,
-    "accuracy": 0.4,
-    "baseline_accuracy": 0.4
+    "days": 32,
+    "scored": 16,
+    "correct": 7,
+    "accuracy": 0.4375,
+    "baseline_accuracy": 0.375
    },
    "recent": []
   },
