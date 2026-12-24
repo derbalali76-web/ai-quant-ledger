@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated_at": "2026-12-24T22:51:53Z",
- "chain_head": "fdb0d7e0c94776fe34d63e397916b12771c146bc61517b48b1b0b1b316756285",
- "lines": 6660,
+ "updated_at": "2026-12-24T23:05:27Z",
+ "chain_head": "8bfc91d68c56fe5f30f055308154c3a4f2450568ca3dee2961ca7ef805f42cdd",
+ "lines": 6661,
  "tracking_since": "2026-11-16T02:48:38Z",
  "days_tracked": 38,
  "recommendations": {
@@ -3887,13 +3887,13 @@
    },
    "24h": {
     "recorded": 28,
-    "settled": 27,
-    "inside": 21,
+    "settled": 28,
+    "inside": 22,
     "last": {
      "issued_at": "2026-12-24T00:00:00Z",
      "low": 3549.8710300151783,
      "high": 3681.423259479674,
-     "outcome": "PENDING"
+     "outcome": "INSIDE"
     }
    },
    "1w": {
@@ -4505,9 +4505,9 @@
    "high": 3681.423259479674,
    "price_at_issue": 3616.82395,
    "bars": 23,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 3636.883,
+   "target_bar": "2026-12-24T22:00:00Z"
   },
   {
    "seq": 6479,
@@ -17136,10 +17136,10 @@
  },
  "outcome3": {
   "recorded": 113,
-  "settled": 105,
-  "with_likely": 70,
-  "likely_correct": 42,
-  "expected_correct": 46.5,
+  "settled": 106,
+  "with_likely": 71,
+  "likely_correct": 43,
+  "expected_correct": 47.15,
   "recent": [
    {
     "asset": "ETH",
@@ -17183,7 +17183,7 @@
      0.35,
      0.001
     ],
-    "outcome": null
+    "outcome": "DOWN"
    },
    {
     "asset": "BTC",
