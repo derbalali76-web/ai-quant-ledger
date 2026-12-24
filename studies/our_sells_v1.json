@@ -22,8 +22,8 @@
   "stopped": 50,
   "win_rate": 0.84,
   "realized_pct": 39.54,
-  "open_now_pct": -2.199,
-  "net_pct": 37.341
+  "open_now_pct": -2.66,
+  "net_pct": 36.881
  },
  "by_asset": {
   "XAU": {
@@ -53,8 +53,8 @@
    "stopped": 11,
    "win_rate": 0.81,
    "realized_pct": 10.767,
-   "open_now_pct": -1.622,
-   "net_pct": 9.145
+   "open_now_pct": -1.872,
+   "net_pct": 8.895
   },
   "SOL": {
    "n": 57,
@@ -63,8 +63,8 @@
    "stopped": 9,
    "win_rate": 0.825,
    "realized_pct": 9.676,
-   "open_now_pct": -0.577,
-   "net_pct": 9.098
+   "open_now_pct": -0.787,
+   "net_pct": 8.888
   },
   "XRP": {
    "n": 46,
@@ -3943,8 +3943,8 @@
    "opened": "2026-12-24T07:00:00Z",
    "strength": "STRONG",
    "target": 1545.07133,
-   "now": 1578.29,
-   "now_pct": -1.6218,
+   "now": 1582.32,
+   "now_pct": -1.8723,
    "days": 0.4,
    "peak": null,
    "sell_if": null
@@ -3956,8 +3956,8 @@
    "opened": "2026-12-24T14:00:00Z",
    "strength": "STRONG",
    "target": 60.76246,
-   "now": 61.38,
-   "now_pct": -0.5774,
+   "now": 61.51,
+   "now_pct": -0.7875,
    "days": 0.1,
    "peak": null,
    "sell_if": null
@@ -3966,31 +3966,31 @@
  "stops": [
   {
    "asset": "DOGE",
+   "closed": "2026-12-24T15:00:00Z",
+   "entry": 0.04871,
+   "exit": 0.051146,
    "id": 322,
    "idea": 8824,
-   "entry": 0.04871,
+   "kind": "SELL_NOW",
    "opened": "2026-12-23T16:02:51Z",
-   "exit": 0.051146,
-   "closed": "2026-12-24T15:00:00Z",
-   "why": "pct",
    "pnl_pct": -4.9712,
    "strength": "STRONG",
-   "kind": "SELL_NOW",
-   "version": "our-sells-1.3"
+   "version": "our-sells-1.3",
+   "why": "pct"
   },
   {
    "asset": "XRP",
+   "closed": "2026-12-24T15:00:00Z",
+   "entry": 0.7821,
+   "exit": 0.821205,
    "id": 323,
    "idea": 9142,
-   "entry": 0.7821,
+   "kind": "HOLD",
    "opened": "2026-12-24T04:00:00Z",
-   "exit": 0.821205,
-   "closed": "2026-12-24T15:00:00Z",
-   "why": "pct",
    "pnl_pct": -4.9712,
    "strength": "STRONG",
-   "kind": "HOLD",
-   "version": "our-sells-1.3"
+   "version": "our-sells-1.3",
+   "why": "pct"
   },
   {
    "asset": "XRP",
@@ -4665,5 +4665,5 @@
    "why": "time"
   }
  ],
- "built_at": "2026-12-24T16:06:56Z"
+ "built_at": "2026-12-24T17:06:07Z"
 }
