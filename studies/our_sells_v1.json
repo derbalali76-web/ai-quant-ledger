@@ -17,13 +17,13 @@
  "since": "2026-12-11T16:46:53Z",
  "total": {
   "n": 326,
-  "wins": 274,
-  "open": 2,
+  "wins": 276,
+  "open": 0,
   "stopped": 50,
-  "win_rate": 0.84,
-  "realized_pct": 39.54,
-  "open_now_pct": -1.509,
-  "net_pct": 38.032
+  "win_rate": 0.847,
+  "realized_pct": 41.588,
+  "open_now_pct": 0,
+  "net_pct": 41.588
  },
  "by_asset": {
   "XAU": {
@@ -48,23 +48,23 @@
   },
   "ETH": {
    "n": 63,
-   "wins": 51,
-   "open": 1,
+   "wins": 52,
+   "open": 0,
    "stopped": 11,
-   "win_rate": 0.81,
-   "realized_pct": 10.767,
-   "open_now_pct": -1.289,
-   "net_pct": 9.478
+   "win_rate": 0.825,
+   "realized_pct": 11.307,
+   "open_now_pct": 0,
+   "net_pct": 11.307
   },
   "SOL": {
    "n": 57,
-   "wins": 47,
-   "open": 1,
+   "wins": 48,
+   "open": 0,
    "stopped": 9,
-   "win_rate": 0.825,
-   "realized_pct": 9.676,
-   "open_now_pct": -0.22,
-   "net_pct": 9.456
+   "win_rate": 0.842,
+   "realized_pct": 11.183,
+   "open_now_pct": 0,
+   "net_pct": 11.183
   },
   "XRP": {
    "n": 46,
@@ -98,6 +98,34 @@
   }
  },
  "wins": [
+  {
+   "asset": "SOL",
+   "id": 326,
+   "idea": 9454,
+   "entry": 61.16,
+   "opened": "2026-12-24T14:00:00Z",
+   "exit": 60.11952,
+   "closed": "2026-12-24T18:00:00Z",
+   "pnl_pct": 1.5071,
+   "waited": true,
+   "strength": "STRONG",
+   "kind": "HOLD",
+   "version": "our-sells-1.3"
+  },
+  {
+   "asset": "ETH",
+   "id": 324,
+   "idea": 9236,
+   "entry": 1555.18,
+   "opened": "2026-12-24T07:00:00Z",
+   "exit": 1544.3528,
+   "closed": "2026-12-24T18:00:00Z",
+   "pnl_pct": 0.5401,
+   "waited": true,
+   "strength": "STRONG",
+   "kind": "HOLD",
+   "version": "our-sells-1.3"
+  },
   {
    "asset": "BTC",
    "closed": "2026-12-24T14:00:00Z",
@@ -3935,34 +3963,7 @@
    "waited": false
   }
  ],
- "open": [
-  {
-   "asset": "ETH",
-   "id": 324,
-   "entry": 1555.18,
-   "opened": "2026-12-24T07:00:00Z",
-   "strength": "STRONG",
-   "target": 1545.07133,
-   "now": 1572.97,
-   "now_pct": -1.289,
-   "days": 0.5,
-   "peak": null,
-   "sell_if": null
-  },
-  {
-   "asset": "SOL",
-   "id": 326,
-   "entry": 61.16,
-   "opened": "2026-12-24T14:00:00Z",
-   "strength": "STRONG",
-   "target": 60.76246,
-   "now": 61.16,
-   "now_pct": -0.2198,
-   "days": 0.2,
-   "peak": null,
-   "sell_if": null
-  }
- ],
+ "open": [],
  "stops": [
   {
    "asset": "DOGE",
@@ -4665,5 +4666,5 @@
    "why": "time"
   }
  ],
- "built_at": "2026-12-24T18:52:28Z"
+ "built_at": "2026-12-24T19:03:11Z"
 }
