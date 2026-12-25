@@ -1,7 +1,7 @@
 {
  "version": "lean-targets-0.1",
  "statements": 247,
- "settled": 141,
+ "settled": 142,
  "by_horizon_direction": {
   "HOURS|DOWN": {
    "n": 50,
@@ -14,8 +14,14 @@
    "opposite_first": 0.3
   },
   "HOURS|UP": {
-   "n": 29,
-   "verdict": "INSUFFICIENT"
+   "n": 30,
+   "verdict": "DESCRIBED",
+   "reached_24h": 0.8,
+   "reached_72h": 1.0,
+   "reached_7d": 1.0,
+   "reached_30d": 1.0,
+   "median_hours_to_target": 3.0,
+   "opposite_first": 0.367
   },
   "MONTH|DOWN": {
    "n": 25,
@@ -82,7 +88,7 @@
    "verdict": "INSUFFICIENT"
   },
   "SOL|HOURS|UP": {
-   "n": 5,
+   "n": 6,
    "verdict": "INSUFFICIENT"
   },
   "SOL|MONTH|DOWN": {
@@ -95,8 +101,8 @@
   }
  },
  "last_run": {
-  "at": "2026-12-25T10:36:18Z",
+  "at": "2026-12-25T11:02:58Z",
   "added": 0,
-  "settled": 0
+  "settled": 1
  }
 }
