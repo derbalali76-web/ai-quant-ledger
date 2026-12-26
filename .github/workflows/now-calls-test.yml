@@ -1,0 +1,22 @@
+# now-calls-0.1 (research/now_calls/PREREG.md): runs the registered test once, on 2027-02-07, and publishes the result
+name: now-calls-test
+on:
+  schedule: [{ cron: "23 9 7 2 *" }]
+  workflow_dispatch: {}
+permissions: { contents: write }
+concurrency: { group: ledger, cancel-in-progress: false }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          [ "$(date -u +%Y%m%d)" -ge 20270207 ] || { echo "not before 2027-02-07"; exit 0; }
+          [ -e research/now_calls/RESULT.txt ] && { echo "already run once"; exit 0; }
+          python3 research/now_calls/test.py . | tee /tmp/result.txt
+          { date -u +"run %Y-%m-%dT%H:%M:%SZ"; cat /tmp/result.txt; } > research/now_calls/RESULT.txt
+          git config user.name "ai-quant-ledger"; git config user.email "actions@users.noreply.github.com"
+          git add research/now_calls/RESULT.txt; git commit -qm "now-calls-0.1: the registered test, result"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 10; done
+        shell: bash -eo pipefail {0}
