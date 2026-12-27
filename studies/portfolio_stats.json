@@ -4252,9 +4252,9 @@
       "entry": 1579.77,
       "target": 1589.97,
       "stop": 1557.59,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 1589.97,
+      "exit_at": "2026-12-27T07:00:00Z",
       "taken": false
      },
      {
@@ -4264,9 +4264,9 @@
       "entry": 1580.8,
       "target": 1589.97,
       "stop": 1558.46,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 1589.97,
+      "exit_at": "2026-12-27T07:00:00Z",
       "taken": false
      },
      {
@@ -4288,9 +4288,9 @@
       "entry": 1581.11,
       "target": 1594.13,
       "stop": 1561.65,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 1594.13,
+      "exit_at": "2026-12-27T07:00:00Z",
       "taken": false
      },
      {
@@ -4300,9 +4300,9 @@
       "entry": 1583.1,
       "target": 1589.97,
       "stop": 1561.65,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 1589.97,
+      "exit_at": "2026-12-27T07:00:00Z",
       "taken": false
      },
      {
@@ -6647,10 +6647,10 @@
      }
     ],
     "n": 306,
-    "target": 192,
+    "target": 196,
     "stop": 110,
-    "open": 4,
-    "rate": 0.636
+    "open": 0,
+    "rate": 0.641
    }
   },
   "SOL": {
@@ -9152,9 +9152,9 @@
       "entry": 0.8017,
       "target": 0.806911,
       "stop": 0.793655,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 0.806911,
+      "exit_at": "2026-12-27T07:00:00Z",
       "taken": false
      },
      {
@@ -11487,10 +11487,10 @@
      }
     ],
     "n": 316,
-    "target": 184,
+    "target": 185,
     "stop": 123,
-    "open": 9,
-    "rate": 0.599
+    "open": 8,
+    "rate": 0.601
    }
   },
   "BNB": {
@@ -11506,15 +11506,27 @@
    "opps": {
     "list": [
      {
+      "at": "2026-12-27T07:00:00Z",
+      "side": "BUY",
+      "asset": "BNB",
+      "entry": 469.9,
+      "target": 471.9,
+      "stop": 463.6,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false
+     },
+     {
       "at": "2026-12-27T04:00:00Z",
       "side": "BUY",
       "asset": "BNB",
       "entry": 467.5,
       "target": 470.2,
       "stop": 460.0,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 470.2,
+      "exit_at": "2026-12-27T07:00:00Z",
       "taken": false
      },
      {
@@ -11524,9 +11536,9 @@
       "entry": 466.9,
       "target": 470.2,
       "stop": 460.0,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 470.2,
+      "exit_at": "2026-12-27T07:00:00Z",
       "taken": false
      },
      {
@@ -11560,9 +11572,9 @@
       "entry": 465.8,
       "target": 470.2,
       "stop": 460.0,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 470.2,
+      "exit_at": "2026-12-27T07:00:00Z",
       "taken": false
      },
      {
@@ -11572,9 +11584,9 @@
       "entry": 466.5,
       "target": 470.2,
       "stop": 460.0,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 470.2,
+      "exit_at": "2026-12-27T07:00:00Z",
       "taken": false
      },
      {
@@ -11584,9 +11596,9 @@
       "entry": 466.3,
       "target": 470.2,
       "stop": 460.0,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 470.2,
+      "exit_at": "2026-12-27T07:00:00Z",
       "taken": false
      },
      {
@@ -11596,9 +11608,9 @@
       "entry": 466.1,
       "target": 470.2,
       "stop": 460.0,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 470.2,
+      "exit_at": "2026-12-27T07:00:00Z",
       "taken": false
      },
      {
@@ -13892,25 +13904,13 @@
       "exit": 435.98,
       "exit_at": "2026-12-15T18:00:00Z",
       "taken": false
-     },
-     {
-      "at": "2026-12-15T15:00:00Z",
-      "side": "BUY",
-      "asset": "BNB",
-      "entry": 429.57,
-      "target": 432.362205,
-      "stop": 427.4785,
-      "why": "TARGET",
-      "exit": 432.362205,
-      "exit_at": "2026-12-15T16:00:00Z",
-      "taken": false
      }
     ],
-    "n": 299,
-    "target": 180,
+    "n": 300,
+    "target": 186,
     "stop": 113,
-    "open": 6,
-    "rate": 0.614
+    "open": 1,
+    "rate": 0.622
    }
   },
   "DOGE": {
@@ -13932,9 +13932,9 @@
       "entry": 0.04844,
       "target": 0.04887,
       "stop": 0.0479,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 0.04887,
+      "exit_at": "2026-12-27T07:00:00Z",
       "taken": false
      },
      {
@@ -13968,9 +13968,9 @@
       "entry": 0.04859,
       "target": 0.048906,
       "stop": 0.048228,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 0.048906,
+      "exit_at": "2026-12-27T07:00:00Z",
       "taken": false
      },
      {
@@ -13980,9 +13980,9 @@
       "entry": 0.04859,
       "target": 0.048906,
       "stop": 0.048129,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 0.048906,
+      "exit_at": "2026-12-27T07:00:00Z",
       "taken": false
      },
      {
@@ -16327,10 +16327,10 @@
      }
     ],
     "n": 292,
-    "target": 143,
+    "target": 146,
     "stop": 144,
-    "open": 5,
-    "rate": 0.498
+    "open": 2,
+    "rate": 0.503
    }
   }
  },
@@ -16428,5 +16428,5 @@
    "equity": 7000.0
   }
  ],
- "last_run": "2026-12-27T07:03:42Z"
+ "last_run": "2026-12-27T08:02:55Z"
 }
