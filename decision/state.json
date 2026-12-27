@@ -1,6 +1,6 @@
 {
  "schema": "decision-state-2",
- "updated_at": "2026-12-27T21:39:10Z",
+ "updated_at": "2026-12-27T22:02:35Z",
  "assets": {
   "XAU": {
    "asset": "XAU",
@@ -8,23 +8,52 @@
     "value": 3639.784,
     "at": "2026-12-25T22:00:00Z"
    },
-   "scenario": null,
-   "signal": null,
+   "scenario": {
+    "source": "advice-0.1.0",
+    "recorded_at": "2026-12-27T22:02:33Z",
+    "hours": {
+     "down": [
+      3502.85,
+      3426.73
+     ],
+     "likely": "NONE",
+     "up": [
+      3704.75,
+      3862.4
+     ]
+    },
+    "week": {
+     "down": [
+      3502.85,
+      3426.73
+     ],
+     "likely": "NONE",
+     "up": [
+      3704.75,
+      3862.4
+     ]
+    },
+    "stage": "FORECAST"
+   },
+   "signal": {
+    "id": "457f572710f0",
+    "kind": "NO_EDGE"
+   },
    "actions": {
     "holder": {
      "action": "HOLD",
-     "stage": "NONE",
+     "stage": "BLOCKED",
      "level": null,
      "rebuy_at": null,
-     "reason": "no_signal"
+     "reason": "stale_or_missing_price"
     },
     "cash": {
      "action": "WAIT",
-     "stage": "NONE",
+     "stage": "BLOCKED",
      "level": null,
-     "reason": "no_signal"
+     "reason": "stale_or_missing_price"
     },
-    "signal_id": null
+    "signal_id": "457f572710f0"
    },
    "view": {
     "holder": {
@@ -32,8 +61,7 @@
      "signal_id": null,
      "plan": null,
      "why": [
-      "blocked:stale_or_missing_price",
-      "blocked:stale_advice"
+      "blocked:stale_or_missing_price"
      ]
     },
     "cash": {
@@ -41,8 +69,7 @@
      "signal_id": null,
      "plan": null,
      "why": [
-      "blocked:stale_or_missing_price",
-      "blocked:stale_advice"
+      "blocked:stale_or_missing_price"
      ]
     }
    },
@@ -51,17 +78,16 @@
    "gates": {
     "ok": false,
     "reasons": [
-     "stale_or_missing_price",
-     "stale_advice"
+     "stale_or_missing_price"
     ]
    },
-   "signature": "fec609f2ecaaa6f6"
+   "signature": "b49537e51db2b3c6"
   },
   "BTC": {
    "asset": "BTC",
    "price": {
-    "value": 49767.18,
-    "at": "2026-12-27T21:00:00Z"
+    "value": 49658.09,
+    "at": "2026-12-27T22:00:00Z"
    },
    "scenario": {
     "source": "advice-0.1.0",
@@ -154,8 +180,8 @@
   "ETH": {
    "asset": "ETH",
    "price": {
-    "value": 1590.16,
-    "at": "2026-12-27T21:00:00Z"
+    "value": 1585.65,
+    "at": "2026-12-27T22:00:00Z"
    },
    "scenario": {
     "source": "advice-0.1.0",
@@ -244,8 +270,8 @@
   "SOL": {
    "asset": "SOL",
    "price": {
-    "value": 60.44,
-    "at": "2026-12-27T21:00:00Z"
+    "value": 60.28,
+    "at": "2026-12-27T22:00:00Z"
    },
    "scenario": {
     "source": "advice-0.1.0",
@@ -325,8 +351,8 @@
   "PAXG": {
    "asset": "PAXG",
    "price": {
-    "value": 3622.53,
-    "at": "2026-12-27T21:00:00Z"
+    "value": 3619.93,
+    "at": "2026-12-27T22:00:00Z"
    },
    "scenario": null,
    "signal": null,
