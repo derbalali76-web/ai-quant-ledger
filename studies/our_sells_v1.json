@@ -16,14 +16,14 @@
  },
  "since": "2026-12-11T16:46:53Z",
  "total": {
-  "n": 403,
-  "wins": 349,
+  "n": 404,
+  "wins": 350,
   "open": 3,
   "stopped": 51,
   "win_rate": 0.866,
-  "realized_pct": 85.761,
-  "open_now_pct": -0.171,
-  "net_pct": 85.591
+  "realized_pct": 86.255,
+  "open_now_pct": -0.562,
+  "net_pct": 85.693
  },
  "by_asset": {
   "XAU": {
@@ -43,18 +43,18 @@
    "stopped": 4,
    "win_rate": 0.917,
    "realized_pct": 34.026,
-   "open_now_pct": 0.202,
-   "net_pct": 34.228
+   "open_now_pct": 0.058,
+   "net_pct": 34.084
   },
   "ETH": {
-   "n": 76,
-   "wins": 64,
+   "n": 77,
+   "wins": 65,
    "open": 0,
    "stopped": 12,
-   "win_rate": 0.842,
-   "realized_pct": 17.881,
+   "win_rate": 0.844,
+   "realized_pct": 18.374,
    "open_now_pct": 0,
-   "net_pct": 17.881
+   "net_pct": 18.374
   },
   "SOL": {
    "n": 70,
@@ -73,8 +73,8 @@
    "stopped": 9,
    "win_rate": 0.828,
    "realized_pct": -8.981,
-   "open_now_pct": -0.194,
-   "net_pct": -9.175
+   "open_now_pct": -0.233,
+   "net_pct": -9.213
   },
   "BNB": {
    "n": 46,
@@ -93,19 +93,19 @@
    "stopped": 9,
    "win_rate": 0.844,
    "realized_pct": 7.645,
-   "open_now_pct": -0.178,
-   "net_pct": 7.467
+   "open_now_pct": -0.387,
+   "net_pct": 7.257
   }
  },
  "wins": [
   {
-   "asset": "BNB",
-   "id": 400,
-   "idea": 11630,
-   "entry": 462.0,
-   "opened": "2026-12-28T02:03:23Z",
-   "exit": 458.997,
-   "closed": "2026-12-28T04:00:00Z",
+   "asset": "ETH",
+   "id": 404,
+   "idea": 11700,
+   "entry": 1564.82,
+   "opened": "2026-12-28T04:03:07Z",
+   "exit": 1554.64867,
+   "closed": "2026-12-28T05:00:00Z",
    "pnl_pct": 0.4933,
    "waited": false,
    "strength": "STRONG",
@@ -113,18 +113,32 @@
    "version": "our-sells-1.3"
   },
   {
+   "asset": "BNB",
+   "closed": "2026-12-28T04:00:00Z",
+   "entry": 462.0,
+   "exit": 458.997,
+   "id": 400,
+   "idea": 11630,
+   "kind": "SELL_NOW",
+   "opened": "2026-12-28T02:03:23Z",
+   "pnl_pct": 0.4933,
+   "strength": "STRONG",
+   "version": "our-sells-1.3",
+   "waited": false
+  },
+  {
    "asset": "ETH",
+   "closed": "2026-12-28T04:00:00Z",
+   "entry": 1565.34,
+   "exit": 1555.16529,
    "id": 399,
    "idea": 11624,
-   "entry": 1565.34,
-   "opened": "2026-12-28T02:03:23Z",
-   "exit": 1555.16529,
-   "closed": "2026-12-28T04:00:00Z",
-   "pnl_pct": 0.4933,
-   "waited": false,
-   "strength": "STRONG",
    "kind": "SELL_NOW",
-   "version": "our-sells-1.3"
+   "opened": "2026-12-28T02:03:23Z",
+   "pnl_pct": 0.4933,
+   "strength": "STRONG",
+   "version": "our-sells-1.3",
+   "waited": false
   },
   {
    "asset": "SOL",
@@ -4993,8 +5007,8 @@
    "opened": "2026-12-28T03:03:10Z",
    "strength": "STRONG",
    "target": 48204.252405,
-   "now": 48344.67,
-   "now_pct": 0.2015,
+   "now": 48414.09,
+   "now_pct": 0.0578,
    "days": 0.1,
    "peak": null,
    "sell_if": null
@@ -5006,8 +5020,8 @@
    "opened": "2026-12-28T03:03:10Z",
    "strength": "STRONG",
    "target": 0.77493,
-   "now": 0.7798,
-   "now_pct": -0.1942,
+   "now": 0.7801,
+   "now_pct": -0.2325,
    "days": 0.1,
    "peak": null,
    "sell_if": null
@@ -5019,8 +5033,8 @@
    "opened": "2026-12-28T03:03:10Z",
    "strength": "STRONG",
    "target": 0.047251,
-   "now": 0.04754,
-   "now_pct": -0.1778,
+   "now": 0.04764,
+   "now_pct": -0.3873,
    "days": 0.1,
    "peak": null,
    "sell_if": null
@@ -5742,5 +5756,5 @@
    "why": "time"
   }
  ],
- "built_at": "2026-12-28T05:05:09Z"
+ "built_at": "2026-12-28T06:02:50Z"
 }
