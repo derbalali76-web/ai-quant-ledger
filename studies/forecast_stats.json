@@ -1,26 +1,26 @@
 {
  "version": "forecast-0.1",
- "forecasts": 12762,
- "settled": 12484,
+ "forecasts": 12783,
+ "settled": 12504,
  "horizons": {
   "1h": {
    "all": {
-    "n": 4244,
-    "brier_learner": 0.25113,
-    "brier_baseline": 0.25141,
-    "skill": 0.0011,
-    "accuracy": 0.5052,
-    "rose_share": 0.5012
+    "n": 4251,
+    "brier_learner": 0.25118,
+    "brier_baseline": 0.25139,
+    "skill": 0.0008,
+    "accuracy": 0.5051,
+    "rose_share": 0.5004
    },
    "non_overlapping": {
-    "n": 4244,
-    "brier_learner": 0.25113,
-    "brier_baseline": 0.25141,
-    "skill": 0.0011,
-    "accuracy": 0.5052,
-    "rose_share": 0.5012
+    "n": 4251,
+    "brier_learner": 0.25118,
+    "brier_baseline": 0.25139,
+    "skill": 0.0008,
+    "accuracy": 0.5051,
+    "rose_share": 0.5004
    },
-   "t_stat": 0.44,
+   "t_stat": 0.34,
    "verdict": "NOT_USEFUL",
    "calibration": [
     {
@@ -38,89 +38,89 @@
     {
      "p_from": 0.47,
      "p_to": 0.53,
-     "n": 2820,
-     "rose": 0.505
+     "n": 2824,
+     "rose": 0.504
     },
     {
      "p_from": 0.53,
      "p_to": 0.6,
-     "n": 450,
-     "rose": 0.5
+     "n": 452,
+     "rose": 0.498
     },
     {
      "p_from": 0.6,
      "p_to": 1.0,
-     "n": 14,
-     "rose": 0.786
+     "n": 15,
+     "rose": 0.733
     }
    ],
    "by_asset": {
     "XAU": {
-     "n": 380,
-     "brier_learner": 0.25152,
-     "brier_baseline": 0.2497,
-     "skill": -0.0073,
-     "accuracy": 0.5184,
-     "rose_share": 0.4711
+     "n": 381,
+     "brier_learner": 0.25148,
+     "brier_baseline": 0.24962,
+     "skill": -0.0075,
+     "accuracy": 0.5197,
+     "rose_share": 0.4698
     },
     "BTC": {
-     "n": 719,
-     "brier_learner": 0.25148,
-     "brier_baseline": 0.25195,
-     "skill": 0.0019,
-     "accuracy": 0.516,
-     "rose_share": 0.4993
+     "n": 720,
+     "brier_learner": 0.25146,
+     "brier_baseline": 0.25192,
+     "skill": 0.0018,
+     "accuracy": 0.5167,
+     "rose_share": 0.4986
     },
     "ETH": {
-     "n": 719,
-     "brier_learner": 0.2512,
-     "brier_baseline": 0.25132,
-     "skill": 0.0005,
-     "accuracy": 0.5146,
-     "rose_share": 0.5021
+     "n": 720,
+     "brier_learner": 0.25136,
+     "brier_baseline": 0.2513,
+     "skill": -0.0002,
+     "accuracy": 0.5139,
+     "rose_share": 0.5014
     },
     "SOL": {
-     "n": 719,
-     "brier_learner": 0.25196,
-     "brier_baseline": 0.25072,
+     "n": 720,
+     "brier_learner": 0.25194,
+     "brier_baseline": 0.25069,
      "skill": -0.005,
-     "accuracy": 0.4798,
-     "rose_share": 0.4951
+     "accuracy": 0.4806,
+     "rose_share": 0.4944
     },
     "XRP": {
-     "n": 569,
-     "brier_learner": 0.25003,
-     "brier_baseline": 0.25213,
-     "skill": 0.0083,
-     "accuracy": 0.5009,
-     "rose_share": 0.4868
+     "n": 570,
+     "brier_learner": 0.25011,
+     "brier_baseline": 0.25211,
+     "skill": 0.0079,
+     "accuracy": 0.5,
+     "rose_share": 0.486
     },
     "BNB": {
-     "n": 569,
-     "brier_learner": 0.25103,
-     "brier_baseline": 0.25124,
-     "skill": 0.0009,
-     "accuracy": 0.4868,
-     "rose_share": 0.5325
+     "n": 570,
+     "brier_learner": 0.25114,
+     "brier_baseline": 0.2513,
+     "skill": 0.0006,
+     "accuracy": 0.486,
+     "rose_share": 0.5316
     },
     "DOGE": {
-     "n": 569,
-     "brier_learner": 0.25052,
-     "brier_baseline": 0.25228,
-     "skill": 0.007,
-     "accuracy": 0.5255,
-     "rose_share": 0.5132
+     "n": 570,
+     "brier_learner": 0.25056,
+     "brier_baseline": 0.2523,
+     "skill": 0.0069,
+     "accuracy": 0.5246,
+     "rose_share": 0.5123
     }
    }
   },
   "4h": {
    "all": {
-    "n": 4215,
-    "brier_learner": 0.25423,
-    "brier_baseline": 0.25473,
-    "skill": 0.002,
-    "accuracy": 0.4975,
-    "rose_share": 0.5006
+    "n": 4222,
+    "brier_learner": 0.25424,
+    "brier_baseline": 0.2547,
+    "skill": 0.0018,
+    "accuracy": 0.4974,
+    "rose_share": 0.4998
    },
    "non_overlapping": {
     "n": 1070,
@@ -148,14 +148,14 @@
     {
      "p_from": 0.47,
      "p_to": 0.53,
-     "n": 2058,
-     "rose": 0.501
+     "n": 2063,
+     "rose": 0.5
     },
     {
      "p_from": 0.53,
      "p_to": 0.6,
-     "n": 547,
-     "rose": 0.439
+     "n": 549,
+     "rose": 0.437
     },
     {
      "p_from": 0.6,
@@ -166,71 +166,71 @@
    ],
    "by_asset": {
     "XAU": {
-     "n": 369,
-     "brier_learner": 0.24971,
-     "brier_baseline": 0.25117,
-     "skill": 0.0058,
-     "accuracy": 0.5474,
-     "rose_share": 0.4526
+     "n": 370,
+     "brier_learner": 0.2497,
+     "brier_baseline": 0.25098,
+     "skill": 0.0051,
+     "accuracy": 0.5486,
+     "rose_share": 0.4514
     },
     "BTC": {
-     "n": 716,
-     "brier_learner": 0.25669,
-     "brier_baseline": 0.25357,
-     "skill": -0.0123,
-     "accuracy": 0.4916,
-     "rose_share": 0.4832
+     "n": 717,
+     "brier_learner": 0.25665,
+     "brier_baseline": 0.25351,
+     "skill": -0.0124,
+     "accuracy": 0.4923,
+     "rose_share": 0.4826
     },
     "ETH": {
-     "n": 716,
-     "brier_learner": 0.25438,
-     "brier_baseline": 0.25284,
-     "skill": -0.0061,
-     "accuracy": 0.4958,
-     "rose_share": 0.5223
+     "n": 717,
+     "brier_learner": 0.25444,
+     "brier_baseline": 0.25283,
+     "skill": -0.0063,
+     "accuracy": 0.4951,
+     "rose_share": 0.5216
     },
     "SOL": {
-     "n": 716,
-     "brier_learner": 0.25472,
-     "brier_baseline": 0.25185,
-     "skill": -0.0114,
-     "accuracy": 0.5,
-     "rose_share": 0.4791
+     "n": 717,
+     "brier_learner": 0.25474,
+     "brier_baseline": 0.25179,
+     "skill": -0.0117,
+     "accuracy": 0.4993,
+     "rose_share": 0.4784
     },
     "XRP": {
-     "n": 566,
+     "n": 567,
      "brier_learner": 0.2543,
-     "brier_baseline": 0.25777,
+     "brier_baseline": 0.25778,
      "skill": 0.0135,
-     "accuracy": 0.4876,
-     "rose_share": 0.5071
+     "accuracy": 0.4868,
+     "rose_share": 0.5062
     },
     "BNB": {
-     "n": 566,
-     "brier_learner": 0.25408,
-     "brier_baseline": 0.25756,
-     "skill": 0.0135,
-     "accuracy": 0.4753,
-     "rose_share": 0.53
+     "n": 567,
+     "brier_learner": 0.25418,
+     "brier_baseline": 0.25761,
+     "skill": 0.0133,
+     "accuracy": 0.4744,
+     "rose_share": 0.5291
     },
     "DOGE": {
-     "n": 566,
-     "brier_learner": 0.25333,
-     "brier_baseline": 0.25867,
-     "skill": 0.0207,
-     "accuracy": 0.5035,
-     "rose_share": 0.5177
+     "n": 567,
+     "brier_learner": 0.2533,
+     "brier_baseline": 0.25869,
+     "skill": 0.0208,
+     "accuracy": 0.5044,
+     "rose_share": 0.5168
     }
    }
   },
   "24h": {
    "all": {
-    "n": 4025,
-    "brier_learner": 0.2591,
-    "brier_baseline": 0.27083,
+    "n": 4031,
+    "brier_learner": 0.25905,
+    "brier_baseline": 0.27076,
     "skill": 0.0433,
-    "accuracy": 0.4514,
-    "rose_share": 0.4837
+    "accuracy": 0.452,
+    "rose_share": 0.483
    },
    "non_overlapping": {
     "n": 171,
@@ -252,14 +252,14 @@
     {
      "p_from": 0.4,
      "p_to": 0.47,
-     "n": 1307,
-     "rose": 0.591
+     "n": 1310,
+     "rose": 0.589
     },
     {
      "p_from": 0.47,
      "p_to": 0.53,
-     "n": 1640,
-     "rose": 0.441
+     "n": 1643,
+     "rose": 0.44
     },
     {
      "p_from": 0.53,
@@ -284,58 +284,58 @@
      "rose_share": 0.505
     },
     "BTC": {
-     "n": 696,
-     "brier_learner": 0.26345,
-     "brier_baseline": 0.26075,
-     "skill": -0.0104,
-     "accuracy": 0.4871,
-     "rose_share": 0.4713
+     "n": 697,
+     "brier_learner": 0.26338,
+     "brier_baseline": 0.26064,
+     "skill": -0.0105,
+     "accuracy": 0.4878,
+     "rose_share": 0.4706
     },
     "ETH": {
-     "n": 696,
-     "brier_learner": 0.26238,
-     "brier_baseline": 0.26218,
-     "skill": -0.0008,
-     "accuracy": 0.454,
-     "rose_share": 0.5057
+     "n": 697,
+     "brier_learner": 0.26236,
+     "brier_baseline": 0.26211,
+     "skill": -0.001,
+     "accuracy": 0.4548,
+     "rose_share": 0.505
     },
     "SOL": {
-     "n": 696,
-     "brier_learner": 0.25199,
-     "brier_baseline": 0.25381,
+     "n": 697,
+     "brier_learner": 0.25194,
+     "brier_baseline": 0.25376,
      "skill": 0.0072,
-     "accuracy": 0.5172,
-     "rose_share": 0.4612
+     "accuracy": 0.5179,
+     "rose_share": 0.4605
     },
     "XRP": {
-     "n": 546,
-     "brier_learner": 0.26454,
-     "brier_baseline": 0.28516,
+     "n": 547,
+     "brier_learner": 0.26452,
+     "brier_baseline": 0.28513,
      "skill": 0.0723,
-     "accuracy": 0.381,
-     "rose_share": 0.5037
+     "accuracy": 0.3803,
+     "rose_share": 0.5027
     },
     "BNB": {
-     "n": 546,
-     "brier_learner": 0.25102,
-     "brier_baseline": 0.28515,
-     "skill": 0.1197,
-     "accuracy": 0.467,
-     "rose_share": 0.5
+     "n": 547,
+     "brier_learner": 0.25099,
+     "brier_baseline": 0.28508,
+     "skill": 0.1196,
+     "accuracy": 0.468,
+     "rose_share": 0.4991
     },
     "DOGE": {
-     "n": 546,
-     "brier_learner": 0.26438,
-     "brier_baseline": 0.28925,
-     "skill": 0.086,
-     "accuracy": 0.3425,
-     "rose_share": 0.4524
+     "n": 547,
+     "brier_learner": 0.2643,
+     "brier_baseline": 0.28913,
+     "skill": 0.0859,
+     "accuracy": 0.3437,
+     "rose_share": 0.4516
     }
    }
   }
  },
  "last_run": {
-  "at": "2026-12-28T10:02:51Z",
+  "at": "2026-12-28T11:03:21Z",
   "added": 21,
   "settled": 20
  }
