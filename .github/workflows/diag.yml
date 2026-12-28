@@ -10,6 +10,6 @@ jobs:
         with: { python-version: "3.11" }
       - env: { TWELVEDATA_API_KEY: "${{ secrets.TWELVEDATA_API_KEY }}" }
         run: |
-          git clone -q --depth 1 https://github.com/derbalali76-web/gold-ai-quant /tmp/gq
+          git clone -q --depth 1 -b fw-spike https://github.com/derbalali76-web/gold-ai-quant /tmp/gq
           pip install -q -r /tmp/gq/backend/requirements.txt
           python3 diag.py

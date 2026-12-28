@@ -54,7 +54,7 @@ _c=E.FW.check_market
 def chk2(q,bars,*a):
     if not _done[0]:
         _done[0]=1
-        study(bars["M15"])
+        pass
     return _c(q,bars,*a)
 E.FW.check_market=chk2
 c=TestClient(create_app()); t=time.time()
