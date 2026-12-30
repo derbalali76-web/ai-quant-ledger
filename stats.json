@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated_at": "2026-12-29T23:03:15Z",
- "chain_head": "801bea12455c145b6b2423e0cd52ecc13b47cd40c3c5a9ad2f9cd35c0f91c01b",
- "lines": 7704,
+ "updated_at": "2026-12-30T00:05:26Z",
+ "chain_head": "7b94f971df3e86c60866d787e3ff2751574cd4dc4031f671b504ffb7fc70b1a7",
+ "lines": 7776,
  "tracking_since": "2026-11-16T02:48:38Z",
  "days_tracked": 43,
  "recommendations": {
@@ -24,7 +24,7 @@
  "by_horizon": {},
  "by_model": {},
  "analysis": {
-  "days": 36,
+  "days": 37,
   "scored": 16,
   "correct": 7,
   "accuracy": 0.4375,
@@ -1391,15 +1391,81 @@
  },
  "briefs": [
   {
+   "seq": 7772,
+   "asset": "BNB",
+   "date": "2026-12-30",
+   "bias": "DOWN",
+   "price": 457.0,
+   "recorded_at": "2026-12-30T00:05:26Z",
+   "outcome": "PENDING",
+   "close": null,
+   "baseline_up_correct": null
+  },
+  {
+   "seq": 7767,
+   "asset": "XRP",
+   "date": "2026-12-30",
+   "bias": "DOWN",
+   "price": 0.7503,
+   "recorded_at": "2026-12-30T00:05:26Z",
+   "outcome": "PENDING",
+   "close": null,
+   "baseline_up_correct": null
+  },
+  {
+   "seq": 7762,
+   "asset": "SOL",
+   "date": "2026-12-30",
+   "bias": "SIDEWAYS",
+   "price": 59.35,
+   "recorded_at": "2026-12-30T00:05:26Z",
+   "outcome": "PENDING",
+   "close": null,
+   "baseline_up_correct": null
+  },
+  {
+   "seq": 7757,
+   "asset": "ETH",
+   "date": "2026-12-30",
+   "bias": "DOWN",
+   "price": 1537.75,
+   "recorded_at": "2026-12-30T00:05:26Z",
+   "outcome": "PENDING",
+   "close": null,
+   "baseline_up_correct": null
+  },
+  {
+   "seq": 7752,
+   "asset": "BTC",
+   "date": "2026-12-30",
+   "bias": "DOWN",
+   "price": 48074.98,
+   "recorded_at": "2026-12-30T00:05:26Z",
+   "outcome": "PENDING",
+   "close": null,
+   "baseline_up_correct": null
+  },
+  {
+   "seq": 7746,
+   "asset": "XAU",
+   "date": "2026-12-30",
+   "bias": "DOWN",
+   "price": 3541.67,
+   "recorded_at": "2026-12-30T00:05:26Z",
+   "outcome": "PENDING",
+   "close": null,
+   "baseline_up_correct": null
+  },
+  {
    "seq": 7562,
    "asset": "DOGE",
    "date": "2026-12-29",
    "bias": "SIDEWAYS",
    "price": 0.04752,
    "recorded_at": "2026-12-29T00:03:19Z",
-   "outcome": "PENDING",
-   "close": null,
-   "baseline_up_correct": null
+   "outcome": "NOT_SCORED",
+   "close": 0.04626,
+   "baseline_up_correct": false
   },
   {
    "seq": 7557,
@@ -1408,9 +1474,9 @@
    "bias": "SIDEWAYS",
    "price": 462.9,
    "recorded_at": "2026-12-29T00:03:19Z",
-   "outcome": "PENDING",
-   "close": null,
-   "baseline_up_correct": null
+   "outcome": "NOT_SCORED",
+   "close": 457.0,
+   "baseline_up_correct": false
   },
   {
    "seq": 7552,
@@ -1419,9 +1485,9 @@
    "bias": "SIDEWAYS",
    "price": 0.7732,
    "recorded_at": "2026-12-29T00:03:19Z",
-   "outcome": "PENDING",
-   "close": null,
-   "baseline_up_correct": null
+   "outcome": "NOT_SCORED",
+   "close": 0.7503,
+   "baseline_up_correct": false
   },
   {
    "seq": 7547,
@@ -1430,9 +1496,9 @@
    "bias": "UP",
    "price": 60.12,
    "recorded_at": "2026-12-29T00:03:19Z",
-   "outcome": "PENDING",
-   "close": null,
-   "baseline_up_correct": null
+   "outcome": "WRONG",
+   "close": 59.35,
+   "baseline_up_correct": false
   },
   {
    "seq": 7542,
@@ -1441,9 +1507,9 @@
    "bias": "UP",
    "price": 1574.69,
    "recorded_at": "2026-12-29T00:03:19Z",
-   "outcome": "PENDING",
-   "close": null,
-   "baseline_up_correct": null
+   "outcome": "WRONG",
+   "close": 1537.75,
+   "baseline_up_correct": false
   },
   {
    "seq": 7537,
@@ -1452,9 +1518,9 @@
    "bias": "SIDEWAYS",
    "price": 49024.35,
    "recorded_at": "2026-12-29T00:03:19Z",
-   "outcome": "PENDING",
-   "close": null,
-   "baseline_up_correct": null
+   "outcome": "NOT_SCORED",
+   "close": 48074.98,
+   "baseline_up_correct": false
   },
   {
    "seq": 7531,
@@ -1463,9 +1529,9 @@
    "bias": "SIDEWAYS",
    "price": 3605.14,
    "recorded_at": "2026-12-29T00:03:19Z",
-   "outcome": "PENDING",
-   "close": null,
-   "baseline_up_correct": null
+   "outcome": "NOT_SCORED",
+   "close": 3542.385,
+   "baseline_up_correct": false
   },
   {
    "seq": 7345,
@@ -4133,24 +4199,24 @@
  "ranges": {
   "BTC": {
    "4h": {
-    "recorded": 259,
-    "settled": 258,
-    "inside": 196,
+    "recorded": 260,
+    "settled": 259,
+    "inside": 197,
     "last": {
-     "issued_at": "2026-12-29T20:00:00Z",
-     "low": 47305.449844876355,
-     "high": 48364.00405441464,
+     "issued_at": "2026-12-30T00:00:00Z",
+     "low": 47640.26370958081,
+     "high": 48485.37169742922,
      "outcome": "PENDING"
     }
    },
    "24h": {
-    "recorded": 43,
-    "settled": 42,
-    "inside": 33,
+    "recorded": 44,
+    "settled": 43,
+    "inside": 34,
     "last": {
-     "issued_at": "2026-12-29T00:00:00Z",
-     "low": 47267.273355042766,
-     "high": 50596.853655558596,
+     "issued_at": "2026-12-30T00:00:00Z",
+     "low": 46680.66781334237,
+     "high": 49314.63548507751,
      "outcome": "PENDING"
     }
    },
@@ -4168,24 +4234,24 @@
   },
   "ETH": {
    "4h": {
-    "recorded": 259,
-    "settled": 258,
-    "inside": 202,
+    "recorded": 260,
+    "settled": 259,
+    "inside": 203,
     "last": {
-     "issued_at": "2026-12-29T20:00:00Z",
-     "low": 1511.7669052653039,
-     "high": 1548.9955685593761,
+     "issued_at": "2026-12-30T00:00:00Z",
+     "low": 1522.9662530516766,
+     "high": 1551.160645004376,
      "outcome": "PENDING"
     }
    },
    "24h": {
-    "recorded": 43,
-    "settled": 42,
-    "inside": 35,
+    "recorded": 44,
+    "settled": 43,
+    "inside": 36,
     "last": {
-     "issued_at": "2026-12-29T00:00:00Z",
-     "low": 1510.120995074012,
-     "high": 1629.619262816844,
+     "issued_at": "2026-12-30T00:00:00Z",
+     "low": 1489.0855184580175,
+     "high": 1578.7855837347172,
      "outcome": "PENDING"
     }
    },
@@ -4203,24 +4269,24 @@
   },
   "SOL": {
    "4h": {
-    "recorded": 259,
-    "settled": 258,
-    "inside": 200,
+    "recorded": 260,
+    "settled": 259,
+    "inside": 201,
     "last": {
-     "issued_at": "2026-12-29T20:00:00Z",
-     "low": 58.173632226295744,
-     "high": 59.687662765558024,
+     "issued_at": "2026-12-30T00:00:00Z",
+     "low": 58.73434199840516,
+     "high": 59.91806473157548,
      "outcome": "PENDING"
     }
    },
    "24h": {
-    "recorded": 43,
-    "settled": 42,
-    "inside": 36,
+    "recorded": 44,
+    "settled": 43,
+    "inside": 37,
     "last": {
-     "issued_at": "2026-12-29T00:00:00Z",
-     "low": 57.91335290544307,
-     "high": 62.144654137125784,
+     "issued_at": "2026-12-30T00:00:00Z",
+     "low": 57.52451837140613,
+     "high": 61.01524145668857,
      "outcome": "PENDING"
     }
    },
@@ -4238,25 +4304,25 @@
   },
   "XAU": {
    "4h": {
-    "recorded": 182,
-    "settled": 181,
-    "inside": 144,
+    "recorded": 183,
+    "settled": 182,
+    "inside": 145,
     "last": {
-     "issued_at": "2026-12-29T20:00:00Z",
-     "low": 3525.499689115862,
-     "high": 3557.661834591431,
+     "issued_at": "2026-12-30T00:00:00Z",
+     "low": 3528.3036653939016,
+     "high": 3553.2818026836603,
      "outcome": "PENDING"
     }
    },
    "24h": {
-    "recorded": 31,
+    "recorded": 32,
     "settled": 31,
     "inside": 25,
     "last": {
-     "issued_at": "2026-12-29T00:00:00Z",
-     "low": 3540.8807683702994,
-     "high": 3660.8155733458448,
-     "outcome": "INSIDE"
+     "issued_at": "2026-12-30T00:00:00Z",
+     "low": 3488.020470078353,
+     "high": 3590.1280882275387,
+     "outcome": "PENDING"
     }
    },
    "1w": {
@@ -4273,24 +4339,24 @@
   },
   "BNB": {
    "4h": {
-    "recorded": 150,
-    "settled": 149,
-    "inside": 123,
+    "recorded": 151,
+    "settled": 150,
+    "inside": 124,
     "last": {
-     "issued_at": "2026-12-29T20:00:00Z",
-     "low": 452.4929143229724,
-     "high": 460.280402684622,
+     "issued_at": "2026-12-30T00:00:00Z",
+     "low": 453.3648727228984,
+     "high": 460.4267314312376,
      "outcome": "PENDING"
     }
    },
    "24h": {
-    "recorded": 25,
-    "settled": 24,
-    "inside": 21,
+    "recorded": 26,
+    "settled": 25,
+    "inside": 22,
     "last": {
-     "issued_at": "2026-12-29T00:00:00Z",
-     "low": 450.45169277126524,
-     "high": 474.3741978680343,
+     "issued_at": "2026-12-30T00:00:00Z",
+     "low": 446.6432203862901,
+     "high": 466.5071399927377,
      "outcome": "PENDING"
     }
    },
@@ -4308,24 +4374,24 @@
   },
   "DOGE": {
    "4h": {
-    "recorded": 150,
-    "settled": 149,
-    "inside": 121,
+    "recorded": 151,
+    "settled": 150,
+    "inside": 122,
     "last": {
-     "issued_at": "2026-12-29T20:00:00Z",
-     "low": 0.045294283064923904,
-     "high": 0.04648131843386882,
+     "issued_at": "2026-12-30T00:00:00Z",
+     "low": 0.045716504416580137,
+     "high": 0.046763492165606074,
      "outcome": "PENDING"
     }
    },
    "24h": {
-    "recorded": 25,
-    "settled": 24,
-    "inside": 19,
+    "recorded": 26,
+    "settled": 25,
+    "inside": 20,
     "last": {
-     "issued_at": "2026-12-29T00:00:00Z",
-     "low": 0.045726785188588366,
-     "high": 0.049185114557764004,
+     "issued_at": "2026-12-30T00:00:00Z",
+     "low": 0.044655508275525266,
+     "high": 0.04774541195673502,
      "outcome": "PENDING"
     }
    },
@@ -4343,24 +4409,24 @@
   },
   "XRP": {
    "4h": {
-    "recorded": 150,
-    "settled": 149,
-    "inside": 119,
+    "recorded": 151,
+    "settled": 150,
+    "inside": 120,
     "last": {
-     "issued_at": "2026-12-29T20:00:00Z",
-     "low": 0.7385191831412026,
-     "high": 0.7565915210538905,
+     "issued_at": "2026-12-30T00:00:00Z",
+     "low": 0.7428153316216168,
+     "high": 0.7575323209248064,
      "outcome": "PENDING"
     }
    },
    "24h": {
-    "recorded": 25,
-    "settled": 24,
-    "inside": 20,
+    "recorded": 26,
+    "settled": 25,
+    "inside": 21,
     "last": {
-     "issued_at": "2026-12-29T00:00:00Z",
-     "low": 0.7462687756221719,
-     "high": 0.7983443430851533,
+     "issued_at": "2026-12-30T00:00:00Z",
+     "low": 0.7279878791991368,
+     "high": 0.7710277249971594,
      "outcome": "PENDING"
     }
    },
@@ -4379,6 +4445,188 @@
  },
  "range_rows": [
   {
+   "seq": 7742,
+   "asset": "XRP",
+   "horizon": "24h",
+   "issued_at": "2026-12-30T00:00:00Z",
+   "low": 0.7279878791991368,
+   "high": 0.7710277249971594,
+   "price_at_issue": 0.7503,
+   "bars": 24,
+   "outcome": "PENDING",
+   "close": null,
+   "target_bar": null
+  },
+  {
+   "seq": 7741,
+   "asset": "XRP",
+   "horizon": "4h",
+   "issued_at": "2026-12-30T00:00:00Z",
+   "low": 0.7428153316216168,
+   "high": 0.7575323209248064,
+   "price_at_issue": 0.7503,
+   "bars": 4,
+   "outcome": "PENDING",
+   "close": null,
+   "target_bar": null
+  },
+  {
+   "seq": 7739,
+   "asset": "XAU",
+   "horizon": "24h",
+   "issued_at": "2026-12-30T00:00:00Z",
+   "low": 3488.020470078353,
+   "high": 3590.1280882275387,
+   "price_at_issue": 3541.42341,
+   "bars": 23,
+   "outcome": "PENDING",
+   "close": null,
+   "target_bar": null
+  },
+  {
+   "seq": 7738,
+   "asset": "XAU",
+   "horizon": "4h",
+   "issued_at": "2026-12-30T00:00:00Z",
+   "low": 3528.3036653939016,
+   "high": 3553.2818026836603,
+   "price_at_issue": 3541.42341,
+   "bars": 4,
+   "outcome": "PENDING",
+   "close": null,
+   "target_bar": null
+  },
+  {
+   "seq": 7734,
+   "asset": "SOL",
+   "horizon": "24h",
+   "issued_at": "2026-12-30T00:00:00Z",
+   "low": 57.52451837140613,
+   "high": 61.01524145668857,
+   "price_at_issue": 59.35,
+   "bars": 24,
+   "outcome": "PENDING",
+   "close": null,
+   "target_bar": null
+  },
+  {
+   "seq": 7733,
+   "asset": "SOL",
+   "horizon": "4h",
+   "issued_at": "2026-12-30T00:00:00Z",
+   "low": 58.73434199840516,
+   "high": 59.91806473157548,
+   "price_at_issue": 59.35,
+   "bars": 4,
+   "outcome": "PENDING",
+   "close": null,
+   "target_bar": null
+  },
+  {
+   "seq": 7725,
+   "asset": "ETH",
+   "horizon": "24h",
+   "issued_at": "2026-12-30T00:00:00Z",
+   "low": 1489.0855184580175,
+   "high": 1578.7855837347172,
+   "price_at_issue": 1537.75,
+   "bars": 24,
+   "outcome": "PENDING",
+   "close": null,
+   "target_bar": null
+  },
+  {
+   "seq": 7724,
+   "asset": "ETH",
+   "horizon": "4h",
+   "issued_at": "2026-12-30T00:00:00Z",
+   "low": 1522.9662530516766,
+   "high": 1551.160645004376,
+   "price_at_issue": 1537.75,
+   "bars": 4,
+   "outcome": "PENDING",
+   "close": null,
+   "target_bar": null
+  },
+  {
+   "seq": 7720,
+   "asset": "DOGE",
+   "horizon": "24h",
+   "issued_at": "2026-12-30T00:00:00Z",
+   "low": 0.044655508275525266,
+   "high": 0.04774541195673502,
+   "price_at_issue": 0.04626,
+   "bars": 24,
+   "outcome": "PENDING",
+   "close": null,
+   "target_bar": null
+  },
+  {
+   "seq": 7719,
+   "asset": "DOGE",
+   "horizon": "4h",
+   "issued_at": "2026-12-30T00:00:00Z",
+   "low": 0.045716504416580137,
+   "high": 0.046763492165606074,
+   "price_at_issue": 0.04626,
+   "bars": 4,
+   "outcome": "PENDING",
+   "close": null,
+   "target_bar": null
+  },
+  {
+   "seq": 7711,
+   "asset": "BTC",
+   "horizon": "24h",
+   "issued_at": "2026-12-30T00:00:00Z",
+   "low": 46680.66781334237,
+   "high": 49314.63548507751,
+   "price_at_issue": 48074.98,
+   "bars": 24,
+   "outcome": "PENDING",
+   "close": null,
+   "target_bar": null
+  },
+  {
+   "seq": 7710,
+   "asset": "BTC",
+   "horizon": "4h",
+   "issued_at": "2026-12-30T00:00:00Z",
+   "low": 47640.26370958081,
+   "high": 48485.37169742922,
+   "price_at_issue": 48074.98,
+   "bars": 4,
+   "outcome": "PENDING",
+   "close": null,
+   "target_bar": null
+  },
+  {
+   "seq": 7706,
+   "asset": "BNB",
+   "horizon": "24h",
+   "issued_at": "2026-12-30T00:00:00Z",
+   "low": 446.6432203862901,
+   "high": 466.5071399927377,
+   "price_at_issue": 457.0,
+   "bars": 24,
+   "outcome": "PENDING",
+   "close": null,
+   "target_bar": null
+  },
+  {
+   "seq": 7705,
+   "asset": "BNB",
+   "horizon": "4h",
+   "issued_at": "2026-12-30T00:00:00Z",
+   "low": 453.3648727228984,
+   "high": 460.4267314312376,
+   "price_at_issue": 457.0,
+   "bars": 4,
+   "outcome": "PENDING",
+   "close": null,
+   "target_bar": null
+  },
+  {
    "seq": 7702,
    "asset": "XRP",
    "horizon": "4h",
@@ -4387,9 +4635,9 @@
    "high": 0.7565915210538905,
    "price_at_issue": 0.7477,
    "bars": 4,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 0.7503,
+   "target_bar": "2026-12-29T23:00:00Z"
   },
   {
    "seq": 7700,
@@ -4400,9 +4648,9 @@
    "high": 3557.661834591431,
    "price_at_issue": 3542.3847,
    "bars": 4,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 3541.4234,
+   "target_bar": "2026-12-29T23:00:00Z"
   },
   {
    "seq": 7698,
@@ -4413,9 +4661,9 @@
    "high": 59.687662765558024,
    "price_at_issue": 58.96,
    "bars": 4,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 59.35,
+   "target_bar": "2026-12-29T23:00:00Z"
   },
   {
    "seq": 7692,
@@ -4426,9 +4674,9 @@
    "high": 1548.9955685593761,
    "price_at_issue": 1531.26,
    "bars": 4,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 1537.75,
+   "target_bar": "2026-12-29T23:00:00Z"
   },
   {
    "seq": 7690,
@@ -4439,9 +4687,9 @@
    "high": 0.04648131843386882,
    "price_at_issue": 0.04591,
    "bars": 4,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 0.04626,
+   "target_bar": "2026-12-29T23:00:00Z"
   },
   {
    "seq": 7684,
@@ -4452,9 +4700,9 @@
    "high": 48364.00405441464,
    "price_at_issue": 47849.36,
    "bars": 4,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 48074.98,
+   "target_bar": "2026-12-29T23:00:00Z"
   },
   {
    "seq": 7682,
@@ -4465,9 +4713,9 @@
    "high": 460.280402684622,
    "price_at_issue": 456.5,
    "bars": 4,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 457.0,
+   "target_bar": "2026-12-29T23:00:00Z"
   },
   {
    "seq": 7680,
@@ -4842,9 +5090,9 @@
    "high": 0.7983443430851533,
    "price_at_issue": 0.7732,
    "bars": 24,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 0.7503,
+   "target_bar": "2026-12-29T23:00:00Z"
   },
   {
    "seq": 7526,
@@ -4894,9 +5142,9 @@
    "high": 62.144654137125784,
    "price_at_issue": 60.12,
    "bars": 24,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 59.35,
+   "target_bar": "2026-12-29T23:00:00Z"
   },
   {
    "seq": 7518,
@@ -4920,9 +5168,9 @@
    "high": 1629.619262816844,
    "price_at_issue": 1574.69,
    "bars": 24,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 1537.75,
+   "target_bar": "2026-12-29T23:00:00Z"
   },
   {
    "seq": 7509,
@@ -4946,9 +5194,9 @@
    "high": 0.049185114557764004,
    "price_at_issue": 0.04752,
    "bars": 24,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 0.04626,
+   "target_bar": "2026-12-29T23:00:00Z"
   },
   {
    "seq": 7504,
@@ -4972,9 +5220,9 @@
    "high": 50596.853655558596,
    "price_at_issue": 49024.35,
    "bars": 24,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 48074.98,
+   "target_bar": "2026-12-29T23:00:00Z"
   },
   {
    "seq": 7495,
@@ -4998,9 +5246,9 @@
    "high": 474.3741978680343,
    "price_at_issue": 462.9,
    "bars": 24,
-   "outcome": "PENDING",
-   "close": null,
-   "target_bar": null
+   "outcome": "INSIDE",
+   "close": 457.0,
+   "target_bar": "2026-12-29T23:00:00Z"
   },
   {
    "seq": 7490,
@@ -15143,97 +15391,6 @@
    "target_bar": "2026-12-12T15:00:00Z"
   },
   {
-   "seq": 4082,
-   "asset": "ETH",
-   "horizon": "4h",
-   "issued_at": "2026-12-12T12:00:00Z",
-   "low": 1441.0311775129812,
-   "high": 1484.6396643532878,
-   "price_at_issue": 1463.91,
-   "bars": 4,
-   "outcome": "INSIDE",
-   "close": 1472.19,
-   "target_bar": "2026-12-12T15:00:00Z"
-  },
-  {
-   "seq": 4080,
-   "asset": "DOGE",
-   "horizon": "4h",
-   "issued_at": "2026-12-12T12:00:00Z",
-   "low": 0.04689544121590299,
-   "high": 0.04828585265655883,
-   "price_at_issue": 0.04762,
-   "bars": 4,
-   "outcome": "INSIDE",
-   "close": 0.0479,
-   "target_bar": "2026-12-12T15:00:00Z"
-  },
-  {
-   "seq": 4074,
-   "asset": "BTC",
-   "horizon": "4h",
-   "issued_at": "2026-12-12T12:00:00Z",
-   "low": 46993.445939053454,
-   "high": 48302.13665964229,
-   "price_at_issue": 47667.97,
-   "bars": 4,
-   "outcome": "INSIDE",
-   "close": 48098.46,
-   "target_bar": "2026-12-12T15:00:00Z"
-  },
-  {
-   "seq": 4072,
-   "asset": "BNB",
-   "horizon": "4h",
-   "issued_at": "2026-12-12T12:00:00Z",
-   "low": 444.2284686549233,
-   "high": 455.0873360653322,
-   "price_at_issue": 449.81,
-   "bars": 4,
-   "outcome": "INSIDE",
-   "close": 452.23,
-   "target_bar": "2026-12-12T15:00:00Z"
-  },
-  {
-   "seq": 4070,
-   "asset": "XRP",
-   "horizon": "4h",
-   "issued_at": "2026-12-12T08:00:00Z",
-   "low": 0.7696262424694374,
-   "high": 0.7871765463488115,
-   "price_at_issue": 0.7786,
-   "bars": 4,
-   "outcome": "INSIDE",
-   "close": 0.7815,
-   "target_bar": "2026-12-12T11:00:00Z"
-  },
-  {
-   "seq": 4068,
-   "asset": "SOL",
-   "horizon": "4h",
-   "issued_at": "2026-12-12T08:00:00Z",
-   "low": 56.9939505981338,
-   "high": 58.645413916129996,
-   "price_at_issue": 57.85,
-   "bars": 4,
-   "outcome": "INSIDE",
-   "close": 58.01,
-   "target_bar": "2026-12-12T11:00:00Z"
-  },
-  {
-   "seq": 4062,
-   "asset": "ETH",
-   "horizon": "4h",
-   "issued_at": "2026-12-12T08:00:00Z",
-   "low": 1438.2812985297162,
-   "high": 1478.8779518389686,
-   "price_at_issue": 1459.59,
-   "bars": 4,
-   "outcome": "INSIDE",
-   "close": 1463.91,
-   "target_bar": "2026-12-12T11:00:00Z"
-  },
-  {
    "seq": 3973,
    "asset": "XRP",
    "horizon": "24h",
@@ -17005,117 +17162,117 @@
  "hilo": {
   "BTC": {
    "4h": {
-    "recorded": 259,
-    "settled": 258,
+    "recorded": 260,
+    "settled": 259,
     "m": {
-     "upper_exceeded": 0.0969,
-     "lower_exceeded": 0.1279,
-     "inside": 0.7791,
-     "path_score": 7.9024,
-     "pinball_up": 0.24452,
-     "pinball_down": 0.31355
+     "upper_exceeded": 0.0965,
+     "lower_exceeded": 0.1274,
+     "inside": 0.7799,
+     "path_score": 7.8845,
+     "pinball_up": 0.24385,
+     "pinball_down": 0.31296
     },
     "b1": {
-     "upper_exceeded": 0.2054,
-     "lower_exceeded": 0.2597,
-     "inside": 0.5581,
-     "path_score": 9.6977,
-     "pinball_up": 0.31484,
-     "pinball_down": 0.42276
+     "upper_exceeded": 0.2046,
+     "lower_exceeded": 0.2587,
+     "inside": 0.5598,
+     "path_score": 9.6725,
+     "pinball_up": 0.31388,
+     "pinball_down": 0.42173
     },
     "b2": {
-     "upper_exceeded": 0.093,
-     "lower_exceeded": 0.1667,
-     "inside": 0.7442,
-     "path_score": 7.7086,
-     "pinball_up": 0.22846,
-     "pinball_down": 0.31023
+     "upper_exceeded": 0.0927,
+     "lower_exceeded": 0.166,
+     "inside": 0.7452,
+     "path_score": 7.6874,
+     "pinball_up": 0.22766,
+     "pinball_down": 0.30944
     }
    },
    "24h": {
-    "recorded": 259,
-    "settled": 253,
+    "recorded": 260,
+    "settled": 254,
     "m": {
-     "upper_exceeded": 0.1107,
-     "lower_exceeded": 0.1225,
-     "inside": 0.7668,
-     "path_score": 20.1179,
-     "pinball_up": 0.48069,
-     "pinball_down": 0.92913
+     "upper_exceeded": 0.1102,
+     "lower_exceeded": 0.122,
+     "inside": 0.7677,
+     "path_score": 20.0778,
+     "pinball_up": 0.48042,
+     "pinball_down": 0.92648
     },
     "b1": {
-     "upper_exceeded": 0.249,
-     "lower_exceeded": 0.2688,
-     "inside": 0.5059,
-     "path_score": 24.7955,
-     "pinball_up": 0.72663,
-     "pinball_down": 1.15094
+     "upper_exceeded": 0.248,
+     "lower_exceeded": 0.2677,
+     "inside": 0.5079,
+     "path_score": 24.7291,
+     "pinball_up": 0.72503,
+     "pinball_down": 1.147
     },
     "b2": {
-     "upper_exceeded": 0.083,
-     "lower_exceeded": 0.1542,
-     "inside": 0.7628,
-     "path_score": 20.3399,
-     "pinball_up": 0.48811,
-     "pinball_down": 0.9439
+     "upper_exceeded": 0.0827,
+     "lower_exceeded": 0.1535,
+     "inside": 0.7638,
+     "path_score": 20.2831,
+     "pinball_up": 0.48713,
+     "pinball_down": 0.9403
     }
    }
   },
   "ETH": {
    "4h": {
-    "recorded": 259,
-    "settled": 258,
+    "recorded": 260,
+    "settled": 259,
     "m": {
-     "upper_exceeded": 0.0969,
-     "lower_exceeded": 0.124,
-     "inside": 0.7829,
-     "path_score": 8.5724,
-     "pinball_up": 0.2669,
-     "pinball_down": 0.34219
+     "upper_exceeded": 0.0965,
+     "lower_exceeded": 0.1236,
+     "inside": 0.7838,
+     "path_score": 8.5537,
+     "pinball_up": 0.26625,
+     "pinball_down": 0.34157
     },
     "b1": {
-     "upper_exceeded": 0.1667,
-     "lower_exceeded": 0.1977,
-     "inside": 0.6473,
-     "path_score": 9.5699,
-     "pinball_up": 0.31989,
-     "pinball_down": 0.38896
+     "upper_exceeded": 0.166,
+     "lower_exceeded": 0.1969,
+     "inside": 0.6486,
+     "path_score": 9.5488,
+     "pinball_up": 0.31909,
+     "pinball_down": 0.38825
     },
     "b2": {
-     "upper_exceeded": 0.0969,
-     "lower_exceeded": 0.1589,
-     "inside": 0.7481,
-     "path_score": 8.7568,
-     "pinball_up": 0.25586,
-     "pinball_down": 0.37168
+     "upper_exceeded": 0.0965,
+     "lower_exceeded": 0.1583,
+     "inside": 0.749,
+     "path_score": 8.7331,
+     "pinball_up": 0.25505,
+     "pinball_down": 0.37072
     }
    },
    "24h": {
-    "recorded": 259,
-    "settled": 253,
+    "recorded": 260,
+    "settled": 254,
     "m": {
-     "upper_exceeded": 0.1028,
-     "lower_exceeded": 0.1186,
-     "inside": 0.7787,
-     "path_score": 21.0962,
-     "pinball_up": 0.51958,
-     "pinball_down": 0.93817
+     "upper_exceeded": 0.1024,
+     "lower_exceeded": 0.1181,
+     "inside": 0.7795,
+     "path_score": 21.0575,
+     "pinball_up": 0.51926,
+     "pinball_down": 0.93558
     },
     "b1": {
-     "upper_exceeded": 0.2134,
-     "lower_exceeded": 0.1581,
-     "inside": 0.6324,
-     "path_score": 23.466,
-     "pinball_up": 0.70529,
-     "pinball_down": 0.98945
+     "upper_exceeded": 0.2126,
+     "lower_exceeded": 0.1575,
+     "inside": 0.6339,
+     "path_score": 23.4154,
+     "pinball_up": 0.70418,
+     "pinball_down": 0.98645
     },
     "b2": {
-     "upper_exceeded": 0.1344,
-     "lower_exceeded": 0.1502,
-     "inside": 0.7154,
-     "path_score": 21.794,
-     "pinball_up": 0.52185,
-     "pinball_down": 1.00568
+     "upper_exceeded": 0.1339,
+     "lower_exceeded": 0.1496,
+     "inside": 0.7165,
+     "path_score": 21.7373,
+     "pinball_up": 0.52092,
+     "pinball_down": 1.0019
     }
    }
   }
@@ -17129,7 +17286,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 256,
+     "ledger-action": 257,
      "server": 3
     },
     "missed_last": []
@@ -17140,7 +17297,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 256,
+     "ledger-action": 257,
      "server": 3
     },
     "missed_last": []
@@ -17151,7 +17308,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 256,
+     "ledger-action": 257,
      "server": 3
     },
     "missed_last": []
@@ -17162,7 +17319,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 256,
+     "ledger-action": 257,
      "server": 3
     },
     "missed_last": []
@@ -17173,7 +17330,7 @@
     "rate": 0.9733,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 174,
+     "ledger-action": 175,
      "server": 8
     },
     "missed_last": [
@@ -17190,7 +17347,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 26,
+     "ledger-action": 27,
      "server": 5
     },
     "missed_last": []
@@ -17211,7 +17368,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 256,
+     "ledger-action": 257,
      "server": 3
     },
     "missed_last": []
@@ -17222,7 +17379,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 41,
+     "ledger-action": 42,
      "server": 2
     },
     "missed_last": []
@@ -17243,7 +17400,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 256,
+     "ledger-action": 257,
      "server": 3
     },
     "missed_last": []
@@ -17254,7 +17411,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 41,
+     "ledger-action": 42,
      "server": 2
     },
     "missed_last": []
@@ -17275,7 +17432,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 256,
+     "ledger-action": 257,
      "server": 3
     },
     "missed_last": []
@@ -17286,7 +17443,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 41,
+     "ledger-action": 42,
      "server": 2
     },
     "missed_last": []
@@ -17307,7 +17464,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 148,
+     "ledger-action": 149,
      "server": 2
     },
     "missed_last": []
@@ -17318,7 +17475,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 23,
+     "ledger-action": 24,
      "server": 2
     },
     "missed_last": []
@@ -17339,7 +17496,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 148,
+     "ledger-action": 149,
      "server": 2
     },
     "missed_last": []
@@ -17350,7 +17507,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 23,
+     "ledger-action": 24,
      "server": 2
     },
     "missed_last": []
@@ -17371,7 +17528,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 148,
+     "ledger-action": 149,
      "server": 2
     },
     "missed_last": []
@@ -17382,7 +17539,7 @@
     "rate": 1.0,
     "missed_24h": 0,
     "by_source": {
-     "ledger-action": 23,
+     "ledger-action": 24,
      "server": 2
     },
     "missed_last": []
@@ -17803,7 +17960,7 @@
     }
    }
   },
-  "recorded": 240
+  "recorded": 246
  },
  "assets": {
   "XAU": {
@@ -17828,7 +17985,7 @@
    "by_horizon": {},
    "by_model": {},
    "analysis": {
-    "days": 36,
+    "days": 37,
     "scored": 16,
     "correct": 7,
     "accuracy": 0.4375,
@@ -17858,7 +18015,7 @@
    "by_horizon": {},
    "by_model": {},
    "analysis": {
-    "days": 45,
+    "days": 46,
     "scored": 25,
     "correct": 13,
     "accuracy": 0.52,
@@ -17888,11 +18045,11 @@
    "by_horizon": {},
    "by_model": {},
    "analysis": {
-    "days": 45,
-    "scored": 24,
+    "days": 46,
+    "scored": 25,
     "correct": 12,
-    "accuracy": 0.5,
-    "baseline_accuracy": 0.375
+    "accuracy": 0.48,
+    "baseline_accuracy": 0.36
    },
    "recent": []
   },
@@ -17918,11 +18075,11 @@
    "by_horizon": {},
    "by_model": {},
    "analysis": {
-    "days": 46,
-    "scored": 23,
+    "days": 47,
+    "scored": 24,
     "correct": 11,
-    "accuracy": 0.4783,
-    "baseline_accuracy": 0.4783
+    "accuracy": 0.4583,
+    "baseline_accuracy": 0.4583
    },
    "recent": []
   },
@@ -17948,7 +18105,7 @@
    "by_horizon": {},
    "by_model": {},
    "analysis": {
-    "days": 26,
+    "days": 27,
     "scored": 15,
     "correct": 7,
     "accuracy": 0.4667,
@@ -17978,7 +18135,7 @@
    "by_horizon": {},
    "by_model": {},
    "analysis": {
-    "days": 26,
+    "days": 27,
     "scored": 15,
     "correct": 8,
     "accuracy": 0.5333,
@@ -18018,78 +18175,12 @@
   }
  },
  "outcome3": {
-  "recorded": 137,
-  "settled": 132,
-  "with_likely": 87,
-  "likely_correct": 52,
-  "expected_correct": 57.88,
+  "recorded": 143,
+  "settled": 136,
+  "with_likely": 88,
+  "likely_correct": 53,
+  "expected_correct": 58.63,
   "recent": [
-   {
-    "asset": "DOGE",
-    "date": "2026-12-27",
-    "likely": "DOWN",
-    "p": [
-     0.676,
-     0.323,
-     0.001
-    ],
-    "outcome": "DOWN"
-   },
-   {
-    "asset": "BTC",
-    "date": "2026-12-28",
-    "likely": "UP",
-    "p": [
-     0.389,
-     0.58,
-     0.031
-    ],
-    "outcome": "DOWN"
-   },
-   {
-    "asset": "ETH",
-    "date": "2026-12-28",
-    "likely": "UP",
-    "p": [
-     0.397,
-     0.58,
-     0.023
-    ],
-    "outcome": "DOWN"
-   },
-   {
-    "asset": "SOL",
-    "date": "2026-12-28",
-    "likely": "DOWN",
-    "p": [
-     0.748,
-     0.246,
-     0.005
-    ],
-    "outcome": "DOWN"
-   },
-   {
-    "asset": "XRP",
-    "date": "2026-12-28",
-    "likely": "UP",
-    "p": [
-     0.264,
-     0.73,
-     0.006
-    ],
-    "outcome": "DOWN"
-   },
-   {
-    "asset": "BNB",
-    "date": "2026-12-28",
-    "likely": "UP",
-    "p": [
-     0.26,
-     0.738,
-     0.002
-    ],
-    "outcome": "UP"
-   },
    {
     "asset": "BTC",
     "date": "2026-12-29",
@@ -18099,7 +18190,7 @@
      0.498,
      0.001
     ],
-    "outcome": null
+    "outcome": "DOWN"
    },
    {
     "asset": "SOL",
@@ -18110,7 +18201,7 @@
      0.489,
      0.005
     ],
-    "outcome": null
+    "outcome": "DOWN"
    },
    {
     "asset": "XRP",
@@ -18121,7 +18212,7 @@
      0.243,
      0.007
     ],
-    "outcome": null
+    "outcome": "DOWN"
    },
    {
     "asset": "BNB",
@@ -18131,6 +18222,72 @@
      0.5,
      0.495,
      0.005
+    ],
+    "outcome": "DOWN"
+   },
+   {
+    "asset": "XAU",
+    "date": "2026-12-30",
+    "likely": null,
+    "p": [
+     0.489,
+     0.511,
+     0.0
+    ],
+    "outcome": null
+   },
+   {
+    "asset": "BTC",
+    "date": "2026-12-30",
+    "likely": null,
+    "p": [
+     0.501,
+     0.482,
+     0.017
+    ],
+    "outcome": null
+   },
+   {
+    "asset": "ETH",
+    "date": "2026-12-30",
+    "likely": "DOWN",
+    "p": [
+     0.589,
+     0.38,
+     0.03
+    ],
+    "outcome": null
+   },
+   {
+    "asset": "SOL",
+    "date": "2026-12-30",
+    "likely": "UP",
+    "p": [
+     0.405,
+     0.579,
+     0.017
+    ],
+    "outcome": null
+   },
+   {
+    "asset": "XRP",
+    "date": "2026-12-30",
+    "likely": "DOWN",
+    "p": [
+     0.6,
+     0.375,
+     0.024
+    ],
+    "outcome": null
+   },
+   {
+    "asset": "BNB",
+    "date": "2026-12-30",
+    "likely": "UP",
+    "p": [
+     0.389,
+     0.594,
+     0.017
     ],
     "outcome": null
    }
