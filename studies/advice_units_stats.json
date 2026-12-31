@@ -1,19 +1,19 @@
 {
  "version": "advice-units-0.1",
  "min_n": 20,
- "n": 20,
+ "n": 22,
  "independent_weeks": 4,
  "pre_emptive": {
-  "mean_gain_pct": -0.2097,
-  "beat_hold_rate": 0.45,
+  "mean_gain_pct": -0.2844,
+  "beat_hold_rate": 0.4091,
   "no_rebuy": 0,
-  "rose_no_return": 3,
-  "protection_exits": 11,
+  "rose_no_return": 4,
+  "protection_exits": 13,
   "verdict": "NOT_USEFUL"
  },
  "after_break": {
-  "mean_gain_pct": 0.4477,
-  "beat_hold_rate": 0.8,
+  "mean_gain_pct": 0.4143,
+  "beat_hold_rate": 0.7727,
   "verdict": "USEFUL"
  },
  "by_asset": {
@@ -37,18 +37,18 @@
   "ETH": {
    "version": "advice-units-0.1",
    "min_n": 20,
-   "n": 8,
-   "independent_weeks": 3,
+   "n": 9,
+   "independent_weeks": 4,
    "pre_emptive": {
-    "mean_gain_pct": -1.0799,
-    "beat_hold_rate": 0.25,
+    "mean_gain_pct": -1.1509,
+    "beat_hold_rate": 0.2222,
     "no_rebuy": 0,
-    "rose_no_return": 2,
-    "protection_exits": 6
+    "rose_no_return": 3,
+    "protection_exits": 7
    },
    "after_break": {
-    "mean_gain_pct": -0.2843,
-    "beat_hold_rate": 0.625
+    "mean_gain_pct": -0.2527,
+    "beat_hold_rate": 0.5556
    }
   },
   "SOL": {
@@ -71,17 +71,17 @@
   "XAU": {
    "version": "advice-units-0.1",
    "min_n": 20,
-   "n": 2,
-   "independent_weeks": 1,
+   "n": 3,
+   "independent_weeks": 2,
    "pre_emptive": {
-    "mean_gain_pct": 0.8312,
-    "beat_hold_rate": 1.0,
+    "mean_gain_pct": 0.4396,
+    "beat_hold_rate": 0.6667,
     "no_rebuy": 0,
     "rose_no_return": 0,
-    "protection_exits": 0
+    "protection_exits": 1
    },
    "after_break": {
-    "mean_gain_pct": 0.2657,
+    "mean_gain_pct": 0.2306,
     "beat_hold_rate": 1.0
    }
   }
