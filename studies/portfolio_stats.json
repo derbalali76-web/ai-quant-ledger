@@ -7295,9 +7295,9 @@
       "entry": 60.78,
       "target": 61.56,
       "stop": 60.23,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 61.56,
+      "exit_at": "2026-12-31T12:00:00Z",
       "taken": false
      },
      {
@@ -7307,9 +7307,9 @@
       "entry": 61.02,
       "target": 61.56,
       "stop": 60.23,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 61.56,
+      "exit_at": "2026-12-31T12:00:00Z",
       "taken": false
      },
      {
@@ -7355,9 +7355,9 @@
       "entry": 61.01,
       "target": 61.55754,
       "stop": 60.155,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 61.55754,
+      "exit_at": "2026-12-31T12:00:00Z",
       "taken": false
      },
      {
@@ -9678,10 +9678,10 @@
      }
     ],
     "n": 429,
-    "target": 245,
+    "target": 248,
     "stop": 181,
-    "open": 3,
-    "rate": 0.575
+    "open": 0,
+    "rate": 0.578
    }
   },
   "XRP": {
@@ -12117,6 +12117,18 @@
    "opps": {
     "list": [
      {
+      "at": "2026-12-31T12:00:00Z",
+      "side": "BUY",
+      "asset": "BNB",
+      "entry": 474.3,
+      "target": 477.4,
+      "stop": 467.5,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false
+     },
+     {
       "at": "2026-12-31T10:00:00Z",
       "side": "BUY",
       "asset": "BNB",
@@ -14503,24 +14515,12 @@
       "exit": 453.81072,
       "exit_at": "2026-12-19T21:00:00Z",
       "taken": false
-     },
-     {
-      "at": "2026-12-19T16:00:00Z",
-      "side": "BUY",
-      "asset": "BNB",
-      "entry": 455.9,
-      "target": 459.62,
-      "stop": 450.88,
-      "why": "STOP",
-      "exit": 450.88,
-      "exit_at": "2026-12-19T17:00:00Z",
-      "taken": false
      }
     ],
-    "n": 368,
+    "n": 369,
     "target": 222,
     "stop": 144,
-    "open": 2,
+    "open": 3,
     "rate": 0.607
    }
   },
@@ -17055,5 +17055,5 @@
    "equity": 7000.0
   }
  ],
- "last_run": "2026-12-31T12:49:47Z"
+ "last_run": "2026-12-31T13:02:55Z"
 }
