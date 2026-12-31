@@ -5818,7 +5818,7 @@
    "target": 1591.855245,
    "now": 1641.48,
    "now_pct": -2.5448,
-   "days": 0.1,
+   "days": 0.2,
    "peak": null,
    "sell_if": null
   },
@@ -5857,7 +5857,7 @@
    "target": 61.15986,
    "now": 61.01,
    "now_pct": 0.6798,
-   "days": 0.0,
+   "days": 0.1,
    "peak": null,
    "sell_if": null
   },
@@ -5870,7 +5870,7 @@
    "target": 468.63395,
    "now": 470.5,
    "now_pct": 0.0948,
-   "days": 0.0,
+   "days": 0.1,
    "peak": null,
    "sell_if": null
   }
@@ -5878,17 +5878,17 @@
  "stops": [
   {
    "asset": "SOL",
+   "closed": "2026-12-31T01:00:00Z",
+   "entry": 58.72,
+   "exit": 61.656,
    "id": 464,
    "idea": 13340,
-   "entry": 58.72,
+   "kind": "SELL_NOW",
    "opened": "2026-12-30T19:05:23Z",
-   "exit": 61.656,
-   "closed": "2026-12-31T01:00:00Z",
-   "why": "pct",
    "pnl_pct": -4.9712,
    "strength": "STRONG",
-   "kind": "SELL_NOW",
-   "version": "our-sells-1.3"
+   "version": "our-sells-1.3",
+   "why": "pct"
   },
   {
    "asset": "ETH",
@@ -6717,5 +6717,5 @@
    "why": "time"
   }
  ],
- "built_at": "2026-12-31T02:04:47Z"
+ "built_at": "2026-12-31T03:01:28Z"
 }
