@@ -17,13 +17,13 @@
  "since": "2026-12-11T16:46:53Z",
  "total": {
   "n": 509,
-  "wins": 435,
-  "open": 13,
+  "wins": 436,
+  "open": 12,
   "stopped": 61,
-  "win_rate": 0.855,
-  "realized_pct": 124.113,
-  "open_now_pct": -8.849,
-  "net_pct": 115.264
+  "win_rate": 0.857,
+  "realized_pct": 125.074,
+  "open_now_pct": -10.738,
+  "net_pct": 114.336
  },
  "by_asset": {
   "XAU": {
@@ -33,8 +33,8 @@
    "stopped": 1,
    "win_rate": 0.905,
    "realized_pct": 15.13,
-   "open_now_pct": -2.405,
-   "net_pct": 12.724
+   "open_now_pct": -2.403,
+   "net_pct": 12.726
   },
   "BTC": {
    "n": 73,
@@ -53,8 +53,8 @@
    "stopped": 14,
    "win_rate": 0.826,
    "realized_pct": 22.007,
-   "open_now_pct": -1.138,
-   "net_pct": 20.869
+   "open_now_pct": -0.907,
+   "net_pct": 21.1
   },
   "SOL": {
    "n": 93,
@@ -63,8 +63,8 @@
    "stopped": 13,
    "win_rate": 0.839,
    "realized_pct": 23.773,
-   "open_now_pct": -3.203,
-   "net_pct": 20.57
+   "open_now_pct": -3.559,
+   "net_pct": 20.214
   },
   "XRP": {
    "n": 70,
@@ -73,8 +73,8 @@
    "stopped": 9,
    "win_rate": 0.843,
    "realized_pct": -0.201,
-   "open_now_pct": -2.088,
-   "net_pct": -2.288
+   "open_now_pct": -2.299,
+   "net_pct": -2.499
   },
   "BNB": {
    "n": 62,
@@ -83,34 +83,48 @@
    "stopped": 8,
    "win_rate": 0.855,
    "realized_pct": 13.691,
-   "open_now_pct": -0.591,
-   "net_pct": 13.1
+   "open_now_pct": -0.676,
+   "net_pct": 13.014
   },
   "DOGE": {
    "n": 77,
-   "wins": 65,
-   "open": 3,
+   "wins": 66,
+   "open": 2,
    "stopped": 9,
-   "win_rate": 0.844,
-   "realized_pct": 18.516,
-   "open_now_pct": 0.576,
-   "net_pct": 19.091
+   "win_rate": 0.857,
+   "realized_pct": 19.477,
+   "open_now_pct": -0.894,
+   "net_pct": 18.584
   }
  },
  "wins": [
   {
-   "asset": "SOL",
-   "id": 507,
-   "idea": 14594,
-   "entry": 61.05,
+   "asset": "DOGE",
+   "id": 509,
+   "idea": 14588,
+   "entry": 0.04668,
    "opened": "2027-01-01T17:00:00Z",
-   "exit": 60.653175,
-   "closed": "2027-01-01T18:00:00Z",
-   "pnl_pct": 0.4331,
-   "waited": false,
+   "exit": 0.046134,
+   "closed": "2027-01-01T19:00:00Z",
+   "pnl_pct": 0.9616,
+   "waited": true,
    "strength": "STRONG",
    "kind": "HOLD",
    "version": "our-sells-1.3"
+  },
+  {
+   "asset": "SOL",
+   "closed": "2027-01-01T18:00:00Z",
+   "entry": 61.05,
+   "exit": 60.653175,
+   "id": 507,
+   "idea": 14594,
+   "kind": "HOLD",
+   "opened": "2027-01-01T17:00:00Z",
+   "pnl_pct": 0.4331,
+   "strength": "STRONG",
+   "version": "our-sells-1.3",
+   "waited": false
   },
   {
    "asset": "DOGE",
@@ -6197,8 +6211,8 @@
    "opened": "2026-12-30T23:45:56Z",
    "strength": "MEDIUM",
    "target": 3507.67,
-   "now": 3575.897,
-   "now_pct": -1.5377,
+   "now": 3575.875,
+   "now_pct": -1.5371,
    "days": 1.8,
    "peak": null,
    "sell_if": null
@@ -6210,9 +6224,9 @@
    "opened": "2026-12-31T02:00:00Z",
    "strength": "STRONG",
    "target": 3531.0,
-   "now": 3575.897,
-   "now_pct": -0.8856,
-   "days": 1.7,
+   "now": 3575.875,
+   "now_pct": -0.885,
+   "days": 1.8,
    "peak": null,
    "sell_if": null
   },
@@ -6223,9 +6237,9 @@
    "opened": "2026-12-31T14:00:00Z",
    "strength": "STRONG",
    "target": 3563.33,
-   "now": 3575.897,
-   "now_pct": 0.018,
-   "days": 1.2,
+   "now": 3575.875,
+   "now_pct": 0.0186,
+   "days": 1.3,
    "peak": null,
    "sell_if": null
   },
@@ -6236,8 +6250,8 @@
    "opened": "2026-12-31T17:06:14Z",
    "strength": "STRONG",
    "target": 458.4009,
-   "now": 463.4,
-   "now_pct": -0.5908,
+   "now": 463.8,
+   "now_pct": -0.6765,
    "days": 1.1,
    "peak": null,
    "sell_if": null
@@ -6249,9 +6263,9 @@
    "opened": "2026-12-31T18:02:38Z",
    "strength": "STRONG",
    "target": 0.045751,
-   "now": 0.04606,
-   "now_pct": -0.2414,
-   "days": 1.0,
+   "now": 0.04614,
+   "now_pct": -0.4144,
+   "days": 1.1,
    "peak": null,
    "sell_if": null
   },
@@ -6262,8 +6276,8 @@
    "opened": "2026-12-31T20:03:08Z",
    "strength": "STRONG",
    "target": 59.11325,
-   "now": 60.67,
-   "now_pct": -2.144,
+   "now": 60.78,
+   "now_pct": -2.3211,
    "days": 1.0,
    "peak": null,
    "sell_if": null
@@ -6275,8 +6289,8 @@
    "opened": "2026-12-31T20:03:08Z",
    "strength": "STRONG",
    "target": 0.735985,
-   "now": 0.7506,
-   "now_pct": -1.5225,
+   "now": 0.7514,
+   "now_pct": -1.6274,
    "days": 1.0,
    "peak": null,
    "sell_if": null
@@ -6288,8 +6302,8 @@
    "opened": "2027-01-01T03:03:26Z",
    "strength": "STRONG",
    "target": 1585.039835,
-   "now": 1613.31,
-   "now_pct": -1.2676,
+   "now": 1611.44,
+   "now_pct": -1.153,
    "days": 0.7,
    "peak": null,
    "sell_if": null
@@ -6301,8 +6315,8 @@
    "opened": "2027-01-01T03:03:26Z",
    "strength": "STRONG",
    "target": 59.76896,
-   "now": 60.67,
-   "now_pct": -1.0585,
+   "now": 60.78,
+   "now_pct": -1.2376,
    "days": 0.7,
    "peak": null,
    "sell_if": null
@@ -6314,9 +6328,9 @@
    "opened": "2027-01-01T06:03:26Z",
    "strength": "STRONG",
    "target": 0.045721,
-   "now": 0.04606,
-   "now_pct": -0.3064,
-   "days": 0.5,
+   "now": 0.04614,
+   "now_pct": -0.4793,
+   "days": 0.6,
    "peak": null,
    "sell_if": null
   },
@@ -6327,9 +6341,9 @@
    "opened": "2027-01-01T16:00:00Z",
    "strength": "STRONG",
    "target": 1607.473065,
-   "now": 1613.31,
-   "now_pct": 0.1298,
-   "days": 0.1,
+   "now": 1611.44,
+   "now_pct": 0.2459,
+   "days": 0.2,
    "peak": null,
    "sell_if": null
   },
@@ -6340,24 +6354,11 @@
    "opened": "2027-01-01T16:03:29Z",
    "strength": "STRONG",
    "target": 0.743138,
-   "now": 0.7506,
-   "now_pct": -0.5654,
-   "days": 0.1,
+   "now": 0.7514,
+   "now_pct": -0.6713,
+   "days": 0.2,
    "peak": null,
    "sell_if": null
-  },
-  {
-   "asset": "DOGE",
-   "id": 509,
-   "entry": 0.04668,
-   "opened": "2027-01-01T17:00:00Z",
-   "strength": "STRONG",
-   "target": 0.046377,
-   "now": 0.04606,
-   "now_pct": 1.1234,
-   "days": 0.1,
-   "peak": 0.04603,
-   "sell_if": 0.046214
   }
  ],
  "stops": [
@@ -7216,5 +7217,5 @@
    "why": "time"
   }
  ],
- "built_at": "2027-01-01T19:03:37Z"
+ "built_at": "2027-01-01T20:03:30Z"
 }
