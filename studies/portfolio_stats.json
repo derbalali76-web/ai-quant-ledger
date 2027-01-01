@@ -4862,9 +4862,9 @@
       "entry": 1602.94,
       "target": 1604.1,
       "stop": 1576.84,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 1604.1,
+      "exit_at": "2027-01-01T08:00:00Z",
       "taken": false
      },
      {
@@ -7257,10 +7257,10 @@
      }
     ],
     "n": 411,
-    "target": 256,
+    "target": 257,
     "stop": 151,
-    "open": 4,
-    "rate": 0.629
+    "open": 3,
+    "rate": 0.63
    }
   },
   "SOL": {
@@ -7282,9 +7282,9 @@
       "entry": 60.22,
       "target": 60.28,
       "stop": 59.05,
-      "why": null,
-      "exit": null,
-      "exit_at": null,
+      "why": "TARGET",
+      "exit": 60.28,
+      "exit_at": "2027-01-01T08:00:00Z",
       "taken": false
      },
      {
@@ -9677,10 +9677,10 @@
      }
     ],
     "n": 446,
-    "target": 255,
+    "target": 256,
     "stop": 188,
-    "open": 3,
-    "rate": 0.576
+    "open": 2,
+    "rate": 0.577
    }
   },
   "XRP": {
@@ -9695,6 +9695,18 @@
    "open": null,
    "opps": {
     "list": [
+     {
+      "at": "2027-01-01T08:00:00Z",
+      "side": "BUY",
+      "asset": "XRP",
+      "entry": 0.7427,
+      "target": 0.7524,
+      "stop": 0.7323,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false
+     },
      {
       "at": "2027-01-01T07:00:00Z",
       "side": "BUY",
@@ -12082,24 +12094,12 @@
       "exit": 0.7483,
       "exit_at": "2026-12-22T08:00:00Z",
       "taken": false
-     },
-     {
-      "at": "2026-12-22T05:00:00Z",
-      "side": "BUY",
-      "asset": "XRP",
-      "entry": 0.7412,
-      "target": 0.746018,
-      "stop": 0.733893,
-      "why": "TARGET",
-      "exit": 0.746018,
-      "exit_at": "2026-12-22T08:00:00Z",
-      "taken": false
      }
     ],
-    "n": 431,
+    "n": 432,
     "target": 233,
     "stop": 192,
-    "open": 6,
+    "open": 7,
     "rate": 0.548
    }
   },
@@ -12115,6 +12115,18 @@
    "open": null,
    "opps": {
     "list": [
+     {
+      "at": "2027-01-01T08:00:00Z",
+      "side": "BUY",
+      "asset": "BNB",
+      "entry": 463.3,
+      "target": 467.5,
+      "stop": 457.8,
+      "why": null,
+      "exit": null,
+      "exit_at": null,
+      "taken": false
+     },
      {
       "at": "2027-01-01T03:00:00Z",
       "side": "BUY",
@@ -14502,24 +14514,12 @@
       "exit": 451.07304,
       "exit_at": "2026-12-20T16:00:00Z",
       "taken": false
-     },
-     {
-      "at": "2026-12-20T14:00:00Z",
-      "side": "BUY",
-      "asset": "BNB",
-      "entry": 450.8,
-      "target": 453.7302,
-      "stop": 446.901,
-      "why": "STOP",
-      "exit": 446.901,
-      "exit_at": "2026-12-20T14:00:00Z",
-      "taken": false
      }
     ],
-    "n": 389,
+    "n": 390,
     "target": 227,
     "stop": 158,
-    "open": 4,
+    "open": 5,
     "rate": 0.59
    }
   },
@@ -17058,5 +17058,5 @@
    "equity": 7000.0
   }
  ],
- "last_run": "2027-01-01T08:03:11Z"
+ "last_run": "2027-01-01T09:03:12Z"
 }
