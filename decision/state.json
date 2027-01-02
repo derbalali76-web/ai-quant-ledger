@@ -1,6 +1,6 @@
 {
  "schema": "decision-state-2",
- "updated_at": "2027-01-02T04:02:32Z",
+ "updated_at": "2027-01-02T05:03:06Z",
  "assets": {
   "XAU": {
    "asset": "XAU",
@@ -60,8 +60,8 @@
   "BTC": {
    "asset": "BTC",
    "price": {
-    "value": 47291.41,
-    "at": "2027-01-02T04:00:00Z"
+    "value": 46992.9,
+    "at": "2027-01-02T05:00:00Z"
    },
    "scenario": {
     "source": "advice-0.1.0",
@@ -147,33 +147,35 @@
      "entry": 47073.36,
      "target": 49689.96,
      "invalidate_below": 45328.96,
-     "status": "PENDING"
+     "status": "OPEN"
     }
    ],
    "opportunity": {
     "engine": "te-live-h1-0.1",
     "stage": "PAPER_TEST",
     "active": {
-     "t": "2027-01-02T04:00:00Z",
-     "limit": 47073.36,
-     "stop": 45328.96,
-     "target": 49689.96,
-     "entry_until": "2027-01-02T16:00:00Z",
-     "hold_bars": 30,
-     "rule": "te-0.2.0/H1_q0.1_E5d",
      "costs": {
-      "maker": 0.001,
-      "taker": 0.001,
       "half_spread": 0.0001,
-      "slippage": 0.0005
+      "maker": 0.001,
+      "slippage": 0.0005,
+      "taker": 0.001
      },
      "data": {
-      "klines": "https://data-api.binance.vision/api/v3/klines",
-      "funding": "https://www.binance.com/fapi/v1/fundingRate"
+      "funding": "https://www.binance.com/fapi/v1/fundingRate",
+      "klines": "https://data-api.binance.vision/api/v3/klines"
      },
+     "entry_until": "2027-01-02T16:00:00Z",
+     "hold_bars": 30,
+     "limit": 47073.36,
+     "rule": "te-0.2.0/H1_q0.1_E5d",
+     "stop": 45328.96,
+     "t": "2027-01-02T04:00:00Z",
+     "target": 49689.96,
      "seq": 275,
      "recorded_at": "2027-01-02T04:00:42Z",
-     "status": "PENDING"
+     "status": "OPEN",
+     "entry": 47073.36,
+     "fill_time": "2027-01-02T04:30:00Z"
     },
     "record": {
      "orders": 3,
@@ -194,8 +196,8 @@
   "ETH": {
    "asset": "ETH",
    "price": {
-    "value": 1544.48,
-    "at": "2027-01-02T04:00:00Z"
+    "value": 1530.96,
+    "at": "2027-01-02T05:00:00Z"
    },
    "scenario": {
     "source": "advice-0.1.0",
@@ -284,8 +286,8 @@
   "SOL": {
    "asset": "SOL",
    "price": {
-    "value": 58.06,
-    "at": "2027-01-02T04:00:00Z"
+    "value": 57.67,
+    "at": "2027-01-02T05:00:00Z"
    },
    "scenario": {
     "source": "advice-0.1.0",
@@ -365,8 +367,8 @@
   "PAXG": {
    "asset": "PAXG",
    "price": {
-    "value": 3534.43,
-    "at": "2027-01-02T04:00:00Z"
+    "value": 3536.78,
+    "at": "2027-01-02T05:00:00Z"
    },
    "scenario": null,
    "signal": null,
