@@ -8611,7 +8611,7 @@
    "target": 57.400695,
    "now": 57.05,
    "now_pct": -0.1848,
-   "days": 0.0,
+   "days": 0.1,
    "peak": null,
    "sell_if": null,
    "stop": null
@@ -8626,7 +8626,7 @@
    "target": 0.043763,
    "now": 0.04334,
    "now_pct": -0.541,
-   "days": 0.0,
+   "days": 0.1,
    "peak": null,
    "sell_if": null,
    "stop": null
@@ -8635,17 +8635,17 @@
  "stops": [
   {
    "asset": "SOL",
+   "closed": "2027-01-02T14:00:00Z",
+   "entry": 59.8,
+   "exit": 56.81,
    "id": 701,
    "idea": 14731,
-   "entry": 59.8,
+   "kind": "WAIT_DIP",
    "opened": "2027-01-01T21:00:00Z",
-   "exit": 56.81,
-   "closed": "2027-01-02T14:00:00Z",
-   "why": "pct",
    "pnl_pct": -5.2088,
    "strength": "STRONG",
-   "kind": "WAIT_DIP",
-   "version": "our-trades-1.3"
+   "version": "our-trades-1.3",
+   "why": "pct"
   },
   {
    "asset": "ETH",
@@ -10104,5 +10104,5 @@
    "why": "time"
   }
  ],
- "built_at": "2027-01-02T15:02:59Z"
+ "built_at": "2027-01-02T15:26:36Z"
 }
