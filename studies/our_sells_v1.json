@@ -16,14 +16,14 @@
  },
  "since": "2026-12-11T16:46:53Z",
  "total": {
-  "n": 516,
-  "wins": 452,
+  "n": 518,
+  "wins": 454,
   "open": 3,
   "stopped": 61,
   "win_rate": 0.876,
-  "realized_pct": 145.804,
+  "realized_pct": 150.044,
   "open_now_pct": -2.403,
-  "net_pct": 143.401
+  "net_pct": 147.641
  },
  "by_asset": {
   "XAU": {
@@ -47,24 +47,24 @@
    "net_pct": 34.025
   },
   "ETH": {
-   "n": 95,
-   "wins": 81,
-   "open": 0,
-   "stopped": 14,
-   "win_rate": 0.853,
-   "realized_pct": 30.697,
-   "open_now_pct": 0,
-   "net_pct": 30.697
-  },
-  "SOL": {
-   "n": 95,
+   "n": 96,
    "wins": 82,
    "open": 0,
-   "stopped": 13,
-   "win_rate": 0.863,
-   "realized_pct": 28.274,
+   "stopped": 14,
+   "win_rate": 0.854,
+   "realized_pct": 32.584,
    "open_now_pct": 0,
-   "net_pct": 28.274
+   "net_pct": 32.584
+  },
+  "SOL": {
+   "n": 96,
+   "wins": 83,
+   "open": 0,
+   "stopped": 13,
+   "win_rate": 0.865,
+   "realized_pct": 30.627,
+   "open_now_pct": 0,
+   "net_pct": 30.627
   },
   "XRP": {
    "n": 70,
@@ -98,6 +98,34 @@
   }
  },
  "wins": [
+  {
+   "asset": "SOL",
+   "id": 518,
+   "idea": 14822,
+   "entry": 58.92,
+   "opened": "2027-01-01T23:02:49Z",
+   "exit": 57.43884,
+   "closed": "2027-01-02T00:00:00Z",
+   "pnl_pct": 2.3532,
+   "waited": true,
+   "strength": "STRONG",
+   "kind": "SELL_NOW",
+   "version": "our-sells-1.3"
+  },
+  {
+   "asset": "ETH",
+   "id": 517,
+   "idea": 14820,
+   "entry": 1562.95,
+   "opened": "2027-01-01T23:02:49Z",
+   "exit": 1531.5518,
+   "closed": "2027-01-02T00:00:00Z",
+   "pnl_pct": 1.8869,
+   "waited": true,
+   "strength": "STRONG",
+   "kind": "SELL_NOW",
+   "version": "our-sells-1.3"
+  },
   {
    "asset": "ETH",
    "closed": "2027-01-01T23:00:00Z",
@@ -6437,7 +6465,7 @@
    "target": 3507.67,
    "now": 3575.867,
    "now_pct": -1.5369,
-   "days": 2.0,
+   "days": 2.1,
    "peak": null,
    "sell_if": null
   },
@@ -7324,5 +7352,5 @@
    "why": "time"
   }
  ],
- "built_at": "2027-01-02T00:48:47Z"
+ "built_at": "2027-01-02T01:03:30Z"
 }
